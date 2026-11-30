@@ -89,7 +89,7 @@ Ce contrôle se fait une fois avant la signature, puis se refait si le chantier 
 
 - **Une activité manque** : l'artisan la fait ajouter à son contrat (son assureur le fait souvent en quelques jours) et vous envoie une nouvelle attestation, *ou* cette partie sort de son devis pour aller à une entreprise assurée pour elle.
 - **L'attestation est ancienne** : demandez-en une datée du mois, avant la signature.
-- **L'assureur ne confirme pas** : ne démarrez pas. Un chantier décalé d'une semaine coûte moins cher qu'une toiture non assurée.
+- **L'assureur ne confirme pas** : ne démarrez pas, et lisez [fausse attestation décennale : que faire](/guides/fausse-attestation-decennale/). Un chantier décalé d'une semaine coûte moins cher qu'une toiture non assurée.
 
 ## Ce que dit la loi
 

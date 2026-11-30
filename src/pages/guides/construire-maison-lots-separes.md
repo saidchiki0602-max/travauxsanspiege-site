@@ -45,7 +45,7 @@ C'est ce qu'on appelle aussi **être son propre maître d'œuvre**. C'est faisab
 2. **Étude de sol** si le terrain est en zone d'argiles moyennement ou fortement exposée (obligation issue de la loi Élan) : demandez-la au vendeur du terrain, transmettez-la au maçon.
 3. **Assurance dommages-ouvrage** souscrite **avant** l'ouverture du chantier : la [dommages-ouvrage est obligatoire](https://www.service-public.gouv.fr/particuliers/vosdroits/F2032), y compris pour un particulier qui fait construire (article L242-1 du Code des assurances), et c'est elle qui préfinance les réparations en cas de désordre grave, sans attendre de savoir qui est responsable.
 4. **Devis signés**, [vérifiés](/verifier-un-devis/), avec un échéancier écrit : voir [l'acompte artisan](/guides/acompte-artisan/).
-5. **Décennale de chaque artisan vérifiée**, activité par activité : voir [vérifier la décennale d'un artisan](/guides/verifier-decennale-artisan/).
+5. **Décennale de chaque artisan vérifiée**, activité par activité : voir [vérifier la décennale d'un artisan](/guides/verifier-decennale-artisan/), et [quoi faire devant une fausse attestation](/guides/fausse-attestation-decennale/).
 6. **Déclaration d'ouverture de chantier** déposée en mairie.
 7. **Un planning écrit**, accepté par chaque artisan : qui vient quand, qui attend qui.
 

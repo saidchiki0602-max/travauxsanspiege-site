@@ -100,6 +100,8 @@ Si l'artisan ne revient plus du tout, ce n'est plus une malfaçon mais un [aband
 
 Conservez tout : devis, attestations, photos, messages, lettres et accusés de réception. Dans un litige, celui qui a le dossier le mieux tenu a presque toujours l'avantage.
 
+Si l'assureur de l'artisan vous répond qu'il ne le connaît pas, vous êtes devant une [fausse attestation décennale](/guides/fausse-attestation-decennale/) : les recours changent.
+
 ## Ce qu'il ne faut pas faire
 
 - **Tout régler par téléphone.** Ce qui n'est pas écrit n'existe pas.

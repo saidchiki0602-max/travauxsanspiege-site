@@ -237,5 +237,18 @@
     ],
     "intention": "Un lecteur, un moteur ou une IA qui veut savoir qui est derrière les guides et si l'on peut s'y fier.",
     "pourquoi": "Page de confiance, pas de trafic : elle dit qui édite, comment les règles sont contrôlées et comment corriger. Les moteurs et les IA cherchent cette information avant de citer un site récent."
+  },
+  "guides/fausse-attestation-decennale": {
+    "requete": "fausse attestation décennale",
+    "variantes": [
+      "fausse assurance décennale",
+      "artisan sans décennale",
+      "vérifier auprès de l'assureur",
+      "faux et usage de faux",
+      "responsabilité du gérant",
+      "porter plainte"
+    ],
+    "intention": "Un particulier qui doute de l'attestation reçue, ou qui vient d'apprendre de l'assureur que le contrat n'existe pas. Il veut savoir comment en être sûr et quoi faire selon l'avancement du chantier.",
+    "pourquoi": "Complète le guide sur la vérification de la décennale sans le répéter : ici l'angle est la fraude. Les résultats en tête viennent de courtiers et s'adressent aux artisans ; la conduite à tenir côté client, avant, pendant et après, manque."
   }
 }
