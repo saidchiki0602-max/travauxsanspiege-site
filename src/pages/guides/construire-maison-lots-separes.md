@@ -7,9 +7,10 @@ h1: "Construire sa maison sans constructeur, en lots séparés : les 12 étapes"
 lead: "Sans constructeur ni maître d'œuvre, vous signez directement avec chaque artisan. Vous économisez une marge, mais vous devenez le chef d'orchestre : l'ordre de passage, les vérifications à chaque relais, les assurances et les papiers sont pour vous."
 tldr: "En lots séparés, <strong>vous coordonnez</strong> : il n'y a ni garantie de livraison ni prix global. Avant le premier coup de pelle : <strong>permis affiché, dommages-ouvrage souscrite, étude de sol</strong> si le terrain est en zone argileuse, <strong>décennale de chaque artisan vérifiée</strong>. Ensuite, à chaque passage de relais, on vérifie ce que l'étape suivante va recouvrir <strong>avant</strong> de payer."
 minutes: 9
-updated: "2026-11-26"
+updated: "2026-12-01"
 cta: appli
 faq:
+  - ["Peut-on construire sa maison sans constructeur ?", "Oui. Rien n'oblige à passer par un constructeur : vous pouvez confier le chantier à un maître d'œuvre ou à un architecte, ou signer vous-même avec chaque artisan, en lots séparés. Dans ce dernier cas vous coordonnez tout, sans prix global ni garantie de livraison. Au-delà de 150 m² de surface de plancher, un architecte est obligatoire pour le permis."]
   - ["Est-ce moins cher de construire en lots séparés ?", "Souvent, parce qu'il n'y a pas de marge de constructeur. Mais vous portez la coordination, les retards entre artisans et les risques qu'un constructeur ou un maître d'œuvre porterait. L'économie n'existe que si le chantier est bien piloté."]
   - ["L'assurance dommages-ouvrage est-elle obligatoire ?", "Oui. Toute personne qui fait réaliser des travaux de construction doit souscrire une dommages-ouvrage avant l'ouverture du chantier (article L242-1 du Code des assurances). Sans elle, un sinistre se règle bien plus lentement, et la revente dans les dix ans se complique."]
   - ["Quelle différence avec un contrat de construction de maison individuelle ?", "Le CCMI confie tout à un constructeur, avec un prix global, un échéancier légal et une garantie de livraison à prix et délais convenus. En lots séparés, rien de tout cela : chaque artisan n'est responsable que de son lot."]
@@ -26,9 +27,21 @@ sources:
   - ["Justice.fr — Carnet d'information du logement", "https://www.justice.fr/fiche/carnet-information-logement-cil"]
 ---
 
+## Peut-on construire sa maison sans constructeur ?
+
+**Oui.** Rien n'oblige à passer par un constructeur de maisons individuelles. Vous avez trois façons de faire construire, et elles ne vous laissent pas le même travail :
+
+| | Qui coordonne le chantier | Le prix | Garantie de livraison |
+|---|---|---|---|
+| **Constructeur** (contrat de construction de maison individuelle) | Le constructeur | Global, fixé au contrat | Oui, prévue par la loi |
+| **Maître d'œuvre ou architecte** | Lui ; vous signez avec chaque entreprise | Un devis par entreprise, plus ses honoraires | Non |
+| **Lots séparés, seul** | Vous | Un devis par artisan | Non |
+
+Une limite à connaître : au-delà de **150 m² de surface de plancher**, un particulier doit faire appel à un [architecte pour le permis de construire](https://www.service-public.gouv.fr/particuliers/vosdroits/F20568). En dessous, vous pouvez déposer le permis vous-même.
+
 ## Ce que « lots séparés » change pour vous
 
-Avec un constructeur (contrat de construction de maison individuelle), vous achetez une maison livrée : un prix global, un calendrier, une **garantie de livraison**. Avec un maître d'œuvre, un professionnel coordonne les entreprises pour vous.
+Avec un constructeur, vous achetez une maison livrée : un prix global, un calendrier, une **garantie de livraison**. Avec un maître d'œuvre, un professionnel coordonne les entreprises pour vous.
 
 En **lots séparés**, vous signez directement avec chaque artisan — terrassier, maçon, charpentier, couvreur, menuisier, plombier, électricien, plaquiste, carreleur, peintre. Chacun n'est responsable **que de son lot**. Ce qui se passe entre deux lots est pour vous :
 
