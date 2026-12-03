@@ -250,5 +250,18 @@
     ],
     "intention": "Un particulier qui doute de l'attestation reçue, ou qui vient d'apprendre de l'assureur que le contrat n'existe pas. Il veut savoir comment en être sûr et quoi faire selon l'avancement du chantier.",
     "pourquoi": "Complète le guide sur la vérification de la décennale sans le répéter : ici l'angle est la fraude. Les résultats en tête viennent de courtiers et s'adressent aux artisans ; la conduite à tenir côté client, avant, pendant et après, manque."
+  },
+  "guides/etre-son-propre-maitre-d-oeuvre": {
+    "requete": "être son propre maître d'œuvre",
+    "variantes": [
+      "sans maître d'œuvre",
+      "maître d'ouvrage",
+      "responsabilité",
+      "dommages-ouvrage",
+      "mission partielle",
+      "honoraires maître d'œuvre"
+    ],
+    "intention": "Un particulier qui hésite à se passer de maître d'œuvre pour une rénovation ou une maison. Il veut savoir ce qu'il risque et s'il en est capable, avant de décider.",
+    "pourquoi": "Les guides existants expliquent comment piloter ; aucun ne traite la décision elle-même. Les résultats en tête viennent de maîtres d'œuvre qui déconseillent, ou de forums qui encouragent. Une réponse équilibrée, centrée sur les responsabilités et la mission partielle, manque."
   }
 }

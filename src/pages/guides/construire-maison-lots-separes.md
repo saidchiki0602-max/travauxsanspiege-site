@@ -50,7 +50,7 @@ En **lots séparés**, vous signez directement avec chaque artisan — terrassie
 - **les assurances** de chacun ;
 - **les papiers**, avant, pendant et après.
 
-C'est ce qu'on appelle aussi **être son propre maître d'œuvre**. C'est faisable, et beaucoup le font bien. À condition de le faire avec méthode.
+C'est ce qu'on appelle aussi [**être son propre maître d'œuvre**](/guides/etre-son-propre-maitre-d-oeuvre/). C'est faisable, et beaucoup le font bien. À condition de le faire avec méthode.
 
 ## Avant de commencer
 

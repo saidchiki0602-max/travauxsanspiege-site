@@ -105,4 +105,4 @@ Gardez le PV, les attestations et la DAACT ensemble : le notaire les demandera l
 
 ## Se faire accompagner
 
-La réception n'exige aucun professionnel. Mais pour une maison ou une grosse rénovation, **deux heures avec un expert bâtiment ou un maître d'œuvre** valent souvent leur prix : ce qu'il repère ce jour-là, vous n'aurez pas à le prouver plus tard.
+La réception n'exige aucun professionnel, même quand on est [son propre maître d'œuvre](/guides/etre-son-propre-maitre-d-oeuvre/). Mais pour une maison ou une grosse rénovation, **deux heures avec un expert bâtiment ou un maître d'œuvre** valent souvent leur prix : ce qu'il repère ce jour-là, vous n'aurez pas à le prouver plus tard.

@@ -80,7 +80,7 @@ Une demande de supplément ? **Devis écrit et signé avant de faire**, sans exc
 
 ## Quand faire appel à un professionnel
 
-Suivre son chantier seul ne veut pas dire tout faire seul, ni tout savoir. Faites intervenir un professionnel ponctuellement pour :
+Suivre son chantier seul ne veut pas dire tout faire seul, ni tout savoir (ce qui reste sur vos épaules, et quand déléguer, est détaillé dans [être son propre maître d'œuvre](/guides/etre-son-propre-maitre-d-oeuvre/)). Faites intervenir un professionnel ponctuellement pour :
 
 - la **structure** : ouverture de mur porteur, reprise de charpente, surélévation (bureau d'études) ;
 - le **permis** d'une construction de plus de 150 m² de surface de plancher ([architecte obligatoire](https://www.service-public.gouv.fr/particuliers/vosdroits/F20568)) ;
