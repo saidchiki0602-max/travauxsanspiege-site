@@ -126,5 +126,16 @@
     "short": "Sans maître d'œuvre",
     "title": "Être son propre maître d'œuvre : ce que ça implique",
     "teaser": "Ce qu'on économise, les responsabilités et assurances qui restent sur vous, et quand il vaut mieux déléguer."
+  },
+  {
+    "slug": "duree-validite-devis",
+    "short": "Validité d'un devis",
+    "title": "Durée de validité d'un devis : combien de temps est-il valable ?",
+    "teaser": "Aucune durée légale : la date écrite par l'artisan, le délai raisonnable, le devis expiré et le devis signé.",
+    "voisins": [
+      "valider-un-devis-travaux",
+      "travaux-supplementaires-sans-devis",
+      "acompte-artisan"
+    ]
   }
 ]

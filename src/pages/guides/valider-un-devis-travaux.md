@@ -56,7 +56,7 @@ Valider un devis, ce n'est donc pas « dire oui au prix ». C'est relire le cont
 
 **3. Le prix.** Le total TTC est celui que vous paierez. Le taux de TVA doit apparaître : 10 % pour la plupart des travaux de rénovation dans un logement de plus de deux ans, 5,5 % pour la rénovation énergétique, 20 % sinon.
 
-**4. La validité.** Si la date est dépassée, l'artisan n'est plus tenu par son prix. Demandez-lui de confirmer ou de rééditer le devis avant de signer.
+**4. La validité.** Si la date est dépassée, l'artisan n'est plus tenu par son prix. Demandez-lui de confirmer ou de rééditer le devis avant de signer. Le détail, y compris quand aucune date n'est écrite : [durée de validité d'un devis](/guides/duree-validite-devis/).
 
 **5. Les dates.** Un devis sans date, c'est un chantier qui commencera « dès que possible ». Faites écrire une date de début et une durée. Pour un particulier, si rien n'est indiqué, la loi fixe un maximum de 30 jours après la signature, mais mieux vaut une date choisie qu'une règle par défaut.
 

@@ -278,5 +278,17 @@
     ],
     "intention": "Un particulier en conflit avec un artisan, qui a décidé d'écrire et cherche une lettre prête à remplir. Intention immédiate : il veut envoyer le courrier aujourd'hui.",
     "pourquoi": "Les guides litiges du site renvoient tous à la mise en demeure sans fournir le document. Un modèle à télécharger répond à la requête la plus concrète de la série et attire des liens, comme le modèle de PV de réception."
+  },
+  "guides/duree-validite-devis": {
+    "requete": "durée de validité d'un devis",
+    "variantes": [
+      "validité devis",
+      "combien de temps est valable un devis",
+      "devis signé validité",
+      "devis expiré",
+      "délai raisonnable"
+    ],
+    "intention": "Un particulier qui a un devis daté et se demande s'il peut encore le signer au même prix, ou à qui l'artisan annonce une hausse.",
+    "pourquoi": "Google affichait déjà le site sur « durée de validité d'un devis avant signature » et « validité devis » en position 96 à 99, faute de page dédiée ; recherche à 100-1 000 par mois, concurrence faible (planificateur de mots-clés, 1er déc. 2026)."
   }
 }
