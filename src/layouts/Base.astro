@@ -1,4 +1,5 @@
 ---
+import Mesure from '../components/Mesure.astro';
 import '@fontsource/sora/latin-500.css';
 import '@fontsource/sora/latin-600.css';
 import '@fontsource/sora/latin-700.css';
@@ -63,5 +64,6 @@ const GSC = import.meta.env.PUBLIC_GSC_TOKEN || '';
   <Nav />
   <slot />
   <Footer />
+  <Mesure site="travauxsanspiege" />
 </body>
 </html>

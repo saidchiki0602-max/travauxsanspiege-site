@@ -24,6 +24,7 @@ jobs:
         run: npm run build
         env:
           PUBLIC_GSC_TOKEN: ${{ secrets.PUBLIC_GSC_TOKEN }}
+          PUBLIC_SUPABASE_ANON: ${{ secrets.PUBLIC_SUPABASE_ANON }}
       - name: Audit SEO / GEO
         run: node scripts/audit.mjs dist
       - uses: actions/upload-pages-artifact@v3
