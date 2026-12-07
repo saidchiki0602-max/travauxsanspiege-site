@@ -11,6 +11,7 @@
 - [Vérifier un devis de travaux](https://travauxsanspiege.fr/verifier-un-devis/) : 5 questions (acompte, quantités, attestation décennale, mentions obligatoires, comparaison), note sur 100, message prêt pour l'artisan. Sans compte, rien n'est enregistré.
 
 ## Modèle à télécharger
+- [Modèle de mise en demeure à un artisan (PDF gratuit)](https://travauxsanspiege.fr/modele-mise-en-demeure-artisan/) : lettre à compléter pour une malfaçon, un retard, un chantier à l'arrêt ou des réserves non levées, avec mode d'emploi (délai, envoi en recommandé, suites).
 - [Modèle de PV de réception de travaux (PDF gratuit)](https://travauxsanspiege.fr/modele-pv-reception-travaux/) : procès-verbal en deux pages, avec liste des réserves, date d'effet, retenue de garantie et mode d'emploi.
 
 ## Guides

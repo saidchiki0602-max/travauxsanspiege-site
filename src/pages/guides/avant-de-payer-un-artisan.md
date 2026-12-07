@@ -93,7 +93,7 @@ La marche complète, de la première photo jusqu'aux recours, est dans [malfaço
 1. **Ne payez pas** la part concernée.
 2. **Photographiez** le défaut, mètre dans le champ.
 3. **Écrivez** à l'artisan : ce que vous constatez, ce que vous demandez, dans quel délai.
-4. Sans réponse, **mise en demeure** par lettre recommandée avec accusé de réception.
+4. Sans réponse, **mise en demeure** par lettre recommandée avec accusé de réception ([modèle à télécharger](/modele-mise-en-demeure-artisan/)).
 5. Si le désaccord persiste, un **expert bâtiment** fait un constat : c'est ce qui débloque la plupart des situations avant le tribunal.
 
 ## Garder la preuve

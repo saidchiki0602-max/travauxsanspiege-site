@@ -59,7 +59,7 @@ Elle doit contenir :
 
 > « Madame, Monsieur, vous avez commencé le [DATE] les travaux prévus à votre devis n° [NUMÉRO] du [DATE]. Le chantier est à l'arrêt depuis le [DATE], malgré mes messages des [DATES]. Je vous mets en demeure de reprendre les travaux sous quinze jours à compter de la réception de ce courrier et de les mener à leur terme. Restent à réaliser : [LISTE]. Je suspends tout paiement jusqu'à la reprise. À défaut de reprise dans ce délai, je serai en droit de mettre fin au contrat, de faire terminer les travaux par une autre entreprise à vos frais et de vous demander le remboursement des sommes versées au-delà des travaux réalisés. »
 
-Gardez une copie de la lettre, la preuve de dépôt et l'accusé de réception. Si le recommandé revient « non réclamé », conservez l'enveloppe fermée : elle prouve l'envoi.
+Gardez une copie de la lettre, la preuve de dépôt et l'accusé de réception. Pour une lettre prête à remplir, utilisez notre [modèle de mise en demeure](/modele-mise-en-demeure-artisan/). Si le recommandé revient « non réclamé », conservez l'enveloppe fermée : elle prouve l'envoi.
 
 ## Étape 3 : ne payez plus rien
 

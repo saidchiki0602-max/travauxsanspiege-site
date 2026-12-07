@@ -46,7 +46,7 @@ C'est une lettre **recommandée avec accusé de réception** qui lui demande off
 
 > « Madame, Monsieur, par la présente je vous mets en demeure de reprendre, sous quinze jours à compter de la réception de ce courrier, les défauts suivants constatés sur les travaux réalisés selon votre devis n° [NUMÉRO] du [DATE] : [LISTE]. Vous trouverez les photographies en pièces jointes. À défaut d'intervention dans ce délai, je ferai réaliser ces travaux par une autre entreprise, à vos frais, et je me réserve le droit de saisir la juridiction compétente. »
 
-La mise en demeure n'est pas une formalité : sans elle, la plupart des recours qui suivent ne sont pas ouverts.
+La mise en demeure n'est pas une formalité : sans elle, la plupart des recours qui suivent ne sont pas ouverts. Une version complète, à imprimer, est disponible : [modèle de mise en demeure à un artisan](/modele-mise-en-demeure-artisan/).
 
 ## Avant la réception : vous avez encore la main
 

@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import { L } from '../lib/links';
+import d from '../data/pages/modele-mise-en-demeure-artisan.json';
+const here = Astro.url.pathname;
+const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Accueil", item: "https://travauxsanspiege.fr/" }, { "@type": "ListItem", position: 2, name: "Modèle de mise en demeure", item: "https://travauxsanspiege.fr/modele-mise-en-demeure-artisan/" }] };
+const doc = { "@context": "https://schema.org", "@type": "DigitalDocument", name: "Modèle de lettre de mise en demeure à un artisan", encodingFormat: "application/pdf", url: "https://travauxsanspiege.fr/modele-mise-en-demeure-artisan.pdf", inLanguage: "fr", isAccessibleForFree: true, publisher: { "@type": "Organization", name: "Travaux Sans Piège" } };
+---
+<Base title={d.title} description={d.description} path="/modele-mise-en-demeure-artisan/">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(crumbs)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(doc)} />
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Modèle gratuit</div>
+    <h1>{d.h1}</h1>
+    <p class="lead">{d.lead}</p>
+    <p style="margin-top:26px"><a class="btn w" href="/modele-mise-en-demeure-artisan.pdf" download>Télécharger le modèle (PDF, 2 pages)</a></p>
+    <p class="meta">Gratuit · sans inscription · à envoyer en recommandé</p>
+  </div></header>
+  <section><div class="wrap"><div class="prose" style="padding-top:0">
+    <h2>Quand envoyer une mise en demeure à un artisan</h2>
+    <p>Quand un message simple est resté sans suite. La mise en demeure n'ouvre pas les hostilités : elle fixe par écrit ce que vous demandez, pour quand, et ce que vous ferez sinon. Beaucoup de chantiers repartent à ce stade.</p>
+    <table>
+      <thead><tr><th>Votre situation</th><th>Ce que la lettre demande</th></tr></thead>
+      <tbody>
+        <tr><td>Des défauts ou des travaux non conformes au devis</td><td>La reprise, point par point, avant une date</td></tr>
+        <tr><td>Un chantier à l'arrêt, sans nouvelles</td><td>La reprise des travaux et leur achèvement</td></tr>
+        <tr><td>Un retard sur la date de fin prévue</td><td>Une date ferme d'achèvement</td></tr>
+        <tr><td>Des réserves de réception qui ne sont pas reprises</td><td>Leur levée dans le délai fixé</td></tr>
+      </tbody>
+    </table>
+    <h2>Ce que contient le modèle de mise en demeure</h2>
+    <ul>
+      <li><strong>Vos coordonnées et celles de l'entreprise</strong>, avec la référence du devis.</li>
+      <li><strong>Les faits</strong> : quatre cases à cocher et cinq lignes pour décrire chaque point.</li>
+      <li><strong>La demande</strong> : ce que l'entreprise doit faire, et la date limite.</li>
+      <li><strong>Les conséquences</strong> : faire exécuter par une autre entreprise à ses frais, mettre fin au contrat, saisir le médiateur puis le juge.</li>
+      <li><strong>La suspension du paiement</strong> des travaux concernés.</li>
+      <li><strong>Les pièces jointes</strong> et la signature.</li>
+    </ul>
+    <h2>Comment la remplir</h2>
+    <ol>
+      <li><strong>Écrivez des faits, pas des reproches.</strong> « Fuite au raccord sous l'évier », pas « travail bâclé ». Une ligne par point.</li>
+      <li><strong>Donnez une date précise.</strong> Huit à quinze jours suffisent le plus souvent ; davantage s'il faut commander des matériaux.</li>
+      <li><strong>Ne cochez que ce que vous ferez.</strong> Si vous voulez pouvoir mettre fin au contrat, la lettre doit l'annoncer expressément : des particuliers se sont vu refuser la rupture parce que leur courrier ne le disait pas.</li>
+      <li><strong>Retenez une somme proportionnée.</strong> Vous pouvez suspendre le paiement de ce qui est mal fait ou pas fait, pas bloquer tout le solde pour un défaut mineur. Voir <a href={L('/guides/avant-de-payer-un-artisan/', here)}>que vérifier avant de payer un artisan</a>.</li>
+      <li><strong>Joignez les preuves</strong> : copie du devis, photos datées, vos messages précédents.</li>
+    </ol>
+    <h2>Comment l'envoyer</h2>
+    <p>Par lettre recommandée avec accusé de réception, à l'adresse du siège de l'entreprise : celle du devis, à vérifier sur l'Annuaire des entreprises. Gardez la copie signée, la preuve de dépôt et l'accusé de réception. Si le recommandé revient « non réclamé », conservez l'enveloppe fermée : elle prouve l'envoi.</p>
+    <h2>Après le délai</h2>
+    <ul>
+      <li><strong>L'artisan revient</strong> : faites constater la reprise par écrit, puis payez ce qui est dû.</li>
+      <li><strong>Il ne répond pas</strong> : les recours, du plus simple au plus lourd, sont dans <a href={L('/guides/malfacon-travaux-que-faire/', here)}>malfaçon de travaux : que faire</a>.</li>
+      <li><strong>Le chantier reste à l'arrêt</strong> : la suite, jusqu'à la rupture du contrat et la reprise par une autre entreprise, est dans <a href={L('/guides/abandon-de-chantier-que-faire/', here)}>abandon de chantier : que faire</a>.</li>
+    </ul>
+    <h2>Avant de l'envoyer, vérifiez deux choses</h2>
+    <ul>
+      <li><strong>Vous êtes à jour des paiements prévus au devis.</strong> Un artisan qui s'arrête parce qu'une échéance due n'est pas réglée n'est pas en tort.</li>
+      <li><strong>Vous réclamez ce qui était au devis.</strong> Pour un désaccord sur un supplément, la démarche est différente : voir <a href={L('/guides/travaux-supplementaires-sans-devis/', here)}>travaux supplémentaires sans devis</a>.</li>
+    </ul>
+    <p>Ce modèle est fait pour des travaux confiés à une entreprise par devis. Il donne une information générale et ne remplace pas un conseil juridique : pour un contrat de construction de maison individuelle, un achat sur plan, une somme importante ou une rupture de contrat, faites relire votre courrier par un avocat ou par le juriste de votre protection juridique.</p>
+    <section class="srcs"><h2>Sources officielles</h2><ul>
+      <li><a href="https://www.legifrance.gouv.fr/codes/id/LEGIARTI000019017055/2008-06-19" rel="noopener" target="_blank">Légifrance — Code civil, article 1792-6 (réception et garantie de parfait achèvement)</a></li>
+      <li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2958" rel="noopener" target="_blank">Service-Public — Garanties après la réception des travaux</a></li>
+    </ul><p class="srcs-d">Liens vérifiés le 7 décembre 2026. <a href={L('/methode/', here)}>Comment nos guides sont vérifiés</a></p></section>
+    <div class="cta-g"><div><b>Le mieux reste de ne pas en arriver là</b><p>Payer à l'étape, après vérification, laisse rarement un artisan en position de ne pas revenir.</p></div><a class="btn w" href={L('/guides/avant-de-payer-un-artisan/', here)}>Que vérifier avant de payer</a></div>
+  </div></div></section>
+  <Faq items={d.faq} title="Questions sur la mise en demeure" />
+</Base>
