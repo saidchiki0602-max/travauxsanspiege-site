@@ -137,5 +137,16 @@
       "travaux-supplementaires-sans-devis",
       "acompte-artisan"
     ]
+  },
+  {
+    "slug": "assurance-dommages-ouvrage-particulier",
+    "short": "Assurance dommages-ouvrage",
+    "title": "Assurance dommages-ouvrage pour un particulier : faut-il la prendre ?",
+    "teaser": "Obligatoire avant le chantier : ce qu'elle couvre, son prix, quand la souscrire, construire ou vendre sans.",
+    "voisins": [
+      "construire-maison-lots-separes",
+      "verifier-decennale-artisan",
+      "reception-travaux"
+    ]
   }
 ]

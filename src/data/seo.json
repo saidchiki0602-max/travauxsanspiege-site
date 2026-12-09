@@ -290,5 +290,17 @@
     ],
     "intention": "Un particulier qui a un devis daté et se demande s'il peut encore le signer au même prix, ou à qui l'artisan annonce une hausse.",
     "pourquoi": "Google affichait déjà le site sur « durée de validité d'un devis avant signature » et « validité devis » en position 96 à 99, faute de page dédiée ; recherche à 100-1 000 par mois, concurrence faible (planificateur de mots-clés, 1er déc. 2026)."
+  },
+  "guides/assurance-dommages-ouvrage-particulier": {
+    "requete": "assurance dommage ouvrage particulier",
+    "variantes": [
+      "assurance dommage ouvrage obligatoire",
+      "assurance dommage ouvrage prix",
+      "construire sans assurance dommage ouvrage",
+      "vente maison sans assurance dommage ouvrage",
+      "quand souscrire assurance dommage ouvrage"
+    ],
+    "intention": "Un particulier qui prépare une construction, une extension ou une grosse rénovation et se demande s'il doit prendre la DO, quand et à quel prix.",
+    "pourquoi": "Recherche à 1 000-10 000 par mois (particulier), 100-1 000 (obligatoire, prix), 50 suggestions Google ; aucune page sur le site ; question posée avant le chantier, au moment où l'appli sert (relevé du 9 déc. 2026)."
   }
 }
