@@ -248,3 +248,4 @@ section{padding-block:clamp(44px,8vw,104px)}
 .prose .srcs li{font-size:14.5px;line-height:1.5;margin:6px 0;overflow-wrap:anywhere}
 .prose .srcs-d{font-size:13px;color:var(--ink2);margin:10px 0 0}
 .prose .srcs a{font-weight:500}
+.glc a{padding:14px 18px;border-radius:14px}.glc a b{font-size:1rem}

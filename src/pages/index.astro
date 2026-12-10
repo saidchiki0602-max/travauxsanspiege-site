@@ -15,7 +15,7 @@ import Pricing from '../components/Pricing.astro';
   <div>
     <div class="lbl">Vous préparez vos travaux, <span class="nw">sans maître d'œuvre</span></div>
     <h1 style="margin-top:14px">Vos travaux, sans vous faire avoir.<span style="display:block;font-size:.42em;font-weight:600;letter-spacing:-.01em;color:rgba(255,255,255,.88);margin-top:14px;line-height:1.35">Le suivi de travaux du particulier qui gère son chantier lui-même, sans maître d'œuvre.</span></h1>
-    <p>Vous ne payez jamais une étape <b style="color:#fff">avant</b> de l'avoir vérifiée, chaque artisan est vraiment assuré, et vous gardez la preuve si ça tourne mal. Salle de bain, rénovation, maison en lots séparés : chaque jour la prochaine chose à faire — et <b style="color:#fff">Fernand</b>, qui répond à vos questions en 30 secondes.</p>
+    <p>Vous ne payez jamais une étape <b style="color:#fff">avant</b> de l'avoir vérifiée, chaque artisan est vraiment assuré, et vous gardez la preuve si ça tourne mal.</p>
     <div class="cta"><a class="btn w" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a><a class="btn gh" href={L('/comment-ca-marche/', here)}>Comment ça marche</a></div>
     <div class="fine">Sans compte · 2 minutes · <b>fondé sur les usages du bâtiment et le Code des assurances</b></div>
   </div>
@@ -46,15 +46,14 @@ import Pricing from '../components/Pricing.astro';
 <section class="who" id="pourqui"><div class="wrap">
   <div class="lbl">Pour qui</div>
   <h2 style="margin-top:12px">Vous n'avez pas de maître d'œuvre. Vous avez des artisans, des devis, et des questions.</h2>
-  <p class="sub" style="margin-top:14px">De plus en plus de particuliers pilotent leurs travaux eux-mêmes. Ils ne manquent pas de bon sens : ils manquent de quelqu'un qui a déjà vu cent chantiers et sait ce qui se passe quand on ne regarde pas.</p>
+  <p class="sub" style="margin-top:14px">Vous ne manquez pas de bon sens : il vous manque quelqu'un qui a déjà vu cent chantiers.</p>
   <div class="g4">
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M6 12V6a2 2 0 0 1 2-2h1"/><path d="M8 19v2M16 19v2"/></svg></div><h3>Salle de bain</h3><p>Plombier, carreleur, électricien qui se succèdent. Ce qui compte : ce qu'on vérifie avant que le carrelage recouvre tout.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 12h18M8 12v8M16 12v8"/></svg></div><h3>Cuisine</h3><p>Réseaux déplacés, électricité, pose. L'ordre de passage et les réservations oubliées font toute la différence.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20V9l6-5v16M9 20h12v-8l-5-3v11"/></svg></div><h3>Rénovation, extension</h3><p>Plusieurs corps de métier, un permis ou une déclaration, une dommages-ouvrage à ne pas oublier. Le dossier doit tenir à la revente.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-5h6v5"/></svg></div><h3>Maison en lots séparés</h3><p>Douze étapes, neuf artisans, 180 000 €. Chaque passage de relais est un moment où quelque chose se recouvre pour toujours.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M6 12V6a2 2 0 0 1 2-2h1"/><path d="M8 19v2M16 19v2"/></svg></div><h3>Salle de bain</h3><p>Ce qu'on vérifie avant que le carrelage recouvre tout.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 12h18M8 12v8M16 12v8"/></svg></div><h3>Cuisine</h3><p>Le bon ordre de passage des artisans.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20V9l6-5v16M9 20h12v-8l-5-3v11"/></svg></div><h3>Rénovation, extension</h3><p>Un dossier qui tient à la revente.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-5h6v5"/></svg></div><h3>Maison en lots séparés</h3><p>Chaque passage de relais vérifié.</p></div>
   </div>
-  <p class="sub" style="margin-top:28px">Gérer ses travaux soi-même, c'est coordonner plusieurs artisans, vérifier chaque étape avant qu'elle soit recouverte et payer au bon moment. C'est le métier d'un maître d'œuvre, payé au pourcentage du chantier. Travaux Sans Piège est une application de suivi de travaux pour particulier qui vous donne ses réflexes : <a href={L('/guides/suivre-son-chantier-seul/', here)} style="color:var(--acc);font-weight:600">gérer son chantier sans maître d'œuvre</a>, oui, mais sans se mettre en danger.</p>
-  <p class="sub" style="margin-top:28px;font-size:15px">Vous passez par un maître d'œuvre ou un artisan équipé ? Votre espace client est dans leur outil. Travaux Sans Piège est pour ceux qui n'ont que leur téléphone.</p>
+  <p class="sub" style="margin-top:28px">Travaux Sans Piège est une application de suivi de travaux pour particulier qui vous donne les réflexes d'un maître d'œuvre : <a href={L('/guides/suivre-son-chantier-seul/', here)} style="color:var(--acc);font-weight:600">gérer son chantier sans maître d'œuvre</a>, oui, mais sans se mettre en danger.</p>
 </div></section>
 
 <!-- ░░ COMMENT ░░ -->
@@ -76,13 +75,12 @@ import Pricing from '../components/Pricing.astro';
 <section class="diff"><div class="wrap">
   <div class="lbl">Ce que personne ne fait pour vous aujourd'hui</div>
   <h2 style="margin-top:12px">Trois choses qui changent l'issue d'un chantier.</h2>
-  <p class="sub" style="margin-top:14px">Les forums vous donnent des avis. Les annuaires vous donnent des noms. Aucun ne regarde <em style="color:#fff;font-style:normal">votre</em> attestation, <em style="color:#fff;font-style:normal">votre</em> devis, <em style="color:#fff;font-style:normal">votre</em> mur avant qu'il soit fermé.</p>
   <div class="g3">
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>La décennale vraiment contrôlée</h3><p>Une attestation peut être fausse, périmée pour impayé, ou vraie mais ne pas couvrir les travaux faits. Dans les trois cas, un défaut dans cinq ans est pour vous. On lit, on croise avec les lots, on fait confirmer par l'assureur.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><h3>La preuve qui tient devant un expert</h3><p>Une case cochée ne prouve rien. Une photo horodatée, géolocalisée, signée de votre nom et liée au paiement de l'étape : ça, un expert le lit. Tout est dans un journal exportable, où rien ne s'efface.</p></div>
-    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></div><h3>Le bon montant, au bon moment</h3><p>Jamais une étape payée avant d'être vérifiée. 5 % retenus jusqu'à la réception : c'est votre seul levier pour que l'artisan revienne. Écrit sur le devis avant signature — un artisan qui refuse vous dit quelque chose.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>La décennale vraiment contrôlée</h3><p>Confirmée par l'assureur, pas seulement lue. Un défaut dans cinq ans ne retombe pas sur vous.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><h3>La preuve qui tient devant un expert</h3><p>Photos datées, signées, liées au paiement. Rien ne s'efface.</p></div>
+    <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></div><h3>Le bon montant, au bon moment</h3><p>5 % gardés jusqu'à la réception : l'artisan revient finir.</p></div>
   </div>
-  <div class="law"><b>Ce que dit la loi</b>Un artisan qui travaille sans décennale valide sur l'activité réalisée risque <em>75 000 € d'amende et 6 mois de prison</em> (art. L243-3 du Code des assurances). Pour vous, sans décennale valide, votre dommages-ouvrage se retournera contre vous et les désordres à dix ans sont à votre charge. La retenue de garantie de 5 % est prévue par la <em>loi du 16 juillet 1971</em>.</div>
+  <p style="margin-top:22px"><a href={L('/comment-ca-marche/', here)} style="color:var(--acc2);font-weight:700">Le détail des trois contrôles et ce que dit la loi →</a></p>
 </div></section>
 
 <!-- ░░ TARIF ░░ -->
@@ -99,21 +97,19 @@ import Pricing from '../components/Pricing.astro';
   <div>
     <div class="lbl">Vous êtes artisan ?</div>
     <h2 style="margin-top:12px">Rien à installer. Un SMS, un lien, votre lot.</h2>
-    <p class="sub" style="margin-top:14px">Votre client vous envoie sa fiche d'étape : la date, ce qu'il attend, les points qu'il vérifiera. Vous confirmez d'un clic, vous déposez votre attestation et votre facture, vous contestez un point si besoin — par écrit. Vous ne voyez que votre lot, jamais les montants des autres.</p>
     <p class="sub" style="margin-top:14px">Un client qui vérifie et paie à l'étape, c'est un client qui paie à l'heure.</p>
+    <p style="margin-top:14px"><a href={L('/comment-ca-marche/', here)} style="color:var(--acc);font-weight:700">Comment ça se passe pour l'artisan →</a></p>
   </div>
   <div class="sms">
     <div class="meta">SMS · Travaux Sans Piège pour Sophie & Marc</div>
     <div class="b">Bonjour Yann, la charpente de Sophie & Marc (Bruz) est prévue <b>jeudi 29 à 8 h</b>. Le gros œuvre sera vérifié mercredi. Vous confirmez ? <a href={L('/verifier-un-devis/', here)}>Voir ma fiche d'étape →</a></div>
-    <div class="b">⚠️ Votre attestation AXA couvre la charpente, pas la zinguerie du devis. <a href={L('/verifier-un-devis/', here)}>Déposer une attestation à jour</a> ou <a href={L('/verifier-un-devis/', here)}>retirer la zinguerie du devis</a>.</div>
-    <div class="b">✅ Le client a vérifié les 4 points du gros œuvre. Feu vert : vous pouvez démarrer jeudi. Paiement de votre étape : 65 % à la fin, après vérification, 5 % à la réception.</div>
   </div>
 </div></section>
 
 <section id="guides" style="padding-top:0"><div class="wrap">
   <div class="lbl">Guides</div>
   <h2 style="margin-top:12px">Ce qu'un maître d'œuvre vous dirait, écrit noir sur blanc.</h2>
-  <div class="gl" style="margin-top:28px">{guides.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}<a href={L('/modele-pv-reception-travaux/', here)}><b>Modèle de PV de réception de travaux (PDF gratuit)</b><span>Le procès-verbal en deux pages, avec la liste des réserves et le mode d'emploi.</span></a><a href={L('/modele-mise-en-demeure-artisan/', here)}><b>Modèle de mise en demeure à un artisan (PDF gratuit)</b><span>La lettre à compléter quand un artisan ne reprend pas ses défauts ou ne revient plus.</span></a></div>
+  <div class="gl glc" style="margin-top:28px">{guides.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b></a>)}<a href={L('/modele-pv-reception-travaux/', here)}><b>Modèle de PV de réception de travaux (PDF gratuit)</b></a><a href={L('/modele-mise-en-demeure-artisan/', here)}><b>Modèle de mise en demeure à un artisan (PDF gratuit)</b></a></div>
 </div></section>
 <Faq items={d.faq.slice(0, 5)} title="Ce qu'on nous demande avant de commencer" />
 <div class="wrap" style="margin-top:-28px;padding-bottom:40px"><a href={L('/questions/', here)} style="color:var(--acc);font-weight:700">Toutes les questions →</a></div>
