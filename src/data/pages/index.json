@@ -1,7 +1,7 @@
 {
   "title": "Travaux Sans Piège — Suivi de travaux du particulier",
-  "description": "Suivi de travaux du particulier qui gère son chantier seul : quoi vérifier avant de payer, décennale des artisans contrôlée, devis vérifié gratuitement.",
-  "app": "Application de suivi de travaux pour les particuliers qui gèrent leur chantier eux-mêmes, sans maître d'œuvre : points à vérifier avant chaque paiement (photo, date, auteur), contrôle de la décennale de chaque artisan, réponses aux questions de chantier par Fernand, réception et suivi des garanties.",
+  "description": "Application de suivi de travaux du particulier qui gère son chantier seul : quoi vérifier avant de payer, décennale contrôlée, devis vérifié gratuitement.",
+  "app": "Application de suivi de travaux pour les particuliers qui gèrent leur chantier eux-mêmes, sans maître d'œuvre : points à vérifier avant chaque paiement (photo datée), documents rangés par artisan, attestation décennale lue et contrôlée, questions à Fernand, accès des artisans par lien, réception, garanties et dossier PDF du chantier.",
   "faq": [
     [
       "Quel acompte un artisan peut-il demander ?",
@@ -13,35 +13,35 @@
     ],
     [
       "Comment vérifier la décennale d'un artisan ?",
-      "L'attestation doit être datée de moins de trois mois, au format de l'arrêté du 5 janvier 2016, et lister des activités qui couvrent exactement les lots du devis. Un numéro de contrat sur le devis n'est pas une attestation. Travaux Sans Piège lit la pièce, la croise avec le devis et envoie en votre nom la demande de confirmation à l'assureur. Sans réponse sous cinq jours ouvrés, on vous le dit et vous décidez."
+      "Trois contrôles : l'attestation est au nom de l'entreprise du devis (même SIREN), elle est valable à la date d'ouverture de votre chantier, et ses activités couvrent exactement les lots du devis. Un numéro de contrat sur le devis n'est pas une attestation. Travaux Sans Piège lit la pièce et contrôle ces trois points pour vous : dates, activités, SIREN. Au moindre doute sur son authenticité, appelez l'assureur dont le nom figure dessus."
     ],
     [
       "Que faut-il vérifier avant de payer ?",
-      "Que le travail est fini, pas « presque ». Que ce qui va être recouvert — tuyaux, réseaux, chaînages, isolant — a été vu et photographié. Et que 5 % restent retenus jusqu'à la réception. Travaux Sans Piège liste les points de chaque étape, exige une photo datée par point, et ne donne le feu vert qu'ensuite."
+      "Que le travail est fini, pas « presque ». Que ce qui va être recouvert — tuyaux, réseaux, chaînages, isolant — a été vu et photographié. Et que 5 % restent retenus jusqu'à la réception. Travaux Sans Piège liste les points essentiels de chaque étape, vous demande une photo datée par point, et vous avertit si vous payez avant qu'ils soient vus."
     ],
     [
       "Travaux Sans Piège tient-il l'argent ?",
-      "Non. Vous payez vos artisans vous-même, comme d'habitude. L'outil vous dit quand et combien, bloque le feu vert tant que l'étape n'est pas vérifiée, et garde la chronologie photo → vérification → paiement. Pas d'intermédiaire financier, pas de commission."
+      "Non. Vous payez vos artisans vous-même, comme d'habitude. L'outil vous dit quand et combien, vous avertit tant que l'étape n'est pas vérifiée, et garde la chronologie photo → vérification → paiement. Pas d'intermédiaire financier, pas de commission."
     ],
     [
       "Est-ce que quelqu'un chez Kaërt lit mes pièces ou appelle mes artisans ?",
-      "Non. C'est un logiciel. Il prépare et envoie les demandes en votre nom — à l'assureur, à l'artisan — et range les réponses dans votre dossier. Si vous voulez un humain, le courtier en travaux du réseau CourtierTravaux.com vous rappelle dans l'heure : il voit votre dossier le temps de l'appel, puis l'accès se ferme."
+      "Non. C'est un logiciel : il lit vos pièces, prépare vos messages et range tout dans votre dossier. Personne chez Kaërt ne consulte votre chantier. Pour une question de structure ou un litige, Fernand vous dit quand faire appel à un professionnel."
     ],
     [
       "Et si je construis ma maison en lots séparés ?",
-      "Travaux Sans Piège couvre les douze étapes, du terrassement à la réception, avec les points à vérifier à chaque relais entre artisans, l'administratif (permis, dommages-ouvrage, déclaration d'ouverture, étude de sol, test d'étanchéité, Consuel, DAACT) et le carnet du logement pour la revente."
+      "Travaux Sans Piège couvre douze métiers, du gros œuvre aux finitions, avec les points à vérifier à chaque étape et à chaque relais entre artisans, la réception lot par lot, puis le dossier du chantier en PDF, qui devient le carnet du logement quand tout est reçu. Les démarches administratives (permis, dommages-ouvrage) restent les vôtres."
     ],
     [
       "Nous sommes deux à décider. Comment ça se passe ?",
-      "Vous invitez votre conjoint comme co-décideur : il vérifie et marque les paiements comme vous. Chaque action porte un seul nom, l'autre est prévenu dans la minute. Un parent qui s'y connaît peut suivre en lecture seule."
+      "Vous invitez votre conjoint, ou un proche qui s'y connaît, sans supplément : il voit et note tout comme vous — points, photos, paiements, journal. Le journal date chaque action. Vous pouvez retirer son accès à tout moment."
     ],
     [
       "Et mes artisans, ils doivent installer quelque chose ?",
-      "Rien. Ils reçoivent un SMS avec un lien vers leur page : dates à confirmer, pièces à déposer, points qui seront vérifiés. Ils ne voient que leur lot."
+      "Rien. Vous leur envoyez un lien, par SMS ou par message. Ils y voient leur lot et rien d'autre : les étapes, ce qui sera vérifié, ce qui est déjà payé. Ils signalent une étape terminée, déposent photos et facture, et vous êtes prévenu. Vous coupez le lien quand vous voulez."
     ],
     [
       "Combien coûte Travaux Sans Piège ?",
-      "L'outil de vérification de devis est gratuit. L'application, qui ouvre prochainement, se paie une seule fois pour tout le chantier, sans abonnement : 149 € pour des travaux jusqu'à 50 000 €, 349 € de 50 000 à 150 000 €, et 690 € au-delà de 150 000 € ou pour la construction d'une maison. L'accès dure jusqu'à un an après la réception."
+      "L'outil de vérification de devis est gratuit. Le suivi de chantier se paie une seule fois pour tout le chantier, sans abonnement : 149 € pour des travaux jusqu'à 50 000 €, 349 € de 50 000 à 150 000 €, et 690 € au-delà de 150 000 € ou pour la construction d'une maison. L'accès dure jusqu'à un an après la réception."
     ]
   ]
 }

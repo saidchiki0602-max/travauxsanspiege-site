@@ -1,7 +1,6 @@
 ---
-// Grille tarifaire complète + liste d'attente (page Tarif).
+// Grille tarifaire complète (accueil et page Tarif). Le bouton mène à l'appli, qui dit elle-même si la vente est ouverte.
 import { L } from '../lib/links';
-import Waitlist from './Waitlist.astro';
 const here = Astro.url.pathname;
 ---
   <div class="price">
@@ -17,7 +16,7 @@ const here = Astro.url.pathname;
       <a class="btn s" href={L('/verifier-un-devis/', here)} style="margin-top:20px;width:100%;border:1.5px solid var(--line)">Vérifier un devis</a>
     </div>
     <div class="pr main">
-      <div class="lbl">Offre Chantier · ouverture prochaine</div>
+      <div class="lbl">Offre Chantier</div>
       <div class="amt"><small style="display:block;margin-bottom:4px">à partir de</small>149 € <small>pour tout le chantier</small></div>
       <table class="tiers">
         <tr><td>Travaux jusqu'à 50 000 €</td><td>149 €</td></tr>
@@ -27,14 +26,14 @@ const here = Astro.url.pathname;
       <p class="fine" style="margin-top:8px">Un seul paiement, selon le montant total de vos devis. Pas d'abonnement.</p>
       <ul>
         <li>Toutes les étapes, tous les points à vérifier, toutes les photos</li>
-        <li>Décennale de chaque artisan confirmée auprès de l'assureur</li>
-        <li>Boîte chantier : devis, factures, attestations lus et rangés</li>
-        <li>Photos et questions illimitées · un courtier en travaux dans l'heure</li>
-        <li>Journal, exports PDF, carnet du logement</li>
+        <li>Attestation décennale de chaque artisan lue et contrôlée : dates, activités, SIREN</li>
+        <li>Devis, factures et attestations rangés par artisan, en photo ou en PDF</li>
+        <li>Vos questions à Fernand, photo à l'appui · un lien pour chaque artisan</li>
+        <li>Journal daté, PV de réception, dossier du chantier en PDF, puis carnet du logement</li>
         <li>Jusqu'à <b>un an après la réception</b> — le temps de la garantie de parfait achèvement</li>
-        <li>À deux : votre conjoint vérifie et paie aussi, chaque action porte un nom</li>
+        <li>À deux : votre conjoint suit et note tout, sans supplément</li>
       </ul>
-      <Waitlist full />
+      <a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/" style="margin-top:20px;width:100%">Commencer mon suivi</a>
     </div>
   </div>
   <div class="nomoney">🔒<div><b>Travaux Sans Piège ne détient jamais votre argent.</b> Vous payez vos artisans vous-même, par virement ou chèque. L'outil vous dit quand, combien, et garde la preuve. Pas d'intermédiaire financier, pas de commission sur les travaux.</div></div>
