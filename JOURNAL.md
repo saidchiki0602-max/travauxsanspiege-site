@@ -1,6 +1,8 @@
 # Journal des modifications — travauxsanspiege.fr
 
 ## 15/12/2026
+- Référencement : 4 descriptions ramenées sous 155 caractères (vérifier un devis, comment ça marche, malfaçon, travaux supplémentaires) ; description des mentions légales complétée.
+- Contrôle automatique : une description de plus de 155 caractères bloque désormais la mise en ligne.
 - Réassurance : bloc « Qui est derrière » sur l'accueil, ligne légale en pied de page (SIREN, RCS, contact, sans la commune), rappel du remboursement sous 14 jours près du dernier bouton.
 - Un seul bouton principal partout : « Commencer mon suivi » (menu, haut et bas de page) ; la vérification de devis passe en second.
 - Design : fond rayé retiré du haut de page, « Un produit Kaërt » retiré du menu, carte gratuite du tarif resserrée, vide entre guides et questions réduit.

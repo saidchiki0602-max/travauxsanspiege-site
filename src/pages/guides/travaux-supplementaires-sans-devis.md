@@ -2,7 +2,7 @@
 layout: ../../layouts/Guide.astro
 slug: travaux-supplementaires-sans-devis
 title: "Travaux supplémentaires sans devis : faut-il payer ?"
-description: "Travaux supplémentaires sans devis : un supplément ne se paie que s'il a été commandé avant ou accepté clairement après. Que répondre, et le piège à éviter."
+description: "Travaux supplémentaires sans devis : un supplément ne se paie que s'il a été commandé avant ou accepté clairement après. Que répondre, le piège à éviter."
 h1: "Travaux supplémentaires sans devis : faut-il payer la facture ?"
 lead: "La facture dépasse le devis de 1 800 €, pour des travaux « qu'il a bien fallu faire ». Devez-vous payer ? La règle tient en une phrase, et elle vous protège, à condition de ne pas la perdre par un geste que presque tout le monde fait."
 tldr: "Un supplément ne se paie que s'il a été <strong>commandé avant d'être fait</strong>, ou <strong>accepté clairement après</strong>. C'est à l'artisan de le prouver, et <strong>par écrit au-delà de 1 500 €</strong>. Ce qui était nécessaire pour finir l'ouvrage prévu est <strong>compris dans le prix du devis</strong>. Le piège : <strong>payer la facture sans rien dire</strong>, c'est accepter le supplément. Payez ce qui était au devis, contestez le reste <strong>par écrit</strong>."

@@ -2,7 +2,7 @@
 layout: ../../layouts/Guide.astro
 slug: malfacon-travaux-que-faire
 title: "Malfaçon de travaux : que faire, étape par étape"
-description: "Malfaçon de travaux, que faire ? Constater, écrire, mettre en demeure, faire jouer la garantie de parfait achèvement, puis conciliateur, expert ou tribunal."
+description: "Malfaçon de travaux, que faire ? Constater, écrire, mettre en demeure, faire jouer la garantie de parfait achèvement, puis conciliateur ou tribunal."
 h1: "Malfaçon de travaux : que faire, dans quel ordre, et dans quels délais"
 lead: "Des travaux mal faits ne se règlent ni par téléphone ni en refusant de payer sans rien dire. Ils se règlent par écrit, dans un ordre précis, et la marche à suivre dépend d'une seule question : la réception a-t-elle eu lieu ?"
 tldr: "<strong>Photographiez</strong> le défaut et <strong>écrivez</strong> à l'artisan. Sans réponse, <strong>mise en demeure</strong> par lettre recommandée, avec un délai. <strong>Avant la réception</strong> : ne payez pas la part concernée et ne signez pas sans réserve. <strong>Dans l'année qui suit</strong> : garantie de parfait achèvement. Ensuite, selon le défaut : garantie de 2 ans ou décennale. Si rien ne bouge : conciliateur de justice (gratuit), expert, puis tribunal."
