@@ -1,5 +1,14 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 15/12/2026
+- Réassurance : bloc « Qui est derrière » sur l'accueil, ligne légale en pied de page (SIREN, RCS, contact, sans la commune), rappel du remboursement sous 14 jours près du dernier bouton.
+- Un seul bouton principal partout : « Commencer mon suivi » (menu, haut et bas de page) ; la vérification de devis passe en second.
+- Design : fond rayé retiré du haut de page, « Un produit Kaërt » retiré du menu, carte gratuite du tarif resserrée, vide entre guides et questions réduit.
+- Exemples marqués « Exemple » (carte du haut de page, message à l'artisan).
+- Questions : remboursement, lieu de conservation des documents.
+- Vidéo de 35 secondes (exemple d'un paiement vérifié, sans son) ajoutée sous « Ce que fait l'application ».
+- Non fait : médiateur de la consommation (pas encore désigné), téléphone, avis clients.
+
 ## 11/12/2026
 - Les 25 pages utiles renvoyées à Bing Webmaster.
 

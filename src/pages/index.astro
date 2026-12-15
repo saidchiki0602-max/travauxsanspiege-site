@@ -16,12 +16,12 @@ import Pricing from '../components/Pricing.astro';
     <div class="lbl">Application de suivi de chantier pour particuliers</div>
     <h1 style="margin-top:14px">Vos travaux, sans vous faire avoir.<span style="display:block;font-size:.42em;font-weight:600;letter-spacing:-.01em;color:rgba(255,255,255,.88);margin-top:14px;line-height:1.35">Le suivi de travaux du particulier qui gère son chantier lui-même, sans maître d'œuvre.</span></h1>
     <p>Quand un artisan demande à être payé, l'appli vous dit quoi vérifier d'abord. Vous payez le bon montant, au bon moment, et vous gardez la preuve.</p>
-    <div class="cta"><a class="btn w" href="https://app.travauxsanspiege.fr/">Découvrir l'appli</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a></div>
+    <div class="cta"><a class="btn w" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a></div>
     <div class="fine">Sur votre téléphone · <b>un prix par chantier, sans abonnement</b></div>
   </div>
   <div class="ph" aria-hidden="true">
     <div class="card">
-      <div class="lbl">Fernand · le plombier demande un paiement</div>
+      <div class="lbl">Exemple · le plombier demande un paiement</div>
       <h3>2 400 € demandés. Pas encore.</h3>
       <p>Un point n'est pas vu, et après, c'est sous le carrelage.</p>
       <div class="chk on"><div class="bx">✓</div><div>Aucune fuite aux raccords<span class="pf">Vu par Sophie · ven. 18:40 · 2 photos</span></div></div>
@@ -42,6 +42,7 @@ import Pricing from '../components/Pricing.astro';
 <section class="how" id="comment"><div class="wrap">
   <div class="lbl">Ce que fait l'application</div>
   <h2 style="margin-top:12px">Les réflexes d'un maître d'œuvre, dans votre poche. Pas un service, pas un intermédiaire.</h2>
+  <video controls muted playsinline preload="none" poster="/video/poster.jpg" width="1280" height="720" style="display:block;width:100%;max-width:880px;height:auto;border-radius:22px;margin-top:30px;box-shadow:var(--sh2)" aria-label="Travaux Sans Piège en 35 secondes : exemple d'un paiement vérifié"><source src="/video/travaux-sans-piege.mp4" type="video/mp4" /></video>
   <div style="margin-top:34px">
     <div class="step"><div class="num">1</div><div><h3>Avant chaque paiement, les points à vérifier, avec une photo par point</h3><span class="tag ac">Preuve datée</span></div></div>
     <div class="step"><div class="num">2</div><div><h3>Le bon montant au bon moment : 30 % à la commande, 65 % à l'étape, 5 % à la réception</h3><span class="tag ac">Vous payez vous-même</span></div></div>
@@ -100,23 +101,38 @@ import Pricing from '../components/Pricing.astro';
     <p style="margin-top:14px"><a href={L('/comment-ca-marche/', here)} style="color:var(--acc);font-weight:700">Comment ça se passe pour l'artisan →</a></p>
   </div>
   <div class="sms">
-    <div class="meta">Message de Sophie & Marc</div>
+    <div class="meta">Exemple de message envoyé à l'artisan</div>
     <div class="b">Bonjour Yann, voici votre espace pour la plomberie de notre salle de bain : vos étapes, ce qu'on vérifiera, et où déposer votre facture. <b>Ouvrir mon espace →</b></div>
   </div>
 </div></section>
 
-<section id="guides" style="padding-top:0"><div class="wrap">
+<section id="guides" style="padding-top:0;padding-bottom:0"><div class="wrap">
   <div class="lbl">Guides</div>
   <h2 style="margin-top:12px">Ce qu'un maître d'œuvre vous dirait, écrit noir sur blanc.</h2>
   <div class="gl glc" style="margin-top:28px">{guides.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b></a>)}<a href={L('/modele-pv-reception-travaux/', here)}><b>Modèle de PV de réception de travaux (PDF gratuit)</b></a><a href={L('/modele-mise-en-demeure-artisan/', here)}><b>Modèle de mise en demeure à un artisan (PDF gratuit)</b></a></div>
 </div></section>
 <Faq items={d.faq.slice(0, 5)} title="Ce qu'on nous demande avant de commencer" />
 <div class="wrap" style="margin-top:-28px;padding-bottom:40px"><a href={L('/questions/', here)} style="color:var(--acc);font-weight:700">Toutes les questions →</a></div>
+<!-- ░░ QUI EST DERRIÈRE ░░ -->
+<section class="qui" id="qui"><div class="wrap"><div class="box">
+  <div>
+    <div class="lbl">Qui est derrière</div>
+    <h2 style="margin-top:10px">Une entreprise bretonne, pas une plateforme anonyme.</h2>
+    <p>Travaux Sans Piège est édité par Kaërt Groupe, société immatriculée au RCS de Rennes, qui conçoit des outils pour le bâtiment. Une question avant ou après l'achat : <a href="mailto:contact@travauxsanspiege.fr" style="color:var(--acc);font-weight:700">contact@travauxsanspiege.fr</a>.</p>
+  </div>
+  <ul>
+    <li>14 jours pour changer d'avis, remboursé en totalité</li>
+    <li>Paiement par carte sécurisé (Stripe)</li>
+    <li>Vos documents dans un espace privé, hébergé en Europe</li>
+    <li>Aucune commission, votre argent reste chez vous</li>
+  </ul>
+</div></div></section>
 <!-- ░░ FINAL ░░ -->
 <section class="final" id="final"><div class="wrap">
-  <h2>Commencez par le devis que vous avez sous les yeux.</h2>
-  <p>Deux minutes, sans compte. Vous saurez s'il faut signer, négocier, ou chercher ailleurs — et vous aurez le message prêt.</p>
-  <div class="cta"><a class="btn w" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a><a class="btn gh" href="https://app.travauxsanspiege.fr/">Découvrir l'appli</a></div>
+  <h2>Ne payez plus rien sans avoir vérifié.</h2>
+  <p>Un seul paiement pour tout le chantier, à partir de 149 €. Pas encore décidé ? Commencez par le devis que vous avez sous les yeux : deux minutes, sans compte.</p>
+  <div class="cta"><a class="btn w" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a></div>
+  <p style="font-size:14px;margin-top:18px">Paiement sécurisé par carte · 14 jours pour changer d'avis, remboursement intégral</p>
 </div></section>
 
 </Base>

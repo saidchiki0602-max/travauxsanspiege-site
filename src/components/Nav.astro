@@ -11,11 +11,11 @@ const here = Astro.url.pathname;
     <li><a href={L('/tarif/', here)}>Tarif</a></li>
     <li><a href={L('/questions/', here)}>Questions</a></li>
   </ul>
-  <span class="kaert">Un produit Kaërt</span>
-  <a class="btn p" href={L('/verifier-un-devis/', here)} style="padding:11px 18px;font-size:14.5px">Vérifier un devis</a>
+  <a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/" style="padding:11px 18px;font-size:14.5px">Commencer mon suivi</a>
   <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mob"><span></span><span></span><span></span></button>
 </div>
 <div class="mob" id="mob" hidden>
+  <a href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a>
   <a href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a>
   <a href={L('/comment-ca-marche/', here)}>Comment ça marche</a>
   <a href={L('/guides/', here)}>Guides</a>
