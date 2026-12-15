@@ -302,5 +302,79 @@
     ],
     "intention": "Un particulier qui prépare une construction, une extension ou une grosse rénovation et se demande s'il doit prendre la DO, quand et à quel prix.",
     "pourquoi": "Recherche à 1 000-10 000 par mois (particulier), 100-1 000 (obligatoire, prix), 50 suggestions Google ; aucune page sur le site ; question posée avant le chantier, au moment où l'appli sert (relevé du 9 déc. 2026)."
+  },
+  "_concurrents": {
+    "releve": "2026-12-15",
+    "note": "Relevé complet : PDF « Travaux Sans Piège - Référencement - Étude concurrence ». À refaire tous les trois mois.",
+    "liste": [
+      {
+        "nom": "Chantiers Facile",
+        "site": "chantiers-facile.fr",
+        "cible": "particuliers et artisans",
+        "vend": "tâches et liste de courses par IA, normes, budget",
+        "prix": "gratuit jusqu'à 3 chantiers, 4,99 €/mois"
+      },
+      {
+        "nom": "DomuTrack",
+        "site": "domutrack.fr",
+        "cible": "particuliers, construction ou rénovation",
+        "vend": "suivi du budget, devis et factures par lot",
+        "prix": "gratuit",
+        "preuves": "+400 projets"
+      },
+      {
+        "nom": "Briquette",
+        "site": "briquette.fr",
+        "cible": "particuliers qui rénovent",
+        "vend": "budget, tâches, photos par pièce",
+        "prix": "gratuit pour 1 projet"
+      },
+      {
+        "nom": "BuildIQ",
+        "site": "mybuildiq.com/fr",
+        "cible": "particulier qui fait construire",
+        "vend": "budget, documents, étapes, IA, calculateur",
+        "prix": "non affiché"
+      },
+      {
+        "nom": "GérerMonChantier",
+        "site": "gerermonchantier.fr",
+        "cible": "particuliers en rénovation",
+        "vend": "planning, budget, vérification de devis",
+        "prix": "12 €/mois par chantier"
+      },
+      {
+        "nom": "Advease",
+        "site": "advease.fr",
+        "cible": "pros et particuliers",
+        "vend": "pilotage de chantier à plusieurs",
+        "prix": "non affiché, pas sorti"
+      },
+      {
+        "nom": "mon-chantier.fr",
+        "site": "mon-chantier.fr",
+        "cible": "artisans et maîtres d'œuvre d'abord",
+        "vend": "espace client par chantier",
+        "prix": "gratuit pour le particulier"
+      },
+      {
+        "nom": "Murmur",
+        "site": "murmurapp.fr",
+        "cible": "ceux qui font les travaux eux-mêmes",
+        "vend": "chiffrage, matériaux, guides de pose",
+        "prix": "compte gratuit"
+      },
+      {
+        "nom": "Construires.fr",
+        "site": "construires.fr",
+        "cible": "particuliers avant signature",
+        "vend": "analyse d'un devis par un professionnel",
+        "prix": "à partir de 390 € TTC par devis"
+      }
+    ],
+    "requetes_a_ajouter": [
+      "application suivi budget travaux",
+      "application suivi rénovation"
+    ]
   }
 }
