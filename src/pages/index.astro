@@ -13,8 +13,7 @@ import Pricing from '../components/Pricing.astro';
 <script type="application/ld+json" slot="head" set:html={JSON.stringify(app)} />
 <header class="hero"><div class="wrap">
   <div>
-    <div class="lbl">Application de suivi de chantier pour particuliers</div>
-    <h1 style="margin-top:14px">Vos travaux, sans vous faire avoir.<span style="display:block;font-size:.42em;font-weight:600;letter-spacing:-.01em;color:rgba(255,255,255,.88);margin-top:14px;line-height:1.35">Le suivi de travaux du particulier qui gère son chantier lui-même, sans maître d'œuvre.</span></h1>
+    <h1 style="margin-top:0"><span class="lbl" style="display:block;font-family:var(--body);line-height:1.5;margin-bottom:14px">Application de suivi de chantier pour particuliers</span>Vos travaux, sans vous faire avoir.<span style="display:block;font-size:.42em;font-weight:600;letter-spacing:-.01em;color:rgba(255,255,255,.88);margin-top:14px;line-height:1.35">Le suivi de travaux du particulier qui gère son chantier lui-même, sans maître d'œuvre.</span></h1>
     <p>Quand un artisan demande à être payé, l'appli vous dit quoi vérifier d'abord. Vous payez le bon montant, au bon moment, et vous gardez la preuve.</p>
     <div class="cta"><a class="btn w" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a></div>
     <div class="fine">Sur votre téléphone · <b>un prix par chantier, sans abonnement</b></div>

@@ -1,17 +1,17 @@
 {
   "_note": "Étude de pertinence par page : requête principale visée, variantes, intention, pourquoi. Les volumes seront remplacés par les données Search Console dès qu'elles existent.",
   "index": {
-    "requete": "suivi de travaux particulier",
+    "requete": "application de suivi de chantier",
     "variantes": [
+      "application de suivi de chantier pour particuliers",
       "application suivi travaux particulier",
-      "gérer ses travaux soi-même",
+      "suivi de travaux du particulier",
       "gérer son chantier sans maître d'œuvre",
-      "coordonner plusieurs artisans",
       "payer artisan par étape",
       "travaux sans se faire avoir"
     ],
     "intention": "Un particulier qui rénove ou construit sans maître d'œuvre et a peur de se faire avoir. Intention mixte : information puis outil.",
-    "pourquoi": "Les requêtes « application suivi travaux » sont tenues par des acteurs généralistes ; on prend l'angle « sans se faire avoir » et « payer à l'étape », qui sont les vraies peurs. La marque elle-même porte la promesse, ce qui aide aussi la publicité."
+    "pourquoi": "Corrigé le 15 déc. 2026. La page Google réelle de « application de suivi de chantier pour particulier » montre trois concurrents récents (Advease, GérerMonChantier, mon-chantier.fr) qui portent la recherche sur leur accueil ; aucun n'affiche d'avis ni de clients. L'accueil, page la plus forte du site, porte donc la recherche (titre, H1, description). L'angle « sans se faire avoir » reste l'accroche."
   },
   "verifier-un-devis": {
     "requete": "vérifier un devis de travaux",
@@ -126,16 +126,16 @@
     "pourquoi": "Page dédiée au prix : la section de l'accueil ne pouvait pas se positionner seule. Les requêtes de prix sont proches de l'achat et la comparaison avec un maître d'œuvre joue en notre faveur."
   },
   "comment-ca-marche": {
-    "requete": "application de suivi de chantier",
+    "requete": "comment fonctionne Travaux Sans Piège",
     "variantes": [
-      "application de suivi de chantier pour particulier",
       "points à vérifier avant chaque paiement",
       "photo datée",
       "décennale",
-      "sans maître d'œuvre"
+      "sans maître d'œuvre",
+      "application de suivi de chantier"
     ],
     "intention": "Un particulier qui cherche un outil pour suivre ses travaux et veut comprendre ce qu'il fait concrètement.",
-    "pourquoi": "Les résultats actuels ne montrent que des logiciels pour professionnels. Une page qui décrit le fonctionnement pour un particulier n'a pas de concurrent direct."
+    "pourquoi": "Corrigé le 15 déc. 2026. Cette page visait « application de suivi de chantier » : zéro affichage en un mois (Search Console), et elle gênait l'accueil. Elle explique maintenant le fonctionnement et soutient l'accueil par ses liens."
   },
   "questions": {
     "requete": "questions fréquentes travaux particulier",

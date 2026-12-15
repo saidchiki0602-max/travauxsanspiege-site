@@ -1,6 +1,9 @@
 # Journal des modifications — travauxsanspiege.fr
 
 ## 15/12/2026
+- Référencement, correction de fond : la recherche « application de suivi de chantier pour particuliers » passe sur l'accueil (titre, H1, description). Elle était sur « Comment ça marche », qui faisait zéro affichage dessus en un mois.
+- « Comment ça marche » : nouveau titre et H1 (« Comment fonctionne Travaux Sans Piège »), pour ne plus gêner l'accueil.
+- Étude de mots-clés corrigée : trois concurrents récents relevés sur cette recherche (Advease, GérerMonChantier, mon-chantier.fr).
 - Référencement : 4 descriptions ramenées sous 155 caractères (vérifier un devis, comment ça marche, malfaçon, travaux supplémentaires) ; description des mentions légales complétée.
 - Contrôle automatique : une description de plus de 155 caractères bloque désormais la mise en ligne.
 - Réassurance : bloc « Qui est derrière » sur l'accueil, ligne légale en pied de page (SIREN, RCS, contact, sans la commune), rappel du remboursement sous 14 jours près du dernier bouton.
