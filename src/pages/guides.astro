@@ -13,6 +13,7 @@ const list = { "@context": "https://schema.org", "@type": "ItemList", itemListEl
     <div class="lbl">Guides travaux</div>
     <h1>{d.h1}</h1>
     <p class="lead">{d.lead}</p>
+    <p class="hcta"><a class="btn p" href={L('/verifier-un-devis/', here)}>Vérifier mon devis gratuitement</a></p>
   </div></header>
   <section><div class="wrap">
     <div class="gl">{guides.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
