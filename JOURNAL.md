@@ -1,6 +1,7 @@
 # Journal des modifications — travauxsanspiege.fr
 
 ## 15/12/2026
+- Réseaux sociaux mis en avant : bandeau « Suivez Travaux Sans Piège » en haut du pied de page, sur toutes les pages, avec boutons Instagram, Facebook et LinkedIn (le lien Instagram était caché dans la ligne des mentions légales). Facebook et LinkedIn ajoutés aux données lues par Google (sameAs).
 - Étude concurrence faite (neuf acteurs relevés, PDF) et ajoutée à l'étude de mots-clés. Règle ajoutée à la méthode : la liste des concurrents avant les mots-clés.
 - Référencement, correction de fond : la recherche « application de suivi de chantier pour particuliers » passe sur l'accueil (titre, H1, description). Elle était sur « Comment ça marche », qui faisait zéro affichage dessus en un mois.
 - « Comment ça marche » : nouveau titre et H1 (« Comment fonctionne Travaux Sans Piège »), pour ne plus gêner l'accueil.
