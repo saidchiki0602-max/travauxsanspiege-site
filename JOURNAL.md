@@ -1,6 +1,7 @@
 # Journal des modifications — travauxsanspiege.fr
 
 ## 15/12/2026
+- Design : haut de la page d'accueil resserré (moins de vide au-dessus du titre) pour que les deux boutons soient visibles sans descendre sur un écran d'ordinateur portable. Le deuxième bouton était coupé.
 - Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Vérifier mon devis gratuitement »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans). Boutons ajoutés en haut des pages Tarif, Comment ça marche et Guides.
 - Réseaux sociaux mis en avant : bandeau « Suivez Travaux Sans Piège » en haut du pied de page, sur toutes les pages, avec boutons Instagram, Facebook et LinkedIn (le lien Instagram était caché dans la ligne des mentions légales). Facebook et LinkedIn ajoutés aux données lues par Google (sameAs).
 - Étude concurrence faite (neuf acteurs relevés, PDF) et ajoutée à l'étude de mots-clés. Règle ajoutée à la méthode : la liste des concurrents avant les mots-clés.
