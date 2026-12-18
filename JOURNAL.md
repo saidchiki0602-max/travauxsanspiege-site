@@ -1,5 +1,8 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 18/12/2026
+- Guide « Construire sa maison sans constructeur » renforcé (21e sur Google, le plus proche de la 1re page, client de l'offre à 690 €) : section sur le prêt sans constructeur, calendrier des paiements lot par lot, fin de page qui dit ce que l'appli fait et son prix, 2 questions FAQ. Pourquoi : règle « attirer des clients, pas des curieux » appliquée après tri des 89 recherches de la Search Console.
+
 ## 15/12/2026
 - Design : haut de la page d'accueil resserré (moins de vide au-dessus du titre) pour que les deux boutons soient visibles sans descendre sur un écran d'ordinateur portable. Le deuxième bouton était coupé.
 - Appels à l'action : barre fixe en bas d'écran sur téléphone, sur toutes les pages (bouton « Vérifier mon devis gratuitement »). Pourquoi : le bouton du menu est caché sur mobile, aucun appel à l'action n'était visible pendant la lecture des pages longues (jusqu'à 20 écrans). Boutons ajoutés en haut des pages Tarif, Comment ça marche et Guides.
