@@ -1,6 +1,10 @@
 # Journal des modifications — travauxsanspiege.fr
 
 ## 18/12/2026
+- Guide « Acompte » recentré sur la recherche « acompte travaux » (100 à 1 000 recherches/mois, la page était 84e-99e) : nouveau titre, exemple chiffré sur un devis de 12 000 €, 1 question FAQ.
+- Nouveaux guides : « Comparer des devis de travaux : la méthode en 6 points » et « Prix d'un maître d'œuvre pour un particulier, et alternatives ». Choisis après mesure des volumes de recherche (planificateur Google) : uniquement des recherches de futurs clients. Ajoutés au sitemap, à llms.txt, aux liens « à lire aussi ».
+- Abandonné après mesure : page « points à contrôler sur un devis » (recherche trop rare).
+- Téléphone : tableaux à 4 colonnes resserrés (débordaient de 2 pixels).
 - Guide « Construire sa maison sans constructeur » renforcé (21e sur Google, le plus proche de la 1re page, client de l'offre à 690 €) : section sur le prêt sans constructeur, calendrier des paiements lot par lot, fin de page qui dit ce que l'appli fait et son prix, 2 questions FAQ. Pourquoi : règle « attirer des clients, pas des curieux » appliquée après tri des 89 recherches de la Search Console.
 
 ## 15/12/2026

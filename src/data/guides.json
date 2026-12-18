@@ -12,13 +12,13 @@
   },
   {
     "slug": "acompte-artisan",
-    "short": "Acompte artisan",
-    "title": "Acompte artisan : combien payer à la signature du devis ?",
+    "short": "Acompte travaux",
+    "title": "Acompte travaux : combien verser à l'artisan à la signature ?",
     "teaser": "30 % à la commande, pourquoi pas plus, et quoi répondre à un artisan qui demande 50 %.",
     "voisins": [
+      "comparer-devis-travaux",
       "valider-un-devis-travaux",
-      "verifier-decennale-artisan",
-      "travaux-supplementaires-sans-devis"
+      "verifier-decennale-artisan"
     ]
   },
   {
@@ -104,9 +104,20 @@
     "title": "Valider un devis de travaux : 8 points avant de signer",
     "teaser": "Ce que la signature engage, les huit points à relire, la rétractation et les phrases à faire ajouter.",
     "voisins": [
+      "comparer-devis-travaux",
       "acompte-artisan",
-      "verifier-decennale-artisan",
-      "travaux-supplementaires-sans-devis"
+      "verifier-decennale-artisan"
+    ]
+  },
+  {
+    "slug": "comparer-devis-travaux",
+    "short": "Comparer des devis",
+    "title": "Comparer des devis de travaux : la méthode en 6 points",
+    "teaser": "Remettre deux ou trois devis sur la même base, lire les écarts de prix, faire chiffrer ce qui manque.",
+    "voisins": [
+      "valider-un-devis-travaux",
+      "acompte-artisan",
+      "duree-validite-devis"
     ]
   },
   {
@@ -122,10 +133,26 @@
     "teaser": "Les signes qui alertent, la confirmation par l'assureur, et quoi faire avant, pendant ou après les travaux."
   },
   {
+    "slug": "prix-maitre-d-oeuvre-particulier",
+    "short": "Prix d'un maître d'œuvre",
+    "title": "Prix d'un maître d'œuvre pour un particulier, et alternatives",
+    "teaser": "Honoraires au pourcentage ou au forfait, exemples chiffrés, mission partielle, et ce qu'il faut faire soi-même pour s'en passer.",
+    "voisins": [
+      "etre-son-propre-maitre-d-oeuvre",
+      "suivre-son-chantier-seul",
+      "construire-maison-lots-separes"
+    ]
+  },
+  {
     "slug": "etre-son-propre-maitre-d-oeuvre",
     "short": "Sans maître d'œuvre",
     "title": "Être son propre maître d'œuvre : ce que ça implique",
-    "teaser": "Ce qu'on économise, les responsabilités et assurances qui restent sur vous, et quand il vaut mieux déléguer."
+    "teaser": "Ce qu'on économise, les responsabilités et assurances qui restent sur vous, et quand il vaut mieux déléguer.",
+    "voisins": [
+      "prix-maitre-d-oeuvre-particulier",
+      "suivre-son-chantier-seul",
+      "construire-maison-lots-separes"
+    ]
   },
   {
     "slug": "duree-validite-devis",

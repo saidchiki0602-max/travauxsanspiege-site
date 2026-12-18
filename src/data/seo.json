@@ -36,8 +36,9 @@
     "pourquoi": "Ce sont les guides qui portent les requêtes ; le sommaire assure le maillage et le schéma ItemList."
   },
   "guides/acompte-artisan": {
-    "requete": "acompte artisan",
+    "requete": "acompte travaux",
     "variantes": [
+      "acompte artisan",
       "acompte devis travaux",
       "plafond acompte 15 % travaux",
       "acompte 50 % artisan",
@@ -46,7 +47,7 @@
       "acompte démarchage à domicile"
     ],
     "intention": "Un particulier à qui l'artisan demande un acompte élevé. Question très fréquente, réponse attendue chiffrée.",
-    "pourquoi": "La réponse « 30 % » est donnée dès la première ligne (ce que les IA reprennent), avec les textes qui la sécurisent. Angle propre : démentir le faux « plafond légal de 15 % sous 12 000 € » repris par plusieurs sites sans source — être la source juste sur une erreur qui circule est ce que les moteurs et les IA citent."
+    "pourquoi": "La réponse « 30 % » est donnée dès la première ligne (ce que les IA reprennent), avec les textes qui la sécurisent. Angle propre : démentir le faux « plafond légal de 15 % sous 12 000 € » repris par plusieurs sites sans source — être la source juste sur une erreur qui circule est ce que les moteurs et les IA citent. 18 déc. 2026 : requête principale passée à « acompte travaux » (100-1 000 recherches/mois, planificateur Google) ; la page était 84e-99e."
   },
   "guides/verifier-decennale-artisan": {
     "requete": "vérifier décennale artisan",
@@ -302,6 +303,28 @@
     ],
     "intention": "Un particulier qui prépare une construction, une extension ou une grosse rénovation et se demande s'il doit prendre la DO, quand et à quel prix.",
     "pourquoi": "Recherche à 1 000-10 000 par mois (particulier), 100-1 000 (obligatoire, prix), 50 suggestions Google ; aucune page sur le site ; question posée avant le chantier, au moment où l'appli sert (relevé du 9 déc. 2026)."
+  },
+  "guides/comparer-devis-travaux": {
+    "requete": "comparer devis travaux",
+    "variantes": [
+      "comparer des devis",
+      "comment comparer deux devis",
+      "écart de prix devis travaux",
+      "quel devis choisir"
+    ],
+    "intention": "Un particulier qui a deux ou trois devis en main et doit choisir : le moment exact de l'achat.",
+    "pourquoi": "« comparer devis travaux » : 10-100 recherches/mois (planificateur Google, 18 déc. 2026). Petit volume mais futur client ; mène à l'outil gratuit."
+  },
+  "guides/prix-maitre-d-oeuvre-particulier": {
+    "requete": "prix maître d'œuvre",
+    "variantes": [
+      "maître d'œuvre pour particulier",
+      "honoraires maître d'œuvre",
+      "tarif maître d'œuvre",
+      "se passer de maître d'œuvre"
+    ],
+    "intention": "Un particulier qui hésite à payer un maître d'œuvre pour son chantier.",
+    "pourquoi": "« prix maître d'œuvre » : 10-100 recherches/mois ; « maître d'œuvre pour particulier » : 40 affichages Search Console en 3 mois sans page dédiée. L'appli est l'alternative."
   },
   "_concurrents": {
     "releve": "2026-12-15",
