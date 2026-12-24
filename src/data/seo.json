@@ -326,6 +326,28 @@
     "intention": "Un particulier qui hésite à payer un maître d'œuvre pour son chantier.",
     "pourquoi": "« prix maître d'œuvre » : 10-100 recherches/mois ; « maître d'œuvre pour particulier » : 40 affichages Search Console en 3 mois sans page dédiée. L'appli est l'alternative."
   },
+  "guides/etapes-construction-maison": {
+    "requete": "étapes construction maison",
+    "variantes": [
+      "planning construction maison",
+      "ordre des travaux construction maison",
+      "étapes de construction d'une maison",
+      "hors d'eau hors d'air"
+    ],
+    "intention": "Quelqu'un qui fait construire, ou va le faire, et veut l'ordre des travaux et les délais.",
+    "pourquoi": "« étapes construction maison » et « planning construction maison » : 100-1 000 recherches/mois chacune, concurrence faible à moyenne (planificateur Google, 24 déc. 2026). Thème où le site est déjà bien placé (construire sans constructeur : 18e)."
+  },
+  "guides/autoconstruction-maison": {
+    "requete": "autoconstruction",
+    "variantes": [
+      "autoconstruction maison",
+      "construire sa maison soi-même",
+      "peut-on construire sa maison soi-même",
+      "autoconstruction assurance"
+    ],
+    "intention": "Quelqu'un qui envisage de construire lui-même tout ou partie de sa maison.",
+    "pourquoi": "« autoconstruction », « autoconstruction maison », « construire sa maison soi même » : 100-1 000 recherches/mois chacune (planificateur Google, 24 déc. 2026). Le site est déjà 3e-4e sur des variantes sans page dédiée."
+  },
   "_concurrents": {
     "releve": "2026-12-15",
     "note": "Relevé complet : PDF « Travaux Sans Piège - Référencement - Étude concurrence ». À refaire tous les trois mois.",

@@ -1,5 +1,12 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 24/12/2026
+- 2 nouveaux guides sur le thème où le site est déjà bien placé (construire ou piloter soi-même, sans maître d'œuvre) : « Étapes de construction d'une maison : ordre et planning » et « Autoconstruction : ce qu'on peut faire soi-même, ou pas ». Choisis après mesure des volumes (planificateur Google, 100 à 1 000 recherches/mois chacun). Pourquoi : sur Conformité Travaux, les guides précis sur un sujet peu disputé sont arrivés en 1re page ; ici, les sujets généraux (devis, acompte) restent en 8e-10e page.
+- Reliés au guide « Construire sa maison sans constructeur », ajoutés au sitemap, à llms.txt et à seo.json.
+- Les durées du planning type sont des ordres de grandeur, à faire relire par Saïd.
+- Téléphone : les mots longs se coupent dans les tableaux (un tableau débordait de 3 pixels).
+- Décision : plus de nouveaux guides sur le devis ou l'acompte ; sujet « responsabilité entre artisans en lots séparés » abandonné (recherche trop rare).
+
 ## 18/12/2026
 - Guide « Acompte » recentré sur la recherche « acompte travaux » (100 à 1 000 recherches/mois, la page était 84e-99e) : nouveau titre, exemple chiffré sur un devis de 12 000 €, 1 question FAQ.
 - Nouveaux guides : « Comparer des devis de travaux : la méthode en 6 points » et « Prix d'un maître d'œuvre pour un particulier, et alternatives ». Choisis après mesure des volumes de recherche (planificateur Google) : uniquement des recherches de futurs clients. Ajoutés au sitemap, à llms.txt, aux liens « à lire aussi ».

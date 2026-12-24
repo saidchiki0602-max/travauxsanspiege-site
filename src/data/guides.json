@@ -60,9 +60,31 @@
     "title": "Construire sa maison sans constructeur, en lots séparés : les 12 étapes",
     "teaser": "Sans constructeur ni maître d'œuvre : l'ordre des corps de métier et ce qu'on vérifie à chaque relais.",
     "voisins": [
-      "suivre-son-chantier-seul",
-      "verifier-decennale-artisan",
-      "acompte-artisan"
+      "etapes-construction-maison",
+      "autoconstruction-maison",
+      "etre-son-propre-maitre-d-oeuvre"
+    ]
+  },
+  {
+    "slug": "etapes-construction-maison",
+    "short": "Étapes de construction",
+    "title": "Étapes de construction d'une maison : ordre et planning",
+    "teaser": "Les étapes dans l'ordre, du terrain à la réception, un planning type et ce qui fait vraiment déraper un chantier.",
+    "voisins": [
+      "construire-maison-lots-separes",
+      "autoconstruction-maison",
+      "suivre-son-chantier-seul"
+    ]
+  },
+  {
+    "slug": "autoconstruction-maison",
+    "short": "Autoconstruction",
+    "title": "Autoconstruction : ce qu'on peut faire soi-même, ou pas",
+    "teaser": "Ce que la loi permet, les contrôles obligatoires, les assurances, la revente, et ce qu'il vaut mieux confier à un pro.",
+    "voisins": [
+      "construire-maison-lots-separes",
+      "etapes-construction-maison",
+      "assurance-dommages-ouvrage-particulier"
     ]
   },
   {

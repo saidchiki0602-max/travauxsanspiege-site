@@ -267,3 +267,4 @@ section{padding-block:clamp(44px,8vw,104px)}
 
 .hcta{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
 @media(max-width:520px){.prose table{font-size:14.5px}.prose th,.prose td{padding-left:10px;padding-right:8px}}
+@media(max-width:520px){.prose th,.prose td{overflow-wrap:anywhere;hyphens:auto}}
