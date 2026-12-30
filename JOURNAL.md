@@ -1,6 +1,7 @@
 # Journal des modifications — travauxsanspiege.fr
 
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Page confidentialité : la mesure des visites est décrite en entier (clics et lecture compris). Rien ne change dans ce qui est mesuré.
 - Nouveau dossier `controle/`, identique sur tous les sites du groupe : fichiers, affichage dans un vrai navigateur, site publié. Les réglages du site sont dans `controle/reglages.json`.
 - Orange des boutons, des liens et des petits textes un peu plus foncé pour être lisible (logo inchangé) ; vert et textes gris plus foncés ; bouton de téléchargement des modèles qui dépassait sur petit téléphone ; titres remis au bon niveau pour Google.
 - Le site indique qu'il est prévu pour un fond clair, pour rester lisible quand le téléphone force le mode sombre.
