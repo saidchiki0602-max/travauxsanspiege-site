@@ -21,7 +21,7 @@ import Pricing from '../components/Pricing.astro';
   <div class="ph" aria-hidden="true">
     <div class="card">
       <div class="lbl">Exemple · le plombier demande un paiement</div>
-      <h3>2 400 € demandés. Pas encore.</h3>
+      <div class="t3">2 400 € demandés. Pas encore.</div>
       <p>Un point n'est pas vu, et après, c'est sous le carrelage.</p>
       <div class="chk on"><div class="bx">✓</div><div>Aucune fuite aux raccords<span class="pf">Vu par Sophie · ven. 18:40 · 2 photos</span></div></div>
       <div class="chk"><div class="bx"></div><div>Photo de tous les tuyaux avant fermeture<small>Avec un mètre dans le champ.</small></div></div>
@@ -67,7 +67,7 @@ import Pricing from '../components/Pricing.astro';
     <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20V9l6-5v16M9 20h12v-8l-5-3v11"/></svg></div><h3>Rénovation, extension</h3><p>Un dossier qui tient à la revente.</p></div>
     <div class="c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-5h6v5"/></svg></div><h3>Maison en lots séparés</h3><p>Chaque passage de relais vérifié.</p></div>
   </div>
-  <p class="sub" style="margin-top:28px">Travaux Sans Piège est une application de suivi de travaux pour particulier : <a href={L('/guides/suivre-son-chantier-seul/', here)} style="color:var(--acc);font-weight:600">gérer son chantier sans maître d'œuvre</a>, oui, mais sans se mettre en danger.</p>
+  <p class="sub" style="margin-top:28px">Travaux Sans Piège est une application de suivi de travaux pour particulier : <a href={L('/guides/suivre-son-chantier-seul/', here)} style="color:var(--acc-t);font-weight:600">gérer son chantier sans maître d'œuvre</a>, oui, mais sans se mettre en danger.</p>
 </div></section>
 
 <!-- ░░ DIFFÉRENCE ░░ -->
@@ -88,7 +88,7 @@ import Pricing from '../components/Pricing.astro';
   <h2 style="margin-top:12px">Un prix par chantier. Pas d'abonnement qui tourne.</h2>
   <p class="sub" style="margin-top:14px">La vérification de devis est gratuite, sans compte. Le suivi se paie une seule fois, selon le montant de vos travaux.</p>
   <Pricing />
-  <p style="margin-top:22px"><a href={L('/tarif/', here)} style="color:var(--acc);font-weight:700">Ce que comprend chaque formule, et ce que coûtent les autres solutions →</a></p>
+  <p style="margin-top:22px"><a href={L('/tarif/', here)} style="color:var(--acc-t);font-weight:700">Ce que comprend chaque formule, et ce que coûtent les autres solutions →</a></p>
 </div></section>
 
 <!-- ░░ ARTISANS ░░ -->
@@ -97,7 +97,7 @@ import Pricing from '../components/Pricing.astro';
     <div class="lbl">Vous êtes artisan ?</div>
     <h2 style="margin-top:12px">Rien à installer. Un lien, votre lot.</h2>
     <p class="sub" style="margin-top:14px">Vous voyez vos étapes, ce qui sera vérifié et ce qui est payé. Vous signalez la fin d'une étape, vous déposez photos et facture. Un client qui vérifie à l'étape, c'est un client qui paie à l'heure.</p>
-    <p style="margin-top:14px"><a href={L('/comment-ca-marche/', here)} style="color:var(--acc);font-weight:700">Comment ça se passe pour l'artisan →</a></p>
+    <p style="margin-top:14px"><a href={L('/comment-ca-marche/', here)} style="color:var(--acc-t);font-weight:700">Comment ça se passe pour l'artisan →</a></p>
   </div>
   <div class="sms">
     <div class="meta">Exemple de message envoyé à l'artisan</div>
@@ -111,13 +111,13 @@ import Pricing from '../components/Pricing.astro';
   <div class="gl glc" style="margin-top:28px">{guides.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b></a>)}<a href={L('/modele-pv-reception-travaux/', here)}><b>Modèle de PV de réception de travaux (PDF gratuit)</b></a><a href={L('/modele-mise-en-demeure-artisan/', here)}><b>Modèle de mise en demeure à un artisan (PDF gratuit)</b></a></div>
 </div></section>
 <Faq items={d.faq.slice(0, 5)} title="Ce qu'on nous demande avant de commencer" />
-<div class="wrap" style="margin-top:-28px;padding-bottom:40px"><a href={L('/questions/', here)} style="color:var(--acc);font-weight:700">Toutes les questions →</a></div>
+<div class="wrap" style="margin-top:-28px;padding-bottom:40px"><a href={L('/questions/', here)} style="color:var(--acc-t);font-weight:700">Toutes les questions →</a></div>
 <!-- ░░ QUI EST DERRIÈRE ░░ -->
 <section class="qui" id="qui"><div class="wrap"><div class="box">
   <div>
     <div class="lbl">Qui est derrière</div>
     <h2 style="margin-top:10px">Une entreprise bretonne, pas une plateforme anonyme.</h2>
-    <p>Travaux Sans Piège est édité par Kaërt Groupe, société immatriculée au RCS de Rennes, qui conçoit des outils pour le bâtiment. Une question avant ou après l'achat : <a href="mailto:contact@travauxsanspiege.fr" style="color:var(--acc);font-weight:700">contact@travauxsanspiege.fr</a>.</p>
+    <p>Travaux Sans Piège est édité par Kaërt Groupe, société immatriculée au RCS de Rennes, qui conçoit des outils pour le bâtiment. Une question avant ou après l'achat : <a href="mailto:contact@travauxsanspiege.fr" style="color:var(--acc-t);font-weight:700">contact@travauxsanspiege.fr</a>.</p>
   </div>
   <ul>
     <li>14 jours pour changer d'avis, remboursé en totalité</li>

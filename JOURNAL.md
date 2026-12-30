@@ -1,5 +1,10 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Nouveau dossier `controle/`, identique sur tous les sites du groupe : fichiers, affichage dans un vrai navigateur, site publié. Les réglages du site sont dans `controle/reglages.json`.
+- Orange des boutons, des liens et des petits textes un peu plus foncé pour être lisible (logo inchangé) ; vert et textes gris plus foncés ; bouton de téléchargement des modèles qui dépassait sur petit téléphone ; titres remis au bon niveau pour Google.
+- Le site indique qu'il est prévu pour un fond clair, pour rester lisible quand le téléphone force le mode sombre.
+
 ## 24/12/2026
 - 2 nouveaux guides sur le thème où le site est déjà bien placé (construire ou piloter soi-même, sans maître d'œuvre) : « Étapes de construction d'une maison : ordre et planning » et « Autoconstruction : ce qu'on peut faire soi-même, ou pas ». Choisis après mesure des volumes (planificateur Google, 100 à 1 000 recherches/mois chacun). Pourquoi : sur Conformité Travaux, les guides précis sur un sujet peu disputé sont arrivés en 1re page ; ici, les sujets généraux (devis, acompte) restent en 8e-10e page.
 - Reliés au guide « Construire sa maison sans constructeur », ajoutés au sitemap, à llms.txt et à seo.json.

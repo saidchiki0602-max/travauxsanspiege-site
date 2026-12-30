@@ -1,0 +1,37 @@
+{
+  "_note": "Réglages du contrôle qualité pour CE site. Les autres fichiers du dossier controle/ sont identiques sur tous les sites.",
+  "commerceLocal": false,
+  "telephone": "",
+  "adresse": {},
+  "anciennesMarques": [
+    "MonChantier"
+  ],
+  "redirections": {},
+  "site": "https://travauxsanspiege.fr",
+  "nom": "Travaux Sans Piège",
+  "marque": "Travaux Sans Piège",
+  "liensAction": [
+    "https://app.travauxsanspiege.fr",
+    "/verifier-un-devis/"
+  ],
+  "pagesLegales": [
+    "404",
+    "mentions-legales",
+    "confidentialite",
+    "conditions-de-vente"
+  ],
+  "pagesSansRecherche": [],
+  "domaineEmail": "",
+  "reassurance": [
+    [
+      "qui est derrière",
+      "fondateur|Saïd|Kaërt"
+    ],
+    [
+      "comment vous joindre",
+      "contact@|href=\"tel:|mailto:"
+    ]
+  ],
+  "recherches": "src/data/seo.json",
+  "mesure": "evenements_sites"
+}
