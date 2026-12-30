@@ -1,6 +1,8 @@
 # Journal des modifications — travauxsanspiege.fr
 
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
+- Comptage des visites plus juste : une visite compte après un geste (doigt, souris, clavier) ou 5 secondes de page affichée, pour écarter une bonne partie des robots. Un appareil peut être exclu : adresse du site suivie de `#ne-pas-compter-partout` (tous les sites, l'un après l'autre), annulation par `#me-compter`. Les chiffres d'avant cette date ne sont pas comparables.
+- Page confidentialité : lien « ne pas compter mes visites », ouvert à tous les visiteurs.
 - Page confidentialité : la mesure des visites est décrite en entier (clics et lecture compris). Rien ne change dans ce qui est mesuré.
 - Nouveau dossier `controle/`, identique sur tous les sites du groupe : fichiers, affichage dans un vrai navigateur, site publié. Les réglages du site sont dans `controle/reglages.json`.
 - Orange des boutons, des liens et des petits textes un peu plus foncé pour être lisible (logo inchangé) ; vert et textes gris plus foncés ; bouton de téléchargement des modèles qui dépassait sur petit téléphone ; titres remis au bon niveau pour Google.
