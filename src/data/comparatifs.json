@@ -5,7 +5,7 @@
   "resume": "Deux outils du même éditeur : l'un analyse le prix d'un devis, l'autre organise le chantier. Prix relevés, et ce qu'ils font mieux.",
   "title": "GérerMonChantier : avis, prix (12 €/mois) et différences",
   "h1": "GérerMonChantier et VerifierMonDevis : avis et prix",
-  "description": "GérerMonChantier ou Travaux Sans Piège ? Avis et prix relevés le 1er janvier 2027 : 12 € par mois contre 149 € une fois. Ce qu'ils font mieux que nous.",
+  "description": "GérerMonChantier, VerifierMonDevis ou Travaux Sans Piège ? Avis et prix relevés le 1er janvier 2027 : 12 € par mois, contre 149 à 690 € une fois.",
   "chapo": "GérerMonChantier et VerifierMonDevis viennent du même éditeur. Le premier organise votre chantier, le second juge le prix de votre devis. Voici ce qu'ils coûtent, ce qu'ils font mieux que nous, et à qui chacun convient.",
   "releve": "2027-01-01",
   "sources": [
@@ -22,7 +22,7 @@
     "https://www.gerermonchantier.fr/"
    ]
   ],
-  "verdict": "Ces outils et Travaux Sans Piège ne répondent pas à la même question. <strong>VerifierMonDevis</strong> vous dit si un devis est cher, poste par poste : nous ne le faisons pas. <strong>GérerMonChantier</strong> organise le chantier (planning, messages, budget) pour 12 € par mois. <strong>Travaux Sans Piège</strong> vous dit quoi vérifier sur place avant chaque paiement, garde la preuve, et va jusqu'à la réception, pour 149 € payés une fois. Si votre souci est le prix du devis, allez chez eux. S'il est de ne pas payer des travaux mal faits, c'est notre métier.",
+  "verdict": "Ces outils et Travaux Sans Piège ne répondent pas à la même question. <strong>VerifierMonDevis</strong> vous dit si un devis est cher, poste par poste : nous ne le faisons pas. <strong>GérerMonChantier</strong> organise le chantier (planning, messages, budget) pour 12 € par mois. <strong>Travaux Sans Piège</strong> vous dit quoi vérifier sur place avant chaque paiement, garde la preuve, et va jusqu'à la réception, pour 149 à 690 € payés une fois. Si votre souci est le prix du devis, allez chez eux. S'il est de ne pas payer des travaux mal faits, c'est notre métier.",
   "tableH": "GérerMonChantier, VerifierMonDevis et Travaux Sans Piège, point par point",
   "col": "GérerMonChantier et VerifierMonDevis",
   "lignes": [
@@ -43,7 +43,7 @@
    ],
    [
     "Prix du suivi de chantier",
-    "12 € TTC par mois ou 120 € par an pour un chantier ; 25 € par mois ou 210 € par an pour plusieurs",
+    "12 € TTC par mois ou 120 € par an pour un chantier ; 25 € par mois ou 210 € par an pour des chantiers illimités",
     "149, 349 ou 690 € selon le montant des travaux, en une fois"
    ],
    [
@@ -88,7 +88,7 @@
     "Ils jugent le prix d'un devis avec leurs propres références : Travaux Sans Piège ne le fait pas.",
     "Ils vérifient l'entreprise dans les registres officiels.",
     "Ils proposent un planning et regroupent les messages des artisans.",
-    "Pour un chantier court, l'abonnement au mois revient moins cher : six mois coûtent 72 €.",
+    "Leur abonnement revient moins cher dans la plupart des cas : 72 € pour six mois, 120 € pour un an, contre 149 à 690 € chez nous.",
     "On peut essayer le suivi un mois sans payer."
    ]
   },
@@ -106,15 +106,15 @@
     ],
     [
      "Vous payez une fois",
-     "Un chantier qui prend du retard ne vous coûte pas un mois d'abonnement de plus, et le dossier reste à vous après la réception."
+     "Pas d'abonnement à surveiller ni à résilier, et le dossier du chantier reste à vous après la réception. Ce n'est pas l'option la moins chère : c'est celle qui contrôle le travail."
     ]
    ]
   },
   "appel": [
-   "Un devis sous les yeux ?",
-   "Faites-le vérifier gratuitement : acompte, détail des lignes, décennale, mentions.",
-   "Vérifier mon devis",
-   "/verifier-un-devis/"
+   "Prêt à suivre vos paiements ?",
+   "Ouvrez votre suivi : vous saurez quoi vérifier avant le prochain versement.",
+   "Commencer mon suivi",
+   "https://app.travauxsanspiege.fr/"
   ],
   "faqTitre": "Questions sur GérerMonChantier et VerifierMonDevis",
   "faq": [
@@ -140,7 +140,7 @@
    ],
    [
     "Lequel est le moins cher ?",
-    "Pour un chantier de moins d'un an, GérerMonChantier : 72 € pour six mois, 120 € pour un an, contre 149 € au minimum chez nous. Au-delà d'un an, ou pour une construction longue, le paiement unique devient plus intéressant."
+    "GérerMonChantier, dans la plupart des cas : 72 € pour six mois, 120 € pour un an. Au mois, notre formule à 149 € devient moins chère à partir du 13e mois, celle à 349 € à partir du 30e, celle à 690 € à partir du 58e. Pour une construction, leur abonnement coûte donc moins que notre paiement unique."
    ]
   ]
  }

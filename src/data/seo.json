@@ -351,8 +351,8 @@
  "fonctionnalites": {
   "requete": "fonctionnalités du suivi de chantier",
   "variantes": [
-   "suivi de chantier particulier",
-   "application travaux maison"
+   "ce que fait l'application",
+   "liste des fonctions"
   ],
   "intention": "Un particulier déjà sur le site qui veut voir tout ce que fait l'appli.",
   "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Page sommaire : aucun volume mesuré. Elle relie les pages de fonction et sert à convaincre.",
@@ -555,7 +555,8 @@
   "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Concurrent le plus sérieux, relevé le 1er janv. 2027 : un seul éditeur, deux outils, 199 pages, 1er sur « vérifier devis travaux ». Volume de marque non mesurable ; la page sert à convaincre celui qui compare. Prix relevés dans leurs conditions de vente.",
   "ajout": "2027-01-01",
   "volume": "aucun",
-  "qui_tape": "futur client"
+  "qui_tape": "futur client",
+  "accord_client": "2027-01-01 : Saïd a dit « OK avance » après l'analyse de VerifierMonDevis, qui proposait ce comparatif."
  },
  "_concurrents": {
   "releve": "2027-01-01",

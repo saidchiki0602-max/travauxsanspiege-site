@@ -54,7 +54,7 @@
    ],
    [
     "Vous notez le paiement",
-    "Date, montant, moyen de paiement. La trace est gardée dans le dossier du chantier."
+    "La date, le montant, et une note si vous le souhaitez. La trace est gardée dans le dossier du chantier."
    ]
   ],
   "vuesH": "Ce que vous voyez dans l'échéancier",
@@ -121,20 +121,21 @@
     "L'application paie-t-elle l'artisan à ma place ?",
     "Non. Vous faites vos virements vous-même. L'appli vous dit ce qui est dû et garde la date et le montant de chaque paiement."
    ]
-  ]
+  ],
+  "prix": "l'échéancier est compris dans le suivi de chantier, sans option. Le suivi coûte 149, 349 ou 690 € selon le montant de vos travaux, en un seul paiement."
  },
  {
   "slug": "journal-de-chantier",
   "nom": "Journal de chantier et photos datées",
   "etiquette": "Garder la preuve de ce qui a été fait et dit",
   "resume": "Chaque photo et chaque note sont datées et rattachées à une étape. Rien ne s'efface : c'est ce qui en fait une preuve.",
-  "title": "Journal de chantier : la preuve le jour où ça tourne mal",
+  "title": "Journal de chantier : vos photos datées si ça tourne mal",
   "h1": "Journal de chantier du particulier",
   "description": "Un défaut apparaît après les travaux ? Le journal de chantier garde les photos datées de ce qui est recouvert, vos notes, vos paiements. Rien ne s'efface.",
   "sub": "Le jour où un défaut apparaît, vous avez la photo de ce qui est derrière la cloison, la date, et ce que l'artisan avait promis. Vous n'avez rien à reconstituer de mémoire.",
   "gain": "Vous gardez <strong>la preuve de ce qui a été fait</strong>, sans y penser. À chaque étape, l'appli vous demande de photographier ce qui va disparaître sous une chape, un doublage ou un carrelage. Les photos et les notes sont datées, et une fois enregistrées elles ne se modifient plus.",
   "apercu": {
-   "titre": "Journal · extension de 28 m²",
+   "titre": "Journal · maison en lots séparés",
    "lignes": [
     [
      "12 mars · Maçon",
@@ -193,7 +194,7 @@
    ],
    [
     "Une trace qui ne bouge pas",
-    "Une photo ne se supprime pas, une note ne se réécrit pas. On peut seulement les masquer, et le journal le mentionne."
+    "Une photo ne se supprime pas : elle peut seulement être masquée, et le journal le mentionne. Une note enregistrée ne se réécrit pas."
    ]
   ],
   "appel": [
@@ -222,8 +223,8 @@
   "faqTitre": "Questions sur le journal de chantier",
   "faq": [
    [
-    "Comment suivre l'avancement des travaux ?",
-    "En passant sur le chantier à la fin de chaque étape, avec la liste de ce qui doit être fini, et en gardant une photo datée de ce que vous constatez. Le journal met ces traces dans l'ordre."
+    "Qu'est-ce qu'un cahier de chantier ?",
+    "C'est le carnet où l'on note, jour après jour, ce qui est fait, dit et constaté sur un chantier. Le journal de l'appli en est la version pour un particulier : photos, notes et paiements, à leur date."
    ],
    [
     "Un journal de chantier est-il obligatoire pour un particulier ?",
@@ -245,7 +246,8 @@
     "Combien de photos peut-on garder ?",
     "Jusqu'à 30 photos par étape."
    ]
-  ]
+  ],
+  "prix": "le journal et les photos sont compris dans le suivi, jusqu'à 30 photos par étape. Un seul paiement pour tout le chantier, de 149 à 690 €."
  },
  {
   "slug": "espace-artisan",
@@ -369,37 +371,38 @@
     "Mon conjoint peut-il suivre le chantier aussi ?",
     "Oui. Vous pouvez inviter une autre personne à suivre le chantier, sans supplément."
    ]
-  ]
+  ],
+  "prix": "un lien par artisan, sans limite de nombre et sans supplément. C'est compris dans le suivi de chantier, de 149 à 690 € payés une fois."
  },
  {
   "slug": "reception-de-chantier",
   "nom": "Réception et réserves",
   "etiquette": "Ne rien oublier le jour où tout se joue",
-  "resume": "Le tour pièce par pièce, les réserves avec leur photo, le procès-verbal signé à l'écran ou imprimé, et la date de reprise suivie.",
+  "resume": "Le tour pièce par pièce, chaque réserve écrite avec son endroit, le procès-verbal signé à l'écran ou imprimé, et la date de reprise suivie.",
   "title": "Réception de chantier sur téléphone : vos réserves par écrit",
   "h1": "Réception de chantier sur téléphone",
-  "description": "Vous réceptionnez vos travaux ? La réception de chantier sur téléphone vous guide pièce par pièce, note chaque réserve avec sa photo et prépare le PV.",
+  "description": "Vous réceptionnez vos travaux ? La réception de chantier sur téléphone vous fait noter chaque réserve, l'endroit et le défaut, puis prépare le PV.",
   "sub": "Vous arrivez à la réception avec la liste, vous repartez avec un procès-verbal signé et des réserves écrites. Le solde ne part qu'une fois les défauts repris.",
-  "gain": "Vous ne signez plus <strong>une réception sans réserve par oubli</strong>. L'appli vous guide pièce par pièce, note chaque défaut avec sa photo et prépare le procès-verbal. La date de reprise convenue est suivie, et le solde reste retenu tant que les réserves ne sont pas levées.",
+  "gain": "Vous ne signez plus <strong>une réception sans réserve par oubli</strong>. Vous faites le tour pièce par pièce, vous notez chaque défaut avec son endroit, et l'appli prépare le procès-verbal. La date de reprise convenue est suivie, et le solde reste retenu tant que les réserves ne sont pas levées.",
   "apercu": {
    "titre": "Réception · lot carrelage",
    "lignes": [
     [
      "Le tour, pièce par pièce",
-     "Salle de bains, WC, cuisine",
-     "3 pièces vues",
+     "Avec l'entreprise, en plein jour",
+     "Fait",
      "ok"
     ],
     [
      "Réserve n° 1",
-     "Carreau fendu derrière la porte de la salle de bains",
-     "Photo jointe",
+     "Salle de bains : carreau fendu derrière la porte",
+     "Notée",
      "warn"
     ],
     [
      "Réserve n° 2",
-     "Joint manquant le long de la baignoire",
-     "Photo jointe",
+     "Salle de bains : joint manquant le long de la baignoire",
+     "Notée",
      "warn"
     ],
     [
@@ -418,7 +421,7 @@
    ],
    [
     "Vous notez chaque défaut",
-    "L'endroit, le défaut, une photo. Pas d'appréciation générale : des faits."
+    "L'endroit et le défaut, en une phrase. Pas d'appréciation générale : des faits."
    ],
    [
     "Vous décidez",
@@ -449,6 +452,7 @@
    "Préparez la réception avant le jour J : c'est elle qui fait partir les garanties."
   ],
   "limites": [
+   "Elle ne joint pas de photo à une réserve : les photos du chantier sont dans le journal, à leur date.",
    "Elle ne remplace pas un expert : pour un défaut de structure, de gaz ou d'électricité, faites venir un professionnel.",
    "Elle ne convoque pas l'entreprise à votre place.",
    "Elle est faite pour des travaux confiés par devis, pas pour la livraison d'une maison par un constructeur."
@@ -493,7 +497,8 @@
     "Le procès-verbal signé à l'écran est-il valable ?",
     "Il constate l'accord des deux parties à une date donnée. Si vous préférez, imprimez-le en deux exemplaires et signez à la main : l'appli le prévoit."
    ]
-  ]
+  ],
+  "prix": "la réception et le procès-verbal de chaque lot sont compris dans le suivi de chantier. Vous ne payez rien de plus à la fin des travaux."
  },
  {
   "slug": "dossier-de-chantier",
@@ -506,17 +511,17 @@
   "sub": "Dans dix ans, quand un acheteur ou un assureur vous demandera qui a fait quoi, vous aurez la réponse dans un fichier. Vous n'aurez pas à fouiller des cartons.",
   "gain": "Vous avez <strong>tous les papiers du chantier au même endroit</strong>, rangés sans effort. Chaque document est rattaché à son artisan. Le dossier sort en PDF à tout moment : il sert de preuve pendant les travaux, puis de mémoire du logement une fois tous les lots réceptionnés.",
   "apercu": {
-   "titre": "Dossier · rénovation de la maison",
+   "titre": "Dossier · maison construite en lots séparés",
    "lignes": [
     [
      "Entreprises",
-     "4 artisans, avec leur devis et leur attestation décennale",
+     "9 entreprises, avec leur devis et leur attestation décennale",
      "Complet",
      "ok"
     ],
     [
      "Factures et paiements",
-     "11 paiements notés, 38 600 €",
+     "27 paiements notés, 171 400 €",
      "À jour",
      "ok"
     ],
@@ -528,8 +533,8 @@
     ],
     [
      "Réceptions",
-     "3 lots sur 4 réceptionnés",
-     "1 en attente",
+     "7 lots sur 9 réceptionnés",
+     "2 en attente",
      "warn"
     ]
    ]
@@ -557,7 +562,7 @@
   "vues": [
    [
     "Qui a fait quoi",
-    "Chaque entreprise, ses coordonnées, son assurance décennale, les travaux confiés."
+    "Chaque entreprise et son métier, avec les travaux qui lui ont été confiés."
    ],
    [
     "Ce qui a été payé, et quand",
@@ -617,7 +622,8 @@
     "Le PDF est-il envoyé à quelqu'un ?",
     "Non. Il est préparé sur votre appareil, et c'est vous qui choisissez à qui le montrer."
    ]
-  ]
+  ],
+  "prix": "le dossier en PDF est compris, et vous pouvez le télécharger autant de fois que vous voulez. Le suivi de chantier se paie une fois, de 149 à 690 €."
  },
  {
   "slug": "questions-a-fernand",
@@ -731,7 +737,7 @@
    ],
    [
     "Mes photos sont-elles gardées ?",
-    "Oui, au journal du chantier, avec la question et la réponse. Elles sont conservées en Europe et lisibles par vous seul."
+    "Oui, au journal du chantier, avec la question et la réponse. Elles sont conservées en Europe et lisibles par vous et par la personne que vous invitez sur le chantier."
    ],
    [
     "Puis-je poser une question sur mon devis ?",
@@ -741,6 +747,7 @@
     "Les questions à Fernand sont-elles payantes ?",
     "Les questions sont comprises dans le prix du suivi. Chaque question accepte jusqu'à trois photos."
    ]
-  ]
+  ],
+  "prix": "les questions à Fernand sont comprises dans le suivi de chantier, avec jusqu'à trois photos par question. Pas d'abonnement."
  }
 ]

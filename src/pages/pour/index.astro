@@ -17,5 +17,6 @@ const here = Astro.url.pathname;
     <div class="gl">{profils.map((p) => <a href={L(`/pour/${p.slug}/`, here)}><b>{p.nom} · {p.prixCourt}</b><span>{p.resume}</span></a>)}</div>
     <div class="prose" style="padding-bottom:0"><h2>{d.h2}</h2>{d.texte.map((x: string) => <p set:html={x} />)}</div>
   </div></section>
+  <section style="padding-top:0"><div class="wrap"><div class="prose" style="padding-block:0"><div class="cta-g" style="margin-top:0"><div><div class="t3">Ne payez que ce qui est fait</div><p>De 149 à 690 € selon vos travaux, en un seul paiement. 14 jours pour changer d'avis. Après le clic : vous entrez votre e-mail, vous payez par carte, et votre suivi s'ouvre.</p></div><a class="btn w" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a></div></div></div></section>
   <Faq items={d.faq} title="Questions avant de choisir" />
 </Base>

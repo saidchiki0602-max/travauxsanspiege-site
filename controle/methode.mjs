@@ -28,7 +28,8 @@ for (const [n, nom] of Object.entries(ETAPES)) {
 const PILIERS = ['accueil', 'fonctionnalites', 'terrain', 'pour-qui', 'comparatif', 'tarifs', 'ressources', 'conversion'];
 for (const p of PILIERS) {
   const e = (M.piliers || {})[p];
-  if (!e || !['fait', 'écarté', 'prévu'].includes(e.etat)) { errs.push(`pilier « ${p} » : aucun état (fait, écarté ou prévu)`); continue; }
+  if (!e || !['fait', 'écarté', 'prévu', 'en cours'].includes(e.etat)) { errs.push(`pilier « ${p} » : aucun état (fait, en cours, prévu ou écarté)`); continue; }
+  if (e.etat === 'en cours') warns.push(`pilier « ${p} » : en cours — ${e.raison || ''}`);
   if (e.etat === 'écarté' && (e.raison || '').length < 20) errs.push(`pilier « ${p} » : écarté sans raison écrite`);
   if (e.etat === 'prévu') warns.push(`pilier « ${p} » : prévu, pas encore construit — ${e.raison || ''}`);
   if (e.etat === 'fait' && e.dossier && !fs.existsSync(path.join(dir, e.dossier, 'index.html'))) errs.push(`pilier « ${p} » : marqué « fait » mais ${e.dossier}/ n’existe pas dans le site`);

@@ -25,7 +25,7 @@ const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", it
     <h1>{f.h1}</h1>
     <p class="lead">{f.sub}</p>
     <p class="hcta"><a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a></p>
-    <p class="meta">De 149 à 690 € selon vos travaux · un seul paiement · 14 jours pour changer d'avis</p>
+    <p class="meta">De 149 à 690 € selon vos travaux · un seul paiement · 14 jours pour changer d'avis<br />Après le clic : vous entrez votre e-mail, vous payez par carte, et votre suivi s'ouvre.</p>
   </div></header>
   <article class="wrap"><div class="prose">
     <div class="tldr"><div class="lbl">Ce que vous y gagnez</div><p set:html={f.gain} /></div>
@@ -39,7 +39,7 @@ const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", it
     <h2>Ce que cette fonction ne fait pas</h2>
     <ul>{f.limites.map((i: string) => <li>{i}</li>)}</ul>
     <h2>Combien ça coûte ?</h2>
-    <p><strong>{f.nom}</strong> : c'est compris dans le suivi de chantier, sans option à ajouter. Il coûte 149 € jusqu'à 50 000 € de travaux, 349 € de 50 000 à 150 000 €, 690 € au-delà ou pour la construction d'une maison. Un seul paiement pour tout le chantier, sans abonnement. <a href={L('/tarif/', here)}>Voir le tarif</a>.</p>
+    <p><strong>{f.nom}</strong> : {f.prix} <a href={L('/tarif/', here)}>Voir les trois formules</a>.</p>
     <h2>À lire aussi</h2>
     <ul>{f.lies.map(([h, t]: string[]) => <li><a href={L(h, here)}>{t}</a></li>)}</ul>
   </div></article>

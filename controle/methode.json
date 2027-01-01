@@ -76,16 +76,18 @@
    "dossier": "pour"
   },
   "comparatif": {
-   "etat": "fait",
-   "dossier": "comparatif"
+   "etat": "en cours",
+   "dossier": "comparatif",
+   "raison": "1 comparatif écrit sur 10."
   },
   "tarifs": {
    "etat": "fait",
    "dossier": "tarif"
   },
   "ressources": {
-   "etat": "fait",
-   "dossier": "guides"
+   "etat": "en cours",
+   "dossier": "guides",
+   "raison": "19 guides en ligne, 7 restent à écrire."
   },
   "conversion": {
    "etat": "écarté",
@@ -94,8 +96,19 @@
  },
  "comparatifs": "src/data/comparatifs.json",
  "controleur": {
-  "passe_le": "",
+  "passe_le": "2027-01-01",
   "ecarts_ouverts": 0,
-  "note": "Relecture par un agent séparé, consigne dans controle/CONTROLEUR.md."
+  "note": "Relecture par un agent séparé, consigne dans controle/CONTROLEUR.md.",
+  "dernier_passage": {
+   "pages": 13,
+   "ecarts": 22,
+   "corriges": 18,
+   "acceptes": [
+    "Titre « Questions à Fernand » : la recherche n'est pas au début du titre, personne ne la tape ; elle est dans la description.",
+    "Titre de la page construction : le mot-clé fait 48 caractères, il ne reste la place que pour le prix.",
+    "Sommaire des comparatifs : écrit « des comparatifs » alors qu'un seul existe ; vrai à la mise en ligne, quand les neuf autres seront écrits.",
+    "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi : à trancher par Saïd, côté appli."
+   ]
+  }
  }
 }
