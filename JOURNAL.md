@@ -1,5 +1,11 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 1er janvier 2027 — mise en ligne du chantier référencement (accord de Saïd)
+- Les 27 pages nouvelles sont en ligne : 7 fonctionnalités, 4 « pour qui », 7 comparatifs (sommaire compris), 7 guides, le modèle Excel, la page toiture. Le site compte 58 pages.
+- Partent en même temps les corrections des pages existantes notées plus bas comme « non publié » : menu dépliant, boutons des guides, phrases sur le planning, honoraires marqués comme repères de métier, liens vers les nouvelles pages.
+- Restent hors ligne : trois pages d'avis en réserve, dix pages par corps de métier reportées.
+- Prochain point : mesure fin janvier (Search Console, Bing, visites), puis décision sur le calculateur d'échéancier gratuit.
+
 ## 1er janvier 2027 — la page toiture change de cible, le chantier s'arrête à 27 pages (décision de Saïd)
 - « Devis toiture » est une recherche de site de devis : Google n'y montre que des prix au m² et des sites de mise en relation. La page ne la vise plus.
 - Nouveau titre et nouveau H1 : « Travaux de toiture : quoi vérifier avant chaque paiement ». Les contrôles passent avant le tableau du devis. Le bouton principal reste « Commencer mon suivi ».
