@@ -82,4 +82,6 @@ C'est aussi là que se cachent les suppléments de chantier : ce qui n'est pas �
 
 Avant de signer, relisez-le une dernière fois avec la liste des [8 points à vérifier avant de valider un devis](/guides/valider-un-devis-travaux/), et faites écrire tout ce qui a été convenu en plus : dates, références, échéancier.
 
+Si tous les devis vous paraissent trop hauts, voyez [que faire devant un devis trop élevé](/guides/devis-trop-cher/).
+
 Si vous voulez un contrôle rapide du devis retenu, [Vérifier un devis](/verifier-un-devis/) le lit pour vous en deux minutes, gratuitement et sans créer de compte : quantités, mentions obligatoires, TVA, acompte, assurance.

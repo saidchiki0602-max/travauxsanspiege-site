@@ -92,7 +92,7 @@ La [loi du 16 juillet 1971](https://www.legifrance.gouv.fr/loda/id/JORFTEXT00000
 
 ## Après la réception
 
-Si une entreprise ne revient pas lever ses réserves, ou si un défaut apparaît plus tard, suivez la marche décrite dans [malfaçon de travaux : que faire](/guides/malfacon-travaux-que-faire/).
+Comment faire constater chaque reprise est expliqué dans [la levée des réserves](/guides/levee-des-reserves/). Si une entreprise ne revient pas lever ses réserves, ou si un défaut apparaît plus tard, suivez la marche décrite dans [malfaçon de travaux : que faire](/guides/malfacon-travaux-que-faire/).
 
 - Envoyez le PV à chaque entreprise, avec ses réserves et le délai.
 - Vérifiez chaque reprise, photographiez-la, et notez la date de levée.

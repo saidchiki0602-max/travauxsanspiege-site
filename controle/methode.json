@@ -32,11 +32,11 @@
   },
   "5": {
    "etat": "en cours",
-   "reste": "18 pages sur 37 écrites et gardées (41 prévues, moins Camif Habitat non écrite et trois pages d'avis mises en réserve)."
+   "reste": "25 pages sur 37 écrites et gardées (41 prévues, moins Camif Habitat non écrite et trois pages d'avis mises en réserve)."
   },
   "6": {
    "etat": "en cours",
-   "reste": "Restent 7 guides, 1 modèle Excel, 11 pages terrain."
+   "reste": "Restent 1 modèle Excel et 11 pages terrain."
   },
   "7": {
    "etat": "fait",
@@ -79,9 +79,8 @@
    "dossier": "pour"
   },
   "comparatif": {
-   "etat": "en cours",
-   "dossier": "comparatif",
-   "raison": "6 comparatifs gardés. 3 pages d'avis en réserve, Camif Habitat non écrite."
+   "etat": "fait",
+   "dossier": "comparatif"
   },
   "tarifs": {
    "etat": "fait",
@@ -90,7 +89,7 @@
   "ressources": {
    "etat": "en cours",
    "dossier": "guides",
-   "raison": "19 guides en ligne, 7 restent à écrire."
+   "raison": "26 guides écrits, dont 7 ajoutés le 1er janv. 2027. Reste le modèle Excel de suivi de travaux."
   },
   "conversion": {
    "etat": "écarté",
@@ -103,11 +102,14 @@
   "ecarts_ouverts": 0,
   "note": "Relecture par un agent séparé, consigne dans controle/CONTROLEUR.md.",
   "dernier_passage": {
-   "serie": "8 comparatifs et le sommaire",
-   "pages": 9,
-   "ecarts": 18,
-   "corriges": 18,
-   "acceptes": []
+   "serie": "7 guides",
+   "pages": 7,
+   "ecarts": 30,
+   "corriges": 26,
+   "acceptes": [
+    "Liens des sources : inc-conso.fr écrit avec ou sans « www », adresses gardées telles qu'elles ont été lues.",
+    "Variante « trouver un bon artisan » : la page renvoie au comparatif courtier, elle ne trouve pas d'artisans."
+   ]
   },
   "passages_precedents": [
    {
@@ -120,11 +122,21 @@
      "Titre de la page construction : le mot-clé fait 48 caractères, il ne reste la place que pour le prix.",
      "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi : à trancher par Saïd, côté appli."
     ]
+   },
+   {
+    "serie": "8 comparatifs et le sommaire",
+    "pages": 9,
+    "ecarts": 18,
+    "corriges": 18,
+    "acceptes": []
    }
   ],
   "a_trancher_par_said": [
    "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi (côté appli).",
-   "Honoraires d'un maître d'œuvre : le guide écrit « 8 à 12 % », la page Tarif « 6 à 12 % », et la fiche du CAUE 13 citée ne donne aucun chiffre. À sourcer ou à retirer."
+   "Honoraires d'un maître d'œuvre : le guide écrit « 8 à 12 % », la page Tarif « 6 à 12 % », et la fiche du CAUE 13 citée ne donne aucun chiffre. À sourcer ou à retirer.",
+   "Deux guides en ligne disent que l'appli tient le planning (« Étapes de construction », « Suivre son chantier seul ») alors qu'elle n'en fait pas. À corriger dans leur texte.",
+   "Guides : un seul bouton en bas de l'article, et trois libellés pour deux actions. Décision de gabarit pour les 26 guides.",
+   "Le guide « Étapes de construction » donne des durées sans source (4 à 8 mois, autour d'un an)."
   ]
  }
 }

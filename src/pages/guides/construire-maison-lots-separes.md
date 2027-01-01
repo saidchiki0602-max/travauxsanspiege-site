@@ -73,7 +73,7 @@ Prévoyez une **marge pour les imprévus** dans le montant emprunté. En lots s�
 3. **Assurance dommages-ouvrage** souscrite **avant** l'ouverture du chantier : la [dommages-ouvrage est obligatoire](https://www.service-public.gouv.fr/particuliers/vosdroits/F2032), y compris pour un particulier qui fait construire (article L242-1 du Code des assurances), et c'est elle qui préfinance les réparations en cas de désordre grave, sans attendre de savoir qui est responsable.
 4. **Devis signés**, [vérifiés](/verifier-un-devis/), avec un échéancier écrit : voir [l'acompte artisan](/guides/acompte-artisan/).
 5. **Décennale de chaque artisan vérifiée**, activité par activité : voir [vérifier la décennale d'un artisan](/guides/verifier-decennale-artisan/), et [quoi faire devant une fausse attestation](/guides/fausse-attestation-decennale/).
-6. **Déclaration d'ouverture de chantier** déposée en mairie.
+6. **[Déclaration d'ouverture de chantier](/guides/declaration-ouverture-de-chantier/)** déposée en mairie.
 7. **Un planning écrit**, accepté par chaque artisan : qui vient quand, qui attend qui.
 
 ## Les 12 étapes et ce qu'on vérifie à chaque relais

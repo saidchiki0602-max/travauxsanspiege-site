@@ -1,201 +1,278 @@
 [
-  {
-    "slug": "suivre-son-chantier-seul",
-    "short": "Suivre son chantier seul",
-    "title": "Suivre son chantier seul : la méthode d'un maître d'œuvre",
-    "teaser": "Planning, visite hebdomadaire, compte rendu, ce qu'on vérifie avant que ce soit recouvert.",
-    "voisins": [
-      "construire-maison-lots-separes",
-      "avant-de-payer-un-artisan",
-      "reception-travaux"
-    ]
-  },
-  {
-    "slug": "acompte-artisan",
-    "short": "Acompte travaux",
-    "title": "Acompte travaux : combien verser à l'artisan à la signature ?",
-    "teaser": "30 % à la commande, pourquoi pas plus, et quoi répondre à un artisan qui demande 50 %.",
-    "voisins": [
-      "comparer-devis-travaux",
-      "valider-un-devis-travaux",
-      "verifier-decennale-artisan"
-    ]
-  },
-  {
-    "slug": "verifier-decennale-artisan",
-    "short": "Vérifier une décennale",
-    "title": "Vérifier la décennale d'un artisan : les 4 contrôles",
-    "teaser": "Une attestation peut être vraie et ne pas couvrir vos travaux. Les quatre points qui comptent.",
-    "voisins": [
-      "valider-un-devis-travaux",
-      "acompte-artisan",
-      "construire-maison-lots-separes"
-    ]
-  },
-  {
-    "slug": "avant-de-payer-un-artisan",
-    "short": "Avant de payer",
-    "title": "Que vérifier avant de payer un artisan ?",
-    "teaser": "Ce qui va être recouvert ne se revoit plus. Les points à contrôler, étape par étape.",
-    "voisins": [
-      "suivre-son-chantier-seul",
-      "travaux-supplementaires-sans-devis",
-      "reception-travaux"
-    ]
-  },
-  {
-    "slug": "reception-travaux",
-    "short": "Réception des travaux",
-    "title": "Réception des travaux : réserves, PV et retenue de 5 %",
-    "teaser": "Le jour d'où partent toutes les garanties. Le tour pièce par pièce et le PV.",
-    "voisins": [
-      "malfacon-travaux-que-faire",
-      "avant-de-payer-un-artisan",
-      "construire-maison-lots-separes"
-    ]
-  },
-  {
-    "slug": "construire-maison-lots-separes",
-    "short": "Maison sans constructeur",
-    "title": "Construire sa maison sans constructeur, en lots séparés : les 12 étapes",
-    "teaser": "Sans constructeur ni maître d'œuvre : l'ordre des corps de métier et ce qu'on vérifie à chaque relais.",
-    "voisins": [
-      "etapes-construction-maison",
-      "autoconstruction-maison",
-      "etre-son-propre-maitre-d-oeuvre"
-    ]
-  },
-  {
-    "slug": "etapes-construction-maison",
-    "short": "Étapes de construction",
-    "title": "Étapes de construction d'une maison : ordre et planning",
-    "teaser": "Les étapes dans l'ordre, du terrain à la réception, un planning type et ce qui fait vraiment déraper un chantier.",
-    "voisins": [
-      "construire-maison-lots-separes",
-      "autoconstruction-maison",
-      "suivre-son-chantier-seul"
-    ]
-  },
-  {
-    "slug": "autoconstruction-maison",
-    "short": "Autoconstruction",
-    "title": "Autoconstruction : ce qu'on peut faire soi-même, ou pas",
-    "teaser": "Ce que la loi permet, les contrôles obligatoires, les assurances, la revente, et ce qu'il vaut mieux confier à un pro.",
-    "voisins": [
-      "construire-maison-lots-separes",
-      "etapes-construction-maison",
-      "assurance-dommages-ouvrage-particulier"
-    ]
-  },
-  {
-    "slug": "malfacon-travaux-que-faire",
-    "short": "Malfaçon : que faire",
-    "title": "Malfaçon de travaux : que faire, étape par étape",
-    "teaser": "Constater, écrire, mettre en demeure, faire jouer les garanties : l'ordre à suivre et les délais.",
-    "voisins": [
-      "reception-travaux",
-      "abandon-de-chantier-que-faire",
-      "travaux-supplementaires-sans-devis"
-    ]
-  },
-  {
-    "slug": "abandon-de-chantier-que-faire",
-    "short": "Abandon de chantier",
-    "title": "Abandon de chantier : que faire, étape par étape",
-    "teaser": "L'artisan ne vient plus : relance, mise en demeure, constat, rupture du contrat, reprise par un autre.",
-    "voisins": [
-      "malfacon-travaux-que-faire",
-      "acompte-artisan",
-      "suivre-son-chantier-seul"
-    ]
-  },
-  {
-    "slug": "travaux-supplementaires-sans-devis",
-    "short": "Suppléments sans devis",
-    "title": "Travaux supplémentaires sans devis : faut-il payer ?",
-    "teaser": "La facture dépasse le devis : ce qui est dû, ce qui ne l'est pas, et le piège de payer sans rien dire.",
-    "voisins": [
-      "valider-un-devis-travaux",
-      "avant-de-payer-un-artisan",
-      "abandon-de-chantier-que-faire"
-    ]
-  },
-  {
-    "slug": "valider-un-devis-travaux",
-    "short": "Valider un devis",
-    "title": "Valider un devis de travaux : 8 points avant de signer",
-    "teaser": "Ce que la signature engage, les huit points à relire, la rétractation et les phrases à faire ajouter.",
-    "voisins": [
-      "comparer-devis-travaux",
-      "acompte-artisan",
-      "verifier-decennale-artisan"
-    ]
-  },
-  {
-    "slug": "comparer-devis-travaux",
-    "short": "Comparer des devis",
-    "title": "Comparer des devis de travaux : la méthode en 6 points",
-    "teaser": "Remettre deux ou trois devis sur la même base, lire les écarts de prix, faire chiffrer ce qui manque.",
-    "voisins": [
-      "valider-un-devis-travaux",
-      "acompte-artisan",
-      "duree-validite-devis"
-    ]
-  },
-  {
-    "slug": "retenue-de-garantie-travaux",
-    "short": "Retenue de 5 %",
-    "title": "Retenue de garantie de 5 % : comment ça marche",
-    "teaser": "À prévoir au devis, à consigner chez un tiers, libérée à un an : les règles, et quoi faire sur un petit chantier."
-  },
-  {
-    "slug": "fausse-attestation-decennale",
-    "short": "Fausse décennale",
-    "title": "Fausse attestation décennale : la repérer, et que faire",
-    "teaser": "Les signes qui alertent, la confirmation par l'assureur, et quoi faire avant, pendant ou après les travaux."
-  },
-  {
-    "slug": "prix-maitre-d-oeuvre-particulier",
-    "short": "Prix d'un maître d'œuvre",
-    "title": "Prix d'un maître d'œuvre pour un particulier, et alternatives",
-    "teaser": "Honoraires au pourcentage ou au forfait, exemples chiffrés, mission partielle, et ce qu'il faut faire soi-même pour s'en passer.",
-    "voisins": [
-      "etre-son-propre-maitre-d-oeuvre",
-      "suivre-son-chantier-seul",
-      "construire-maison-lots-separes"
-    ]
-  },
-  {
-    "slug": "etre-son-propre-maitre-d-oeuvre",
-    "short": "Sans maître d'œuvre",
-    "title": "Être son propre maître d'œuvre : ce que ça implique",
-    "teaser": "Ce qu'on économise, les responsabilités et assurances qui restent sur vous, et quand il vaut mieux déléguer.",
-    "voisins": [
-      "prix-maitre-d-oeuvre-particulier",
-      "suivre-son-chantier-seul",
-      "construire-maison-lots-separes"
-    ]
-  },
-  {
-    "slug": "duree-validite-devis",
-    "short": "Validité d'un devis",
-    "title": "Durée de validité d'un devis : combien de temps est-il valable ?",
-    "teaser": "Aucune durée légale : la date écrite par l'artisan, le délai raisonnable, le devis expiré et le devis signé.",
-    "voisins": [
-      "valider-un-devis-travaux",
-      "travaux-supplementaires-sans-devis",
-      "acompte-artisan"
-    ]
-  },
-  {
-    "slug": "assurance-dommages-ouvrage-particulier",
-    "short": "Assurance dommages-ouvrage",
-    "title": "Assurance dommages-ouvrage pour un particulier : faut-il la prendre ?",
-    "teaser": "Obligatoire avant le chantier : ce qu'elle couvre, son prix, quand la souscrire, construire ou vendre sans.",
-    "voisins": [
-      "construire-maison-lots-separes",
-      "verifier-decennale-artisan",
-      "reception-travaux"
-    ]
-  }
+ {
+  "slug": "suivre-son-chantier-seul",
+  "short": "Suivre son chantier seul",
+  "title": "Suivre son chantier seul : la méthode d'un maître d'œuvre",
+  "teaser": "Planning, visite hebdomadaire, compte rendu, ce qu'on vérifie avant que ce soit recouvert.",
+  "voisins": [
+   "construire-maison-lots-separes",
+   "avant-de-payer-un-artisan",
+   "reception-travaux"
+  ]
+ },
+ {
+  "slug": "acompte-artisan",
+  "short": "Acompte travaux",
+  "title": "Acompte travaux : combien verser à l'artisan à la signature ?",
+  "teaser": "30 % à la commande, pourquoi pas plus, et quoi répondre à un artisan qui demande 50 %.",
+  "voisins": [
+   "comparer-devis-travaux",
+   "valider-un-devis-travaux",
+   "verifier-decennale-artisan"
+  ]
+ },
+ {
+  "slug": "verifier-decennale-artisan",
+  "short": "Vérifier une décennale",
+  "title": "Vérifier la décennale d'un artisan : les 4 contrôles",
+  "teaser": "Une attestation peut être vraie et ne pas couvrir vos travaux. Les quatre points qui comptent.",
+  "voisins": [
+   "valider-un-devis-travaux",
+   "acompte-artisan",
+   "construire-maison-lots-separes"
+  ]
+ },
+ {
+  "slug": "avant-de-payer-un-artisan",
+  "short": "Avant de payer",
+  "title": "Que vérifier avant de payer un artisan ?",
+  "teaser": "Ce qui va être recouvert ne se revoit plus. Les points à contrôler, étape par étape.",
+  "voisins": [
+   "suivre-son-chantier-seul",
+   "travaux-supplementaires-sans-devis",
+   "reception-travaux"
+  ]
+ },
+ {
+  "slug": "reception-travaux",
+  "short": "Réception des travaux",
+  "title": "Réception des travaux : réserves, PV et retenue de 5 %",
+  "teaser": "Le jour d'où partent toutes les garanties. Le tour pièce par pièce et le PV.",
+  "voisins": [
+   "malfacon-travaux-que-faire",
+   "avant-de-payer-un-artisan",
+   "construire-maison-lots-separes"
+  ]
+ },
+ {
+  "slug": "construire-maison-lots-separes",
+  "short": "Maison sans constructeur",
+  "title": "Construire sa maison sans constructeur, en lots séparés : les 12 étapes",
+  "teaser": "Sans constructeur ni maître d'œuvre : l'ordre des corps de métier et ce qu'on vérifie à chaque relais.",
+  "voisins": [
+   "etapes-construction-maison",
+   "autoconstruction-maison",
+   "etre-son-propre-maitre-d-oeuvre"
+  ]
+ },
+ {
+  "slug": "etapes-construction-maison",
+  "short": "Étapes de construction",
+  "title": "Étapes de construction d'une maison : ordre et planning",
+  "teaser": "Les étapes dans l'ordre, du terrain à la réception, un planning type et ce qui fait vraiment déraper un chantier.",
+  "voisins": [
+   "construire-maison-lots-separes",
+   "autoconstruction-maison",
+   "suivre-son-chantier-seul"
+  ]
+ },
+ {
+  "slug": "autoconstruction-maison",
+  "short": "Autoconstruction",
+  "title": "Autoconstruction : ce qu'on peut faire soi-même, ou pas",
+  "teaser": "Ce que la loi permet, les contrôles obligatoires, les assurances, la revente, et ce qu'il vaut mieux confier à un pro.",
+  "voisins": [
+   "construire-maison-lots-separes",
+   "etapes-construction-maison",
+   "assurance-dommages-ouvrage-particulier"
+  ]
+ },
+ {
+  "slug": "malfacon-travaux-que-faire",
+  "short": "Malfaçon : que faire",
+  "title": "Malfaçon de travaux : que faire, étape par étape",
+  "teaser": "Constater, écrire, mettre en demeure, faire jouer les garanties : l'ordre à suivre et les délais.",
+  "voisins": [
+   "reception-travaux",
+   "abandon-de-chantier-que-faire",
+   "travaux-supplementaires-sans-devis"
+  ]
+ },
+ {
+  "slug": "abandon-de-chantier-que-faire",
+  "short": "Abandon de chantier",
+  "title": "Abandon de chantier : que faire, étape par étape",
+  "teaser": "L'artisan ne vient plus : relance, mise en demeure, constat, rupture du contrat, reprise par un autre.",
+  "voisins": [
+   "malfacon-travaux-que-faire",
+   "acompte-artisan",
+   "suivre-son-chantier-seul"
+  ]
+ },
+ {
+  "slug": "travaux-supplementaires-sans-devis",
+  "short": "Suppléments sans devis",
+  "title": "Travaux supplémentaires sans devis : faut-il payer ?",
+  "teaser": "La facture dépasse le devis : ce qui est dû, ce qui ne l'est pas, et le piège de payer sans rien dire.",
+  "voisins": [
+   "valider-un-devis-travaux",
+   "avant-de-payer-un-artisan",
+   "abandon-de-chantier-que-faire"
+  ]
+ },
+ {
+  "slug": "valider-un-devis-travaux",
+  "short": "Valider un devis",
+  "title": "Valider un devis de travaux : 8 points avant de signer",
+  "teaser": "Ce que la signature engage, les huit points à relire, la rétractation et les phrases à faire ajouter.",
+  "voisins": [
+   "comparer-devis-travaux",
+   "acompte-artisan",
+   "verifier-decennale-artisan"
+  ]
+ },
+ {
+  "slug": "comparer-devis-travaux",
+  "short": "Comparer des devis",
+  "title": "Comparer des devis de travaux : la méthode en 6 points",
+  "teaser": "Remettre deux ou trois devis sur la même base, lire les écarts de prix, faire chiffrer ce qui manque.",
+  "voisins": [
+   "valider-un-devis-travaux",
+   "acompte-artisan",
+   "duree-validite-devis"
+  ]
+ },
+ {
+  "slug": "retenue-de-garantie-travaux",
+  "short": "Retenue de 5 %",
+  "title": "Retenue de garantie de 5 % : comment ça marche",
+  "teaser": "À prévoir au devis, à consigner chez un tiers, libérée à un an : les règles, et quoi faire sur un petit chantier."
+ },
+ {
+  "slug": "fausse-attestation-decennale",
+  "short": "Fausse décennale",
+  "title": "Fausse attestation décennale : la repérer, et que faire",
+  "teaser": "Les signes qui alertent, la confirmation par l'assureur, et quoi faire avant, pendant ou après les travaux."
+ },
+ {
+  "slug": "prix-maitre-d-oeuvre-particulier",
+  "short": "Prix d'un maître d'œuvre",
+  "title": "Prix d'un maître d'œuvre pour un particulier, et alternatives",
+  "teaser": "Honoraires au pourcentage ou au forfait, exemples chiffrés, mission partielle, et ce qu'il faut faire soi-même pour s'en passer.",
+  "voisins": [
+   "etre-son-propre-maitre-d-oeuvre",
+   "suivre-son-chantier-seul",
+   "construire-maison-lots-separes"
+  ]
+ },
+ {
+  "slug": "etre-son-propre-maitre-d-oeuvre",
+  "short": "Sans maître d'œuvre",
+  "title": "Être son propre maître d'œuvre : ce que ça implique",
+  "teaser": "Ce qu'on économise, les responsabilités et assurances qui restent sur vous, et quand il vaut mieux déléguer.",
+  "voisins": [
+   "prix-maitre-d-oeuvre-particulier",
+   "suivre-son-chantier-seul",
+   "construire-maison-lots-separes"
+  ]
+ },
+ {
+  "slug": "duree-validite-devis",
+  "short": "Validité d'un devis",
+  "title": "Durée de validité d'un devis : combien de temps est-il valable ?",
+  "teaser": "Aucune durée légale : la date écrite par l'artisan, le délai raisonnable, le devis expiré et le devis signé.",
+  "voisins": [
+   "valider-un-devis-travaux",
+   "travaux-supplementaires-sans-devis",
+   "acompte-artisan"
+  ]
+ },
+ {
+  "slug": "assurance-dommages-ouvrage-particulier",
+  "short": "Assurance dommages-ouvrage",
+  "title": "Assurance dommages-ouvrage pour un particulier : faut-il la prendre ?",
+  "teaser": "Obligatoire avant le chantier : ce qu'elle couvre, son prix, quand la souscrire, construire ou vendre sans.",
+  "voisins": [
+   "construire-maison-lots-separes",
+   "verifier-decennale-artisan",
+   "reception-travaux"
+  ]
+ },
+ {
+  "slug": "choisir-un-artisan",
+  "short": "Choisir un artisan",
+  "title": "Choisir un artisan pour ses travaux : les vérifications à faire",
+  "teaser": "Six vérifications avant de signer : immatriculation, assurances, références, mention RGE, devis, premier échange.",
+  "voisins": [
+   "verifier-decennale-artisan",
+   "comparer-devis-travaux",
+   "acompte-artisan"
+  ]
+ },
+ {
+  "slug": "contrat-de-travaux-particulier",
+  "short": "Contrat de travaux",
+  "title": "Contrat de travaux avec un artisan : ce qu'il doit contenir",
+  "teaser": "Devis signé ou contrat : les 9 points à faire écrire, du prix aux pénalités et aux 5 % de retenue.",
+  "voisins": [
+   "valider-un-devis-travaux",
+   "acompte-artisan",
+   "retenue-de-garantie-travaux"
+  ]
+ },
+ {
+  "slug": "planning-travaux-renovation",
+  "short": "Planning de rénovation",
+  "title": "Planning de travaux de rénovation : l'ordre et les délais à prévoir",
+  "teaser": "L'ordre des 9 étapes, les délais de mairie et les dates à faire écrire dans chaque devis.",
+  "voisins": [
+   "suivre-son-chantier-seul",
+   "avant-de-payer-un-artisan",
+   "renover-maison-ancienne"
+  ]
+ },
+ {
+  "slug": "levee-des-reserves",
+  "short": "Levée des réserves",
+  "title": "Levée des réserves après des travaux : comment ça se passe",
+  "teaser": "Un an pour obtenir les reprises : délai à faire écrire, constat signé, mise en demeure, solde.",
+  "voisins": [
+   "reception-travaux",
+   "retenue-de-garantie-travaux",
+   "malfacon-travaux-que-faire"
+  ]
+ },
+ {
+  "slug": "declaration-ouverture-de-chantier",
+  "short": "Ouverture de chantier",
+  "title": "Déclaration d'ouverture de chantier (DOC) : qui, quand, comment",
+  "teaser": "Obligatoire avec un permis de construire : quand la déposer, comment, et ce qu'il faut avoir réglé ce jour-là.",
+  "voisins": [
+   "construire-maison-lots-separes",
+   "assurance-dommages-ouvrage-particulier",
+   "verifier-decennale-artisan"
+  ]
+ },
+ {
+  "slug": "renover-maison-ancienne",
+  "short": "Rénover une maison ancienne",
+  "title": "Rénovation d'une maison ancienne : par où commencer",
+  "teaser": "Par où commencer : état de la maison, amiante avant 1997, plomb avant 1949, mairie, puis les devis.",
+  "voisins": [
+   "planning-travaux-renovation",
+   "choisir-un-artisan",
+   "travaux-supplementaires-sans-devis"
+  ]
+ },
+ {
+  "slug": "devis-trop-cher",
+  "short": "Devis trop élevé",
+  "title": "Devis trop élevé : comment réagir face à un devis de travaux trop cher",
+  "teaser": "Prix libres, mais rien ne vous oblige à signer : comparer, faire détailler, réduire, négocier, refuser.",
+  "voisins": [
+   "comparer-devis-travaux",
+   "valider-un-devis-travaux",
+   "duree-validite-devis"
+  ]
+ }
 ]

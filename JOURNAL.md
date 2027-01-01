@@ -1,5 +1,13 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 1er janvier 2027 — référencement : 7 guides ajoutés (non publié)
+- Guides : choisir un artisan, contrat de travaux, planning de rénovation, levée des réserves, déclaration d'ouverture de chantier, rénover une maison ancienne, devis trop élevé.
+- Sources officielles ouvertes et lues le jour même : Service-Public (F2533, F34554, F17578, F2082, F1992, F2032, F2958), Code civil article 1792-6, DGCCRF, Institut national de la consommation, ministère chargé de la santé (amiante), Justice.fr (plomb). France Rénov' en maintenance : aucune de ses pages n'est citée.
+- Le guide planning ne donne aucune durée de travaux : aucune n'a été trouvée dans une source officielle.
+- Titres Google relevés le même jour pour les sept recherches. Contrôleur séparé : 30 écarts, 26 corrigés, 2 acceptés, le reste remonté à Saïd.
+- Gabarit des guides : nouveau bloc de fin « Payez chaque étape une fois vérifiée » pour trois guides ; la date s'écrit « 1er ».
+- Liens ajoutés dans quatre guides existants (réception, maison sans constructeur, valider un devis, comparer des devis) et dans le menu. Aucun H1 ni aucune adresse existante n'a changé.
+
 ## 1er janvier 2027 — trois pages d'avis mises en réserve (décision de Saïd)
 - Les avis sur hemea, illiCO travaux et La Maison Des Travaux ne seront pas publiés pour l'instant. Textes gardés dans `src/data/comparatifs-reserve.json`, recherches dans `src/data/seo.json`, clé `_reserve`.
 - Raison : la recherche « avis » attend des avis de clients, ce lecteur cherche d'abord des artisans, et nommer une marque oblige à tenir ses prix à jour.

@@ -13,7 +13,7 @@ const site = 'https://travauxsanspiege.fr';
 const me = guides.find((g) => g.slug === slug) as any;
 const voisins = ((me && me.voisins) || []).map((s: string) => guides.find((g) => g.slug === s)).filter(Boolean) as typeof guides;
 const related = voisins.length ? voisins : guides.filter((g) => g.slug !== slug).slice(0, 3);
-const dateFr = new Date(updated + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+const dateFr = new Date(updated + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/^1 /, '1er ');
 const article = {
   "@context": "https://schema.org", "@type": "Article", headline: h1, description, inLanguage: "fr-FR",
   datePublished: published || updated, dateModified: updated, mainEntityOfPage: site + path,
@@ -29,6 +29,7 @@ const ctas: Record<string, [string, string, string, string]> = {
   devis: ['Votre devis, vérifié en 2 minutes', 'Cinq questions, une note sur 100, et le message prêt à envoyer à l\'artisan. Gratuit, sans compte.', 'Vérifier mon devis', '/verifier-un-devis/'],
   appli: ['Fernand vous le rappelle au bon moment', 'Travaux Sans Piège liste les points à vérifier avant chaque paiement, photo à l\'appui, et garde la preuve. À partir de 149 € pour tout le chantier, en un seul paiement.', 'Commencer mon suivi', 'https://app.travauxsanspiege.fr/'],
 };
+ctas.suivi = ['Payez chaque étape une fois vérifiée', 'Travaux Sans Piège liste deux ou trois points à contrôler avant chaque paiement, photo datée à l\'appui, jusqu\'à la réception. À partir de 149 €, en un seul paiement. 14 jours pour changer d\'avis.', 'Commencer mon suivi', 'https://app.travauxsanspiege.fr/'];
 const c = ctas[cta] || ctas.devis;
 ---
 <Base title={title} description={description} path={path}>

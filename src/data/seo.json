@@ -80,7 +80,6 @@
    "réserves réception travaux",
    "retenue de garantie 5 %",
    "garantie de parfait achèvement",
-   "levée des réserves",
    "consignation retenue de garantie"
   ],
   "intention": "Un particulier en fin de chantier qui doit signer un procès-verbal.",
@@ -673,6 +672,184 @@
   "volume": "aucun",
   "qui_tape": "futur client",
   "ajout": "2027-01-01"
+ },
+ "guides/choisir-un-artisan": {
+  "requete": "choisir un artisan",
+  "variantes": [
+   "comment choisir un artisan",
+   "bien choisir son artisan",
+   "trouver un bon artisan"
+  ],
+  "intention": "Un particulier qui a des travaux à lancer et hésite entre plusieurs entreprises.",
+  "pourquoi": "10 à 100 recherches par mois, trois variantes (Google Ads, 1er janv. 2027). Tapée avant de signer : c'est le moment où l'on peut encore éviter un mauvais choix.",
+  "volume": "10-100",
+  "qui_tape": "futur client",
+  "google_montre": "guides de plateformes de mise en relation, d'assureurs et de banques ; l'annuaire RGE de France Rénov'",
+  "titres_google": [
+   "7 conseils pour bien choisir un artisan",
+   "Trouver un artisan compétent pour vos travaux",
+   "Travaux : 5 conseils pour bien choisir son artisan",
+   "Trouvez un professionnel RGE et ou un architecte",
+   "Comment bien choisir son artisan ? Focus sur nos conseils",
+   "Travaux : conseils pour bien choisir son artisan - E-immobilier",
+   "Travaux : comment choisir un artisan en toute confiance",
+   "Comment bien choisir un artisan en 2025 : les pièges à"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "guides/contrat-de-travaux-particulier": {
+  "requete": "contrat de travaux",
+  "variantes": [
+   "contrat de travaux particulier",
+   "contrat de travaux artisan"
+  ],
+  "intention": "Un particulier sur le point de signer avec un artisan, qui se demande si le devis suffit.",
+  "pourquoi": "10 à 100 recherches par mois, trois variantes (Google Ads, 1er janv. 2027). Le guide « valider un devis » vise le contenu du devis ; celui-ci vise les clauses du contrat (dates, pénalités, retenue).",
+  "volume": "10-100",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des artisans qui cherchent un modèle de contrat pour leurs clients.",
+  "google_montre": "Service-Public en tête, un journal, des modèles à télécharger, l'ANIL",
+  "titres_google": [
+   "Doit-on signer un devis ou un contrat avant de faire réaliser",
+   "Contrat de travaux : définition, obligations et conditions",
+   "Contrat de travaux entre particulier et artisan",
+   "Modèle contrat de travaux particulier Word gratuit - StrucTime",
+   "Contrat de travaux entre particulier et entreprise : que signer ?",
+   "Modèle de contrat de travaux à télécharger gratuitement",
+   "Connaître les différents contrats de construction",
+   "LE MARCHÉ DE TRAVAUX"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "guides/planning-travaux-renovation": {
+  "requete": "planning travaux",
+  "variantes": [
+   "planning travaux rénovation",
+   "ordre des travaux rénovation",
+   "planning rénovation maison"
+  ],
+  "intention": "Un particulier qui coordonne plusieurs artisans et cherche dans quel ordre les faire venir.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Google affiche « Quel ordre pour les travaux de rénovation ? » : le guide y répond. Limite connue : les pages en tête donnent des durées, nous n'en avons pas de sourcées.",
+  "volume": "100-1000",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des professionnels qui cherchent un logiciel ou un modèle de planning de chantier.",
+  "google_montre": "simulateurs de durée, guides d'architectes et de magasins, France Rénov', un logiciel de planning",
+  "titres_google": [
+   "Planning de travaux de rénovation : simulez la durée de",
+   "Dans quel ordre effectuer vos travaux",
+   "Planning de travaux : durée d'une rénovation, semaine par",
+   "Dans quel ordre rénover votre habitation ?",
+   "Les étapes d'une rénovation (appartement ou maison)",
+   "Bien planifier vos travaux de rénovation",
+   "Planning de travaux : méthode et modèle gratuit de chantier",
+   "Organisation des travaux de rénovation, 5 conseils pour"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "guides/levee-des-reserves": {
+  "requete": "levée de réserves",
+  "variantes": [
+   "levée des réserves",
+   "pv levée de réserves",
+   "délai levée de réserves",
+   "réserves non levées"
+  ],
+  "intention": "Un particulier qui a signé une réception avec réserves et veut obtenir les reprises.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Le guide « réception des travaux » s'arrête au procès-verbal ; celui-ci traite la suite. Ce lecteur est en fin de chantier : il découvre l'appli pour ses prochains travaux ou pour la reprise.",
+  "volume": "100-1000",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des professionnels du bâtiment (conducteurs de travaux, architectes) qui cherchent un modèle de procès-verbal.",
+  "google_montre": "un journal, puis des éditeurs de logiciels pour professionnels ; aucun site public",
+  "titres_google": [
+   "Levée des réserves : définition, délai et mentions",
+   "Qu'est-ce qu'une levée de réserves ?",
+   "PV de levée des réserves : définition et modèle",
+   "Comment se déroule la levée de réserves dans le bâtiment",
+   "Levée de réserves : définition, procédure et délais",
+   "La levée des réserves",
+   "Levée de réserves : OPR, PV de levée et quitus (guide) - Kalm"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "guides/declaration-ouverture-de-chantier": {
+  "requete": "déclaration d'ouverture de chantier",
+  "variantes": [
+   "DOC chantier",
+   "cerfa 13407",
+   "déclaration ouverture de chantier maison"
+  ],
+  "intention": "Un particulier qui vient d'obtenir son permis et s'apprête à commencer.",
+  "pourquoi": "1 000 à 10 000 recherches par mois (Google Ads, 1er janv. 2027). Tapée le jour où le chantier démarre : c'est exactement le moment où ouvrir un suivi. Service-Public est en tête et le restera ; la page apporte ce qu'il faut régler le même jour.",
+  "volume": "1000-10000",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des constructeurs, des maîtres d'œuvre et des entreprises qui cherchent le formulaire, et la déclaration préalable de sécurité des chantiers (autre sens).",
+  "google_montre": "Service-Public deux fois en tête, un ministère, des sites de démarches, un organisme de prévention (autre sens)",
+  "titres_google": [
+   "Déclaration d'ouverture de chantier (DOC)",
+   "Déclaration d'ouverture de chantier (DOC) : guide complet",
+   "Déclaration d'ouverture de chantier",
+   "Déclaration d'ouverture de chantier et d'achèvement des",
+   "Cerfa n° 13407 - Déclaration d'ouverture de chantier",
+   "quand faut-il effectuer la déclaration préalable d'ouverture",
+   "Déclaration d'ouverture de chantier : Cerfa 13407, délais"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "guides/renover-maison-ancienne": {
+  "requete": "rénovation maison ancienne",
+  "variantes": [
+   "rénover une maison ancienne",
+   "rénovation maison ancienne par où commencer",
+   "rénover une vieille maison"
+  ],
+  "intention": "Un particulier qui a acheté ou va acheter une maison ancienne et prépare ses travaux.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Google affiche « Par quoi commencer pour rénover une vieille maison ? ». C'est le client d'avant les devis, celui que Saïd veut trouver.",
+  "volume": "100-1000",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des lecteurs qui cherchent des idées de décoration ou un budget au m² : la page ne leur répond pas.",
+  "google_montre": "entreprises de rénovation, guides d'isolation, magazines de décoration, une vidéo",
+  "titres_google": [
+   "Travaux de rénovation de maison ancienne",
+   "Rénovation d'une maison ancienne : coût, étapes, conseils",
+   "Les 8 erreurs à éviter dans la restauration d'un bien ancien",
+   "15 rénovations de maisons anciennes qui modernisent l'",
+   "Rénover une maison ancienne, étape par étape",
+   "Guide rénovation de maison ancienne en 5 étapes",
+   "Rénovation : maison ancienne par où commencer ?"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "guides/devis-trop-cher": {
+  "requete": "devis trop élevé",
+  "variantes": [
+   "devis trop cher",
+   "devis abusif",
+   "refuser un devis trop cher"
+  ],
+  "intention": "Un particulier qui vient de recevoir un devis plus haut que prévu, avant de signer.",
+  "pourquoi": "10 à 100 recherches par mois chacune pour « devis trop élevé », « devis abusif » et « analyse devis travaux » (Google Ads, 1er janv. 2027). Le guide ne juge pas le prix : il dit quoi faire, et renvoie au vérificateur. On n'attaque pas VerifierMonDevis, présent deux fois sur cette recherche.",
+  "volume": "10-100",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des artisans qui cherchent comment répondre à un client qui trouve leur devis trop cher, et des clients dont la facture dépasse le devis.",
+  "google_montre": "VerifierMonDevis (deux guides), Service-Public sur la facture, un outil d'analyse, des pages pour artisans",
+  "titres_google": [
+   "Facture supérieure au devis : quels sont vos recours ?",
+   "Contester la facture d'un artisan en cas de dépassement",
+   "Refuser un devis d'artisan trop cher sans conflit - Guide",
+   "Comment répondre aux clients qui disent que le prix est",
+   "Comment savoir si un devis de travaux est trop cher - DeviScan",
+   "Facture abusive ou devis gonflé d'un artisan : vos recours",
+   "Devis trop cher : comment répondre à votre client",
+   "Vous contestez la facture trop élevée d'un dépannage à"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
  },
  "_reserve": {
   "_note": "Pages écrites mais non publiées, décision de Saïd du 1er janvier 2027 : la recherche « avis » attend des avis de clients que nous n'avons pas, et ce lecteur cherche d'abord des artisans. À revoir dans deux mois selon ce que donne la page GérerMonChantier. Textes dans src/data/comparatifs-reserve.json.",
