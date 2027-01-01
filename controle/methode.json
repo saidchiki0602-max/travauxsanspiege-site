@@ -32,11 +32,11 @@
   },
   "5": {
    "etat": "en cours",
-   "reste": "25 pages sur 37 écrites et gardées (41 prévues, moins Camif Habitat non écrite et trois pages d'avis mises en réserve)."
+   "reste": "26 pages sur 37 écrites et gardées (41 prévues, moins Camif Habitat non écrite et trois pages d'avis mises en réserve)."
   },
   "6": {
    "etat": "en cours",
-   "reste": "Restent 1 modèle Excel et 11 pages terrain."
+   "reste": "Restent 11 pages terrain (une par corps de métier), après validation de la page toiture par Saïd."
   },
   "7": {
    "etat": "fait",
@@ -87,9 +87,8 @@
    "dossier": "tarif"
   },
   "ressources": {
-   "etat": "en cours",
-   "dossier": "guides",
-   "raison": "26 guides écrits, dont 7 ajoutés le 1er janv. 2027. Reste le modèle Excel de suivi de travaux."
+   "etat": "fait",
+   "dossier": "guides"
   },
   "conversion": {
    "etat": "écarté",
@@ -102,14 +101,11 @@
   "ecarts_ouverts": 0,
   "note": "Relecture par un agent séparé, consigne dans controle/CONTROLEUR.md.",
   "dernier_passage": {
-   "serie": "7 guides",
-   "pages": 7,
-   "ecarts": 30,
-   "corriges": 26,
-   "acceptes": [
-    "Liens des sources : inc-conso.fr écrit avec ou sans « www », adresses gardées telles qu'elles ont été lues.",
-    "Variante « trouver un bon artisan » : la page renvoie au comparatif courtier, elle ne trouve pas d'artisans."
-   ]
+   "serie": "modèle Excel de suivi de travaux",
+   "pages": 1,
+   "ecarts": 11,
+   "corriges": 11,
+   "acceptes": []
   },
   "passages_precedents": [
    {
@@ -129,6 +125,16 @@
     "ecarts": 18,
     "corriges": 18,
     "acceptes": []
+   },
+   {
+    "serie": "7 guides",
+    "pages": 7,
+    "ecarts": 30,
+    "corriges": 26,
+    "acceptes": [
+     "Liens des sources : inc-conso.fr écrit avec ou sans « www », adresses gardées telles qu'elles ont été lues.",
+     "Variante « trouver un bon artisan » : la page renvoie au comparatif courtier, elle ne trouve pas d'artisans."
+    ]
    }
   ],
   "a_trancher_par_said": [

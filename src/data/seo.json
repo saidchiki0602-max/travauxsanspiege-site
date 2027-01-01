@@ -851,6 +851,31 @@
   "ajout": "2027-01-01",
   "releve_google": "2027-01-01"
  },
+ "modele-tableau-suivi-travaux-excel": {
+  "requete": "tableau suivi travaux excel",
+  "variantes": [
+   "tableau de suivi de travaux",
+   "tableau suivi chantier excel gratuit",
+   "suivi travaux excel"
+  ],
+  "intention": "Un particulier qui a plusieurs artisans et veut savoir ce qu'il a payé et ce qu'il reste à payer.",
+  "pourquoi": "10 à 100 recherches par mois, trois variantes (Google Ads, 1er janv. 2027). Celui qui cherche un tableau a déjà le besoin que couvre l'appli ; le modèle l'amène sur le site et dit où le tableau s'arrête.",
+  "volume": "10-100",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des artisans et des conducteurs de travaux qui cherchent un tableau multi-chantiers.",
+  "google_montre": "modèles à télécharger de sites pour professionnels, Microsoft, un forum, la fédération du bâtiment, DomuTrack",
+  "titres_google": [
+   "Tableau de suivi de chantier Excel : modèle et méthode",
+   "Modèles de suivi de planification de projet gratuits pour Excel",
+   "Création suivi de chantier Excel",
+   "Tableau Excel de suivi multi-chantiers gratuit",
+   "Tableau de suivi de budget & planning chantier - Excel 2024",
+   "Tableau de suivi de chantier Excel gratuit | NextChantier",
+   "Tableau Excel budget travaux : modèle gratuit + outil de"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
  "_reserve": {
   "_note": "Pages écrites mais non publiées, décision de Saïd du 1er janvier 2027 : la recherche « avis » attend des avis de clients que nous n'avons pas, et ce lecteur cherche d'abord des artisans. À revoir dans deux mois selon ce que donne la page GérerMonChantier. Textes dans src/data/comparatifs-reserve.json.",
   "comparatif/hemea-avis": {

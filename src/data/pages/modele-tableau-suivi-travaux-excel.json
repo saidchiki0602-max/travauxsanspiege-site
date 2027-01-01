@@ -1,0 +1,32 @@
+{
+ "title": "Tableau suivi travaux Excel : que reste-t-il à payer ?",
+ "description": "Tableau de suivi de travaux Excel, gratuit et sans inscription : devis, paiements et réserves. Le reste à payer de chaque artisan se calcule seul.",
+ "h1": "Tableau de suivi de travaux Excel : le modèle gratuit",
+ "lead": "Vous avez plusieurs artisans, des acomptes versés, et plus aucune idée de ce qu'il reste à payer à chacun. Ce tableau vous le dit en une ligne par versement, et vous rappelle quoi vérifier avant de payer.",
+ "faq": [
+  [
+   "Ce tableau de suivi de travaux est-il vraiment gratuit ?",
+   "Oui. Vous le téléchargez sans inscription et sans donner votre e-mail. Il s'ouvre avec Excel, LibreOffice ou Google Sheets."
+  ],
+  [
+   "Comment faire un tableau de suivi de travaux sur Excel ?",
+   "Trois listes suffisent : vos devis signés, vos versements, vos réserves. Le modèle les relie : chaque versement noté fait baisser le reste à payer du lot concerné."
+  ],
+  [
+   "Peut-on suivre plusieurs artisans dans le même tableau ?",
+   "Oui, une ligne par devis, avec un nom de lot différent pour chacun. Le tableau prévoit 40 lignes. Dans « Paiements », vous choisissez le lot dans une liste : aucun risque de l'écrire autrement."
+  ],
+  [
+   "Le tableau fait-il un planning ?",
+   "Il note une date de début et une date de fin par artisan, pas un planning dessiné. Pour l'ordre des travaux, voyez notre guide sur le planning de rénovation."
+  ],
+  [
+   "Quelle différence avec l'application Travaux Sans Piège ?",
+   "Le tableau note ce que vous lui dites. L'application vous dit quoi vérifier à chaque étape, métier par métier, garde vos photos datées et prépare la réception. Elle coûte 149 à 690 € selon vos travaux, en une fois, avec 14 jours pour changer d'avis et un remboursement intégral."
+  ],
+  [
+   "Un budget prévisionnel est-il inclus ?",
+   "Non. Le tableau part des devis signés. Il ne chiffre pas des travaux à venir et ne donne pas de prix de référence."
+  ]
+ ]
+}

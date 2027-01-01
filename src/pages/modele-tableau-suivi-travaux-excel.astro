@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import { L } from '../lib/links';
+import d from '../data/pages/modele-tableau-suivi-travaux-excel.json';
+const here = Astro.url.pathname;
+const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Accueil", item: "https://travauxsanspiege.fr/" }, { "@type": "ListItem", position: 2, name: "Tableau de suivi de travaux Excel", item: "https://travauxsanspiege.fr/modele-tableau-suivi-travaux-excel/" }] };
+const doc = { "@context": "https://schema.org", "@type": "DigitalDocument", name: "Tableau de suivi de travaux (modèle Excel)", encodingFormat: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", url: "https://travauxsanspiege.fr/modele-tableau-suivi-travaux.xlsx", inLanguage: "fr", isAccessibleForFree: true, publisher: { "@type": "Organization", name: "Travaux Sans Piège" } };
+---
+<Base title={d.title} description={d.description} path="/modele-tableau-suivi-travaux-excel/">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(crumbs)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(doc)} />
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Modèle gratuit</div>
+    <h1>{d.h1}</h1>
+    <p class="lead">{d.lead}</p>
+    <p class="hcta"><a class="btn w" href="/modele-tableau-suivi-travaux.xlsx" download data-mesure="modele-excel">Télécharger le tableau (Excel)</a><a class="btn gh" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a></p>
+    <p class="meta">Gratuit · sans inscription · s'ouvre avec Excel, LibreOffice ou Google Sheets<br />Après le clic sur « Commencer mon suivi » : vous entrez votre e-mail, vous payez par carte, et votre suivi s'ouvre.</p>
+  </div></header>
+  <section><div class="wrap"><div class="prose" style="padding-top:0">
+    <h2>Ce que contient ce tableau de suivi de travaux</h2>
+    <table>
+      <thead><tr><th>Onglet</th><th>Ce que vous notez</th><th>Ce qui se calcule</th></tr></thead>
+      <tbody>
+        <tr><td>Artisans et devis</td><td>Le lot, l'entreprise, le montant du devis, l'attestation décennale, les dates de début et de fin</td><td>Déjà payé, reste à payer et part payée, par artisan et au total</td></tr>
+        <tr><td>Paiements</td><td>Chaque versement prévu, ce qu'il faut vérifier avant, la date et le montant payé</td><td>« À vérifier avant de payer », « Peut être payé », « Payé », « Payé en partie » ou « Payé sans vérification »</td></tr>
+        <tr><td>Réserves</td><td>Chaque défaut noté à la réception, la photo, la date de reprise convenue</td><td>Réserve ouverte ou levée, et le nombre de réserves encore ouvertes</td></tr>
+      </tbody>
+    </table>
+    <p>Le fichier contient ces trois tableaux et un mode d'emploi. Les cellules jaunes sont à remplir, les autres se calculent et sont protégées contre une saisie par erreur. La première ligne de chaque tableau est un exemple, à remplacer par vos chiffres.</p>
+    <h2>Comment le remplir</h2>
+    <ol>
+      <li><strong>Notez chaque devis signé</strong> dans « Artisans et devis », sous un nom de lot différent, avec la date de fin de validité de l'attestation décennale. Voir <a href={L('/guides/verifier-decennale-artisan/', here)}>vérifier la décennale d'un artisan</a>.</li>
+      <li><strong>Découpez chaque devis en versements</strong> dans « Paiements », en choisissant le lot dans la liste : un versement par étape terminée, pas par date. Voir <a href={L('/guides/acompte-artisan/', here)}>l'acompte artisan</a>.</li>
+      <li><strong>Écrivez ce qu'il faut vérifier</strong> avant chaque versement. Si vous ne savez pas, demandez-le à l'artisan avant de signer, ou lisez <a href={L('/guides/avant-de-payer-un-artisan/', here)}>que vérifier avant de payer un artisan</a>.</li>
+      <li><strong>Passez « Vérifié » sur Oui</strong> seulement après être allé voir. Notez ensuite la date et le montant payé.</li>
+      <li><strong>À la réception, listez les réserves</strong> dans le troisième onglet, avec la date de reprise convenue. Voir <a href={L('/guides/levee-des-reserves/', here)}>la levée des réserves</a>.</li>
+    </ol>
+    <p style="margin:22px 0 6px"><a class="btn p" href="/modele-tableau-suivi-travaux.xlsx" download data-mesure="modele-excel">Télécharger le tableau (Excel)</a></p>
+    <h2>Les trois erreurs que ce tableau vous évite</h2>
+    <ul>
+      <li><strong>Payer sans savoir où vous en êtes.</strong> Le reste à payer de chaque artisan est sous vos yeux, et une alerte s'affiche si un versement n'est rattaché à aucun lot.</li>
+      <li><strong>Payer une étape que personne n'a regardée.</strong> Tant que « Vérifié » n'est pas sur Oui, la ligne affiche « À vérifier avant de payer ». Si vous payez quand même, elle l'écrit : « Payé sans vérification ».</li>
+      <li><strong>Oublier une réserve.</strong> Le compteur de réserves ouvertes ne revient à zéro que lorsque chacune a une date de levée.</li>
+    </ul>
+    <h2>Ce que le tableau ne fait pas</h2>
+    <p>Un tableau note ce que vous lui dites. Il ne sait pas qu'une évacuation doit avoir de la pente avant le carrelage, ni qu'un essai sous pression se fait avant de fermer les cloisons. Il ne garde pas vos photos datées, et il ne prépare pas le procès-verbal de réception. Il ne dessine pas non plus de planning : pour l'ordre des travaux, voyez <a href={L('/guides/planning-travaux-renovation/', here)}>le planning de travaux de rénovation</a>.</p>
+    <p>C'est le travail de l'application Travaux Sans Piège : deux ou trois points à contrôler par étape, selon le métier, avant chaque paiement, jusqu'à la réception. 149, 349 ou 690 € selon le montant de vos travaux, en une fois, avec 14 jours pour changer d'avis et un remboursement intégral. Si votre chantier tient en deux artisans et quelques versements, le tableau suffit.</p>
+    <p>Pour la réception elle-même, un <a href={L('/modele-pv-reception-travaux/', here)}>modèle de procès-verbal de réception</a> est disponible.</p>
+    <div class="cta-g"><div><div class="t3">Vous ne savez pas quoi vérifier avant de payer ?</div><p>L'application vous le dit, étape par étape. De 149 à 690 € en un seul paiement, 14 jours pour changer d'avis, remboursement intégral.</p></div><a class="btn w" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a></div>
+  </div></div></section>
+  <Faq items={d.faq} title="Questions sur le tableau de suivi de travaux" />
+</Base>

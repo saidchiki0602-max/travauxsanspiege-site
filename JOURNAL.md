@@ -1,5 +1,9 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 1er janvier 2027 — modèle Excel de suivi de travaux (non publié)
+- Nouvelle page `/modele-tableau-suivi-travaux-excel/` et fichier `public/modele-tableau-suivi-travaux.xlsx` : trois onglets (artisans et devis, paiements, réserves), 207 formules, aucune erreur au recalcul. Gratuit, sans inscription.
+- La page dit ce que le tableau ne fait pas et renvoie vers l'appli. Ajoutée au menu, au plan du site et à llms.txt.
+
 ## 1er janvier 2027 — trois corrections sur des pages en ligne, validées par Saïd (non publié)
 - Gabarit des 26 guides : boutons « Commencer mon suivi » et « Vérifier mon devis gratuitement » sous le titre, bloc de fin d'article inchangé, nouveau bloc en bas de page. Deux libellés pour deux actions, et ce qui se passe après le clic est écrit.
 - « Étapes de construction » et « Suivre son chantier seul » : l'appli ne fait pas le planning, les deux phrases qui le laissaient croire sont corrigées. Le titre de section « Tenir ce planning… » devient « Garder le fil… ». Aucun H1 touché.
