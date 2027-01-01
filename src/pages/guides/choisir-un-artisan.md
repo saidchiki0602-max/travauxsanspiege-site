@@ -21,7 +21,7 @@ faq:
 sources:
   - ["Institut national de la consommation — Travaux : conseils pour choisir un professionnel (fiche J 331, mise à jour le 24 août 2026)", "https://www.inc-conso.fr/content/travaux-quelques-conseils-pour-choisir-un-professionnel"]
   - ["DGCCRF — Travaux à domicile : comparez les documents précontractuels remis", "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/travaux-domicile-comparez-les-documents-precontractuels-remis"]
-  - ["Service-Public — Doit-on signer un devis ou un contrat avant de faire réaliser des travaux ? (fiche F2533, mise à jour le 16 octobre 2026)", "https://www.service-public.gouv.fr/particuliers/actualites/A16830"]
+  - ["Service-Public — Doit-on signer un devis ou un contrat avant de faire réaliser des travaux ? (mis à jour le 16 octobre 2026)", "https://www.service-public.gouv.fr/particuliers/actualites/A16830"]
 ---
 
 ## 1. L'entreprise existe-t-elle vraiment ?

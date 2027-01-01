@@ -1,5 +1,11 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 1er janvier 2027 — page « toiture », modèle des pages par corps de métier (non publié)
+- Nouvelle page `/travaux/toiture/`, données dans `src/data/terrains.json`, gabarit `src/pages/travaux/[slug].astro`. Recherche visée : « devis toiture ».
+- Les points à contrôler viennent de l'appli (`contenu/metiers.json`, métier « Charpente et couverture ») : 8 points essentiels en 3 étapes, photos, documents, 3 pièges. Aucun prix.
+- Contrôleur séparé : 15 écarts, 13 corrigés, 1 accepté, 1 remonté à Saïd (quel bouton est le principal).
+- Liens d'entrée depuis « Avant de payer un artisan » et « Valider un devis ». Pas encore dans le menu : à faire avec les dix autres pages et la page sommaire.
+
 ## 1er janvier 2027 — modèle Excel de suivi de travaux (non publié)
 - Nouvelle page `/modele-tableau-suivi-travaux-excel/` et fichier `public/modele-tableau-suivi-travaux.xlsx` : trois onglets (artisans et devis, paiements, réserves), 207 formules, aucune erreur au recalcul. Gratuit, sans inscription.
 - La page dit ce que le tableau ne fait pas et renvoie vers l'appli. Ajoutée au menu, au plan du site et à llms.txt.

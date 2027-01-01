@@ -1,0 +1,58 @@
+---
+// Gabarit d'une page « terrain » : un corps de métier, ce que le devis doit écrire, puis ce qu'on contrôle avant chaque paiement.
+// Les points viennent de l'application (contenu/metiers.json). Aucun prix.
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import terrains from '../../data/terrains.json';
+import { L } from '../../lib/links';
+export function getStaticPaths() { return terrains.map((t) => ({ params: { slug: t.slug }, props: { t } })); }
+const { t } = Astro.props;
+const here = Astro.url.pathname;
+const site = 'https://travauxsanspiege.fr';
+const path = `/travaux/${t.slug}/`;
+const dateFr = new Date(t.maj + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/^1 /, '1er ');
+const liens = (x: string) => x.replace(/href="(\/[^"]*)"/g, (_: string, h: string) => `href="${L(h, here)}"`);
+const article = { "@context": "https://schema.org", "@type": "Article", headline: t.h1, description: t.description, inLanguage: "fr-FR", datePublished: t.maj, dateModified: t.maj, mainEntityOfPage: site + path,
+  citation: t.sources.map((s: string[]) => ({ "@type": "WebPage", name: s[0], url: s[1] })),
+  author: { "@type": "Organization", name: "Travaux Sans Piège", url: site }, publisher: { "@type": "Organization", name: "Kaërt Groupe", url: "https://kaertgroupe.com" } };
+const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+  { "@type": "ListItem", position: 1, name: "Accueil", item: site + '/' },
+  { "@type": "ListItem", position: 2, name: t.h1, item: site + path } ] };
+---
+<Base title={t.title} description={t.description} path={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(article)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(crumbs)} />
+  <header class="ghero"><div class="wrap">
+    <div class="crumbs" style="padding-top:0;color:rgba(255,255,255,.55)"><a href={L('/', here)} style="color:rgba(255,255,255,.6)">Accueil</a> › {t.nom}</div>
+    <div class="lbl" style="margin-top:18px">{t.metier}</div>
+    <h1>{t.h1}</h1>
+    <p class="lead">{t.chapo}</p>
+    <p class="hcta"><a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier mon devis gratuitement</a></p>
+    <div class="meta">{t.reassurance}<br />Mis à jour le {dateFr}<br />Après le clic sur « Commencer mon suivi » : vous entrez votre e-mail, vous payez par carte, et votre suivi s'ouvre.</div>
+  </div></header>
+  <article class="wrap"><div class="prose">
+    <div class="tldr"><div class="lbl">L'essentiel</div><p set:html={t.essentiel} /></div>
+    <h2>{t.devisH}</h2>
+    <table><thead><tr><th scope="col">Point</th><th scope="col">Ce qui doit être écrit</th></tr></thead>
+      <tbody>{t.devis.map(([a, b]: string[]) => <tr><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table>
+    <p>{t.devisNote}</p>
+    <p style="margin:14px 0 8px"><a class="btn s" href={L('/verifier-un-devis/', here)}>Vérifier mon devis gratuitement</a></p>
+    <h2>{t.etapesH}</h2>
+    <p set:html={liens(t.etapesIntro)} />
+    {t.etapes.map((e: any, i: number) => <>
+      <h3>{i + 1}. {e.nom}</h3>
+      <p><strong>{e.quand}.</strong> Ce qui décide du paiement :</p>
+      <ul>{e.essentiels.map((x: string) => <li>{x}</li>)}</ul>
+      {e.aussi && <p>{e.aussi}</p>}
+      <p><strong>La photo à prendre :</strong> {e.photo}.<br /><strong>Le document à garder :</strong> {e.document}.</p>
+    </>)}
+    <p style="margin:26px 0 8px"><a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a></p>
+    <h2>{t.piegesH}</h2>
+    {t.pieges.map(([a, b]: string[]) => <><h3>{a}</h3><p set:html={liens(b)} /></>)}
+    {t.corps.map(([a, b]: string[]) => <><h2>{a}</h2><p set:html={liens(b)} /></>)}
+    <div class="cta-g"><div><div class="t3">{t.appel[0]}</div><p>{t.appel[1]}</p></div><a class="btn w" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a></div>
+    <section class="srcs"><h2>Sources officielles</h2><ul>{t.sources.map((s: string[]) => <li><a href={s[1]} rel="noopener" target="_blank">{s[0]}</a></li>)}</ul><p class="srcs-d">Liens vérifiés le {dateFr}. Les points à contrôler sont ceux de l'application Travaux Sans Piège pour le métier « {t.metier} ».</p></section>
+    <p class="disc">Cette page donne une information générale. Elle ne remplace ni l'avis d'un professionnel venu sur place, ni un conseil juridique adapté à votre situation.</p>
+  </div></article>
+  <Faq items={t.faq} title={t.faqTitre} />
+</Base>

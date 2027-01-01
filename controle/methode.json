@@ -32,11 +32,11 @@
   },
   "5": {
    "etat": "en cours",
-   "reste": "26 pages sur 37 écrites et gardées (41 prévues, moins Camif Habitat non écrite et trois pages d'avis mises en réserve)."
+   "reste": "27 pages sur 37 écrites et gardées."
   },
   "6": {
    "etat": "en cours",
-   "reste": "Restent 11 pages terrain (une par corps de métier), après validation de la page toiture par Saïd."
+   "reste": "Restent 10 pages terrain, après validation de la page toiture par Saïd."
   },
   "7": {
    "etat": "fait",
@@ -71,8 +71,8 @@
    "dossier": "fonctionnalites"
   },
   "terrain": {
-   "etat": "prévu",
-   "raison": "Lot 2 : une page par corps de métier (ce qu'il faut contrôler avant chaque paiement), après validation d'une seule page par Saïd."
+   "etat": "en cours",
+   "raison": "Page toiture écrite, à valider par Saïd avant les dix autres. Adresse : /travaux/toiture/. Pas encore dans le menu ni de page sommaire : elles viendront avec les dix autres."
   },
   "pour-qui": {
    "etat": "fait",
@@ -101,11 +101,13 @@
   "ecarts_ouverts": 0,
   "note": "Relecture par un agent séparé, consigne dans controle/CONTROLEUR.md.",
   "dernier_passage": {
-   "serie": "modèle Excel de suivi de travaux",
+   "serie": "page toiture (modèle des pages par corps de métier)",
    "pages": 1,
-   "ecarts": 11,
-   "corriges": 11,
-   "acceptes": []
+   "ecarts": 15,
+   "corriges": 13,
+   "acceptes": [
+    "« Fin du lot » dans l'appli devient « Fin des travaux » sur le site."
+   ]
   },
   "passages_precedents": [
    {
@@ -135,10 +137,18 @@
      "Liens des sources : inc-conso.fr écrit avec ou sans « www », adresses gardées telles qu'elles ont été lues.",
      "Variante « trouver un bon artisan » : la page renvoie au comparatif courtier, elle ne trouve pas d'artisans."
     ]
+   },
+   {
+    "serie": "modèle Excel de suivi de travaux",
+    "pages": 1,
+    "ecarts": 11,
+    "corriges": 11,
+    "acceptes": []
    }
   ],
   "a_trancher_par_said": [
-   "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi (côté appli)."
+   "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi (côté appli).",
+   "Pages par corps de métier : quel bouton est le principal, « Commencer mon suivi » ou « Vérifier mon devis gratuitement » ? Le lecteur n'a pas encore signé."
   ],
   "tranche_par_said": [
    "1er janv. 2027 : corriger les phrases sur le planning dans deux guides, marquer les honoraires et les durées comme repères de métier sans barème officiel, et mettre le bouton en haut, après l'article et en bas des 26 guides."

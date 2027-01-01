@@ -18,7 +18,7 @@ faq:
   - ["Quelle différence entre acompte et arrhes ?", "L'acompte vous engage : si vous annulez, vous le perdez et l'entreprise peut demander des dommages. Avec des arrhes, chacun peut renoncer : vous les perdez, ou l'entreprise vous rend le double. Sans précision, Service-Public indique que la somme est considérée comme des arrhes ; pour des travaux sur devis, ce point se discute : faites écrire le mot choisi."]
   - ["Faut-il un contrat par artisan ?", "Oui, si vous faites appel à plusieurs entreprises : chacune signe pour ses propres travaux. Vérifiez que les dates de l'une s'accordent avec celles des autres."]
 sources:
-  - ["Service-Public — Doit-on signer un devis ou un contrat avant de faire réaliser des travaux dans son logement ? (fiche F2533, mise à jour le 16 octobre 2026)", "https://www.service-public.gouv.fr/particuliers/actualites/A16830"]
+  - ["Service-Public — Doit-on signer un devis ou un contrat avant de faire réaliser des travaux dans son logement ? (mis à jour le 16 octobre 2026)", "https://www.service-public.gouv.fr/particuliers/actualites/A16830"]
   - ["Service-Public — Construire sa maison : quel contrat passer avec un professionnel ? (fiche mise à jour le 10 juillet 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F34554"]
   - ["Institut national de la consommation — Les devis (marché à forfait, marché sur série de prix)", "https://inc-conso.fr/content/les-devis"]
 ---

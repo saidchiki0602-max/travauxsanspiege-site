@@ -62,6 +62,8 @@ Pour une maison entière, l'ordre des artisans et les relais entre eux sont dét
 - Écran de sous-toiture posé, débords conformes au devis.
 - Trémies de cheminée et de VMC à leur place.
 
+Pour une réfection de toiture, les points sont détaillés étape par étape dans [devis toiture : 8 points à contrôler](/travaux/toiture/).
+
 ### Isolation et plaques de plâtre
 
 - Isolant continu, sans trou ni tassement visible, avant fermeture.

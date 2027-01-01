@@ -21,7 +21,7 @@ faq:
 sources:
   - ["Institut national de la consommation — Les devis : prix libres, devis gratuit ou payant, engagement, forfait (mis à jour le 10 avril 2025)", "https://inc-conso.fr/content/les-devis"]
   - ["DGCCRF — Travaux à domicile : comparez les documents précontractuels remis", "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/travaux-domicile-comparez-les-documents-precontractuels-remis"]
-  - ["Service-Public — Doit-on signer un devis ou un contrat avant de faire réaliser des travaux ? (fiche F2533, mise à jour le 16 octobre 2026)", "https://www.service-public.gouv.fr/particuliers/actualites/A16830"]
+  - ["Service-Public — Doit-on signer un devis ou un contrat avant de faire réaliser des travaux ? (mis à jour le 16 octobre 2026)", "https://www.service-public.gouv.fr/particuliers/actualites/A16830"]
 ---
 
 ## Ce que dit la règle
