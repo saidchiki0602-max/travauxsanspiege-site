@@ -1,5 +1,5 @@
 ---
-// Gabarit d'une page « terrain » : un corps de métier, ce que le devis doit écrire, puis ce qu'on contrôle avant chaque paiement.
+// Gabarit d'une page « terrain » : un corps de métier, ce qu'on contrôle à chaque étape avant de payer, puis ce que le devis doit écrire.
 // Les points viennent de l'application (contenu/metiers.json). Aucun prix.
 import Base from '../../layouts/Base.astro';
 import Faq from '../../components/Faq.astro';
@@ -32,21 +32,21 @@ const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", it
   </div></header>
   <article class="wrap"><div class="prose">
     <div class="tldr"><div class="lbl">L'essentiel</div><p set:html={t.essentiel} /></div>
-    <h2>{t.devisH}</h2>
-    <table><thead><tr><th scope="col">Point</th><th scope="col">Ce qui doit être écrit</th></tr></thead>
-      <tbody>{t.devis.map(([a, b]: string[]) => <tr><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table>
-    <p>{t.devisNote}</p>
-    <p style="margin:14px 0 8px"><a class="btn s" href={L('/verifier-un-devis/', here)}>Vérifier mon devis gratuitement</a></p>
     <h2>{t.etapesH}</h2>
     <p set:html={liens(t.etapesIntro)} />
     {t.etapes.map((e: any, i: number) => <>
       <h3>{i + 1}. {e.nom}</h3>
-      <p><strong>{e.quand}.</strong> Ce qui décide du paiement :</p>
+      <p><strong>{e.quand}.</strong> {e.intro}</p>
       <ul>{e.essentiels.map((x: string) => <li>{x}</li>)}</ul>
       {e.aussi && <p>{e.aussi}</p>}
       <p><strong>La photo à prendre :</strong> {e.photo}.<br /><strong>Le document à garder :</strong> {e.document}.</p>
     </>)}
     <p style="margin:26px 0 8px"><a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a></p>
+    <h2>{t.devisH}</h2>
+    <table><thead><tr><th scope="col">Point</th><th scope="col">Ce qui doit être écrit</th></tr></thead>
+      <tbody>{t.devis.map(([a, b]: string[]) => <tr><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table>
+    <p>{t.devisNote}</p>
+    <p style="margin:14px 0 8px"><a class="btn s" href={L('/verifier-un-devis/', here)}>Vérifier mon devis gratuitement</a></p>
     <h2>{t.piegesH}</h2>
     {t.pieges.map(([a, b]: string[]) => <><h3>{a}</h3><p set:html={liens(b)} /></>)}
     {t.corps.map(([a, b]: string[]) => <><h2>{a}</h2><p set:html={liens(b)} /></>)}

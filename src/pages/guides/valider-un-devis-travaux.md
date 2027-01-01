@@ -111,7 +111,7 @@ Si le devis est bon mais incomplet, ces phrases suffisent. Elles s'ajoutent en b
 
 > « Début des travaux le [DATE], pour une durée de [DURÉE]. Paiement : 30 % à la commande, [POURCENTAGE] % à la fin de [ÉTAPE], solde à la réception des travaux. Tout travail supplémentaire fera l'objet d'un accord écrit sur son prix avant d'être réalisé. L'évacuation des gravats et le nettoyage de fin de chantier sont compris. »
 
-Pour une toiture, ce que le devis doit écrire est détaillé dans [devis toiture : 8 points à contrôler](/travaux/toiture/). Pour un chantier important, la liste complète des clauses est dans [le contrat de travaux](/guides/contrat-de-travaux-particulier/).
+Pour une toiture, ce que le devis doit écrire est détaillé dans [travaux de toiture : quoi vérifier avant chaque paiement](/travaux/toiture/). Pour un chantier important, la liste complète des clauses est dans [le contrat de travaux](/guides/contrat-de-travaux-particulier/).
 
 La troisième phrase est celle qui évite le plus de litiges : elle règle d'avance la question de la facture qui dépasse le devis.
 

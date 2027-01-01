@@ -877,30 +877,17 @@
   "releve_google": "2027-01-01"
  },
  "travaux/toiture": {
-  "requete": "devis toiture",
+  "requete": "travaux de toiture",
   "variantes": [
-   "devis couverture",
-   "devis réfection toiture",
+   "que vérifier travaux toiture",
+   "quand payer un couvreur",
    "que doit contenir un devis de toiture"
   ],
-  "intention": "Un particulier qui a ou va recevoir un devis de toiture, avant de signer.",
-  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Limite connue : Google montre surtout des prix au m² et des sites qui vendent des devis. La page ne donne pas de prix : elle dit ce que le devis doit écrire et quoi contrôler avant chaque paiement. VerifierMonDevis est en première page ; on ne l'attaque pas.",
-  "volume": "100-1000",
-  "qui_tape": "futur client et autres",
-  "autres_publics": "Des gens qui veulent seulement un prix au m² ou être mis en relation avec un couvreur, et des artisans qui cherchent un modèle de devis.",
-  "google_montre": "sites de mise en relation, guides de prix au m², un négoce de matériaux, VerifierMonDevis, un modèle de devis pour artisans",
-  "titres_google": [
-   "Devis Couverture, obtenez plusieurs Devis Gratuit",
-   "Prix d'une toiture au m² 2026 | Tarifs et Matériaux",
-   "Devis toiture : 5 exemples réels pour définir son budget",
-   "Couverture, toiture : rénovation ou construction",
-   "Prix toiture | Guide des tarifs 2022 | Devis en Ligne",
-   "Devis toiture : prix au m², erreurs à éviter et analyse",
-   "Devis toiture complète, PDF gratuit",
-   "Quel prix pour Refaire une toiture de 100 m²"
-  ],
-  "ajout": "2027-01-01",
-  "releve_google": "2027-01-01"
+  "intention": "Un particulier dont le chantier de toiture va commencer ou a commencé, et qui veut savoir quoi regarder avant de payer.",
+  "pourquoi": "Aucun volume mesuré : c'est une page qui convainc le visiteur déjà sur le site, en lui montrant que l'appli connaît son chantier. Décision de Saïd du 1er janvier 2027 : la recherche « devis toiture » (100 à 1 000 par mois) est une recherche de site de devis, pas d'appli ; Google n'y montre que des prix au m² et des sites de mise en relation. La page ne la vise plus.",
+  "volume": "aucun",
+  "qui_tape": "futur client",
+  "ajout": "2027-01-01"
  },
  "_reserve": {
   "_note": "Pages écrites mais non publiées, décision de Saïd du 1er janvier 2027 : la recherche « avis » attend des avis de clients que nous n'avons pas, et ce lecteur cherche d'abord des artisans. À revoir dans deux mois selon ce que donne la page GérerMonChantier. Textes dans src/data/comparatifs-reserve.json.",
@@ -979,6 +966,9 @@
    ],
    "ajout": "2027-01-01",
    "releve_google": "2027-01-01"
+  },
+  "_pages_metier": {
+   "_note": "Décision de Saïd du 1er janvier 2027 : les dix autres pages par corps de métier ne sont pas écrites. Les recherches « devis + métier » (devis fenêtres, devis salle de bain, devis cuisine : 1 000 à 10 000 par mois ; isolation, extension, électricité, maçonnerie, ravalement, pompe à chaleur : 100 à 1 000) sont des recherches de sites de devis. À revoir après deux mois de mesure sur la page toiture : visites et clics vers l'appli."
   }
  },
  "_non_ecrites": {

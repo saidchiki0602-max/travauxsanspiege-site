@@ -32,11 +32,11 @@
   },
   "5": {
    "etat": "en cours",
-   "reste": "27 pages sur 37 écrites et gardées."
+   "reste": "27 pages écrites sur 27 gardées (41 prévues : Camif Habitat non écrite, trois pages d'avis en réserve, dix pages par corps de métier reportées)."
   },
   "6": {
    "etat": "en cours",
-   "reste": "Restent 10 pages terrain, après validation de la page toiture par Saïd."
+   "reste": "Dix pages par corps de métier reportées par Saïd le 1er janv. 2027 : à revoir après deux mois de mesure sur la page toiture."
   },
   "7": {
    "etat": "fait",
@@ -72,7 +72,7 @@
   },
   "terrain": {
    "etat": "en cours",
-   "raison": "Page toiture écrite, à valider par Saïd avant les dix autres. Adresse : /travaux/toiture/. Pas encore dans le menu ni de page sommaire : elles viendront avec les dix autres."
+   "raison": "Une page écrite (/travaux/toiture/), qui ne vise plus « devis toiture ». Les dix autres sont reportées : décision de Saïd du 1er janv. 2027, à revoir après deux mois de mesure."
   },
   "pour-qui": {
    "etat": "fait",
@@ -101,13 +101,15 @@
   "ecarts_ouverts": 0,
   "note": "Relecture par un agent séparé, consigne dans controle/CONTROLEUR.md.",
   "dernier_passage": {
-   "serie": "page toiture (modèle des pages par corps de métier)",
+   "serie": "page toiture, deux passages (modèle, puis changement de cible)",
    "pages": 1,
-   "ecarts": 15,
-   "corriges": 13,
+   "ecarts": 25,
+   "corriges": 23,
    "acceptes": [
-    "« Fin du lot » dans l'appli devient « Fin des travaux » sur le site."
-   ]
+    "« Fin du lot » dans l'appli devient « Fin des travaux » sur le site.",
+    "Pas de page sommaire /travaux/ ni d'entrée au menu : une seule page, décision de Saïd de mesurer avant d'écrire les autres."
+   ],
+   "note": "Le premier passage a remonté une question à Saïd (quel bouton principal) ; le changement de cible l'a réglée : « Commencer mon suivi »."
   },
   "passages_precedents": [
    {
@@ -147,8 +149,7 @@
    }
   ],
   "a_trancher_par_said": [
-   "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi (côté appli).",
-   "Pages par corps de métier : quel bouton est le principal, « Commencer mon suivi » ou « Vérifier mon devis gratuitement » ? Le lecteur n'a pas encore signé."
+   "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi (côté appli)."
   ],
   "tranche_par_said": [
    "1er janv. 2027 : corriger les phrases sur le planning dans deux guides, marquer les honoraires et les durées comme repères de métier sans barème officiel, et mettre le bouton en haut, après l'article et en bas des 26 guides."

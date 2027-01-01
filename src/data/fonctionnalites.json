@@ -93,6 +93,10 @@
    [
     "/guides/retenue-de-garantie-travaux/",
     "Retenue de garantie de 5 % : comment ça marche"
+   ],
+   [
+    "/travaux/toiture/",
+    "Travaux de toiture : quoi vérifier avant chaque paiement"
    ]
   ],
   "faqTitre": "Questions sur l'échéancier de paiement des travaux",
@@ -218,6 +222,10 @@
    [
     "/fonctionnalites/dossier-de-chantier/",
     "Le dossier du chantier en PDF"
+   ],
+   [
+    "/travaux/toiture/",
+    "Travaux de toiture : quoi vérifier avant chaque paiement"
    ]
   ],
   "faqTitre": "Questions sur le journal de chantier",
@@ -469,6 +477,10 @@
    [
     "/guides/retenue-de-garantie-travaux/",
     "Retenue de garantie de 5 %"
+   ],
+   [
+    "/travaux/toiture/",
+    "Travaux de toiture : quoi vérifier avant chaque paiement"
    ]
   ],
   "faqTitre": "Questions sur la réception de chantier",

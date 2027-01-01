@@ -1,5 +1,11 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 1er janvier 2027 — la page toiture change de cible, le chantier s'arrête à 27 pages (décision de Saïd)
+- « Devis toiture » est une recherche de site de devis : Google n'y montre que des prix au m² et des sites de mise en relation. La page ne la vise plus.
+- Nouveau titre et nouveau H1 : « Travaux de toiture : quoi vérifier avant chaque paiement ». Les contrôles passent avant le tableau du devis. Le bouton principal reste « Commencer mon suivi ».
+- La page est reliée à la fonction « Échéancier de paiement » et à deux guides. Elle sert à convaincre le visiteur déjà sur le site.
+- Les dix autres pages par corps de métier ne sont pas écrites. À revoir après deux mois : visites de la page toiture et clics vers l'appli.
+
 ## 1er janvier 2027 — page « toiture », modèle des pages par corps de métier (non publié)
 - Nouvelle page `/travaux/toiture/`, données dans `src/data/terrains.json`, gabarit `src/pages/travaux/[slug].astro`. Recherche visée : « devis toiture ».
 - Les points à contrôler viennent de l'appli (`contenu/metiers.json`, métier « Charpente et couverture ») : 8 points essentiels en 3 étapes, photos, documents, 3 pièges. Aucun prix.

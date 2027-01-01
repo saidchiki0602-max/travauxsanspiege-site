@@ -4,11 +4,11 @@
   "nom": "Toiture",
   "metier": "Charpente et couverture",
   "maj": "2027-01-01",
-  "title": "Devis toiture : 8 points à contrôler avant de payer",
-  "h1": "Devis toiture : ce qu'il doit dire, et quoi vérifier avant de payer",
-  "description": "Devis toiture : ce qui doit y être écrit, puis 8 points à contrôler en 3 étapes avant de payer : charpente à nu, écran, faîtage. Pas de prix au m².",
+  "title": "Travaux de toiture : les 8 points à vérifier en 3 étapes",
+  "h1": "Travaux de toiture : quoi vérifier à chaque étape, avant de payer",
+  "description": "Travaux de toiture : 8 points à vérifier en 3 étapes avant de payer votre couvreur. Charpente à nu, écran, faîtage : à voir avant que ce soit caché.",
   "chapo": "Une toiture se juge mal d'en bas, et une fois les tuiles reposées, on ne voit plus rien. Vous ne payez une étape qu'après avoir vu ce qui sera caché ensuite : huit points, à trois moments du chantier.",
-  "essentiel": "Sur une toiture, tout se joue à <strong>trois moments</strong> : avant de démarrer, quand la toiture est <strong>découverte</strong>, et à la fin. Le moment qui compte le plus est le deuxième : la charpente est à nu, et c'est là que l'on vous annonce des bois à remplacer. <strong>Rien ne se remplace sans constat fait ensemble et prix écrit.</strong> Avant de signer, vérifiez que le devis dit ce qui est prévu pour l'écran sous toiture, les liteaux, le bâchage et les gouttières. Cette page ne donne pas de prix au m² : elle vous dit quoi regarder.",
+  "essentiel": "Sur une toiture, tout se joue à <strong>trois moments</strong> : avant de démarrer, quand la toiture est <strong>découverte</strong>, et à la fin. Le moment qui compte le plus est le deuxième : la charpente est à nu, et c'est là que l'on vous annonce des bois à remplacer. <strong>Rien ne se remplace sans constat fait ensemble et prix écrit.</strong> Le devis, lui, doit dire ce qui est prévu pour l'écran sous toiture, les liteaux, le bâchage et les gouttières. Cette page ne donne pas de prix au m² : elle vous dit quoi regarder.",
   "devisH": "Ce que le devis de toiture doit écrire",
   "devis": [
    [
@@ -17,7 +17,7 @@
    ],
    [
     "L'écran sous toiture",
-    "C'est le film posé sous les tuiles, qui arrête l'eau et la poussière. Prévu ou non : s'il ne l'est pas, demandez pourquoi avant de signer."
+    "C'est le film posé sous les tuiles, qui arrête l'eau et la poussière. Prévu ou non : s'il ne l'est pas, demandez pourquoi avant le démarrage."
    ],
    [
     "Les liteaux",
@@ -44,7 +44,7 @@
     "Une attestation décennale qui couvre la couverture, valable à la date d'ouverture du chantier."
    ]
   ],
-  "etapesH": "Les 3 étapes, et ce qu'on contrôle avant de payer",
+  "etapesH": "Les 3 étapes, et ce qu'on vérifie à chacune",
   "etapes": [
    {
     "nom": "Avant de démarrer",
@@ -55,7 +55,8 @@
      "L'attestation décennale couvre bien la couverture"
     ],
     "photo": "La toiture existante et les combles, avant travaux",
-    "document": "L'attestation décennale, et la déclaration préalable si l'aspect de la toiture change"
+    "document": "L'attestation décennale, et la déclaration préalable si l'aspect de la toiture change",
+    "intro": "Pas de versement ici : ce sont les trois points à régler avant de laisser découvrir le toit."
    },
    {
     "nom": "Toiture découverte, avant repose",
@@ -65,7 +66,8 @@
      "L'écran sous toiture, s'il est prévu, est posé, tendu et recouvert dans le bon sens : chaque bande passe par-dessus celle du dessous"
     ],
     "photo": "La charpente mise à nu, puis l'écran sous toiture avant la pose de la couverture",
-    "document": "Un avenant signé pour tout remplacement de bois non prévu"
+    "document": "Un avenant signé pour tout remplacement de bois non prévu",
+    "intro": "Ce qui décide du paiement :"
    },
    {
     "nom": "Fin des travaux",
@@ -77,7 +79,8 @@
     ],
     "photo": "Chaque versant, le faîtage, chaque solin",
     "document": "Les références des matériaux posés",
-    "aussi": "À regarder aussi, d'en bas : l'alignement régulier des tuiles ou des ardoises, aucune pièce cassée, les abords nettoyés et les anciens matériaux évacués."
+    "aussi": "À regarder aussi, d'en bas : l'alignement régulier des tuiles ou des ardoises, aucune pièce cassée, les abords nettoyés et les anciens matériaux évacués.",
+    "intro": "Ce qui décide du paiement :"
    }
   ],
   "piegesH": "Les 3 pièges d'un chantier de toiture",
@@ -97,8 +100,8 @@
   ],
   "corps": [
    [
-    "Avant de signer : la mairie et l'amiante",
-    "Si l'aspect de votre toiture change, une déclaration préalable est à déposer en mairie avant de commander : comptez 1 mois de délai, 2 en général en secteur protégé. Si la maison date d'avant 1997, le repérage de l'amiante se fait avant que le couvreur intervienne, et c'est à vous de le commander. Les deux règles sont détaillées dans <a href=\"/guides/renover-maison-ancienne/\">rénover une maison ancienne</a>."
+    "Avant le premier jour : la mairie et l'amiante",
+    "Si l'aspect de votre toiture change, une déclaration préalable est à déposer en mairie avant le démarrage : comptez 1 mois de délai, 2 en général en secteur protégé. Si la maison date d'avant 1997, le repérage de l'amiante se fait avant que le couvreur intervienne, et c'est à vous de le commander. Les deux règles sont détaillées dans <a href=\"/guides/renover-maison-ancienne/\">rénover une maison ancienne</a>."
    ],
    [
     "Pourquoi il n'y a pas de prix au m² ici",
@@ -106,7 +109,7 @@
    ]
   ],
   "appel": [
-   "Votre devis de toiture est signé ?",
+   "Votre couvreur demande un paiement ?",
    "Dans l'application, ces points s'affichent à chaque demande de paiement, avec la photo à prendre. 149, 349 ou 690 € selon le montant des travaux, en une fois. 14 jours pour changer d'avis, remboursement intégral."
   ],
   "sources": [
@@ -123,27 +126,35 @@
     "https://www.service-public.gouv.fr/particuliers/actualites/A16830"
    ]
   ],
-  "faqTitre": "Questions sur le devis et le chantier de toiture",
+  "faqTitre": "Questions sur le chantier et le paiement de la toiture",
   "faq": [
    [
-    "Comment demander un devis de toiture ?",
-    "Faites venir l'artisan sur place, et demandez un devis qui écrit huit choses : les matériaux, l'écran sous toiture, les liteaux, ce qui se passe pour les bois de charpente, la protection et le bâchage, la zinguerie, l'évacuation, l'assurance décennale."
-   ],
-   [
-    "Que doit contenir un devis de toiture ?",
-    "Le modèle et la teinte des tuiles ou des ardoises, ce qui est prévu pour l'écran sous toiture et les liteaux, le faîtage, les rives, les solins et les gouttières, l'échafaudage et le bâchage, l'évacuation des anciens matériaux, et l'attestation décennale couvrant la couverture."
-   ],
-   [
     "Quand payer un couvreur ?",
-    "Par étapes : un acompte à la signature, 30 % au maximum ; un versement quand la toiture découverte a été contrôlée ; le solde à la fin. Chaque versement suit ce qui est fait et vérifié, pas une date."
+    "Par étapes : un acompte à la signature, 30 % en général ; un versement quand la toiture découverte a été contrôlée ; le solde à la fin. Chaque versement suit ce qui est fait et vérifié, pas une date."
    ],
    [
     "L'artisan annonce des bois de charpente à remplacer : que faire ?",
     "Demandez à voir chaque pièce depuis les combles, ou sur des photos datées. Ne montez pas sur le toit. Faites lister les pièces et chiffrer le remplacement par écrit, et signez un avenant avant qu'il n'intervienne."
    ],
    [
+    "Que fait l'application sur un chantier de toiture ?",
+    "Elle affiche ces points à chaque demande de paiement, vous dit quelle photo prendre, garde les photos datées et prépare la réception. Un point resté ouvert bloque l'étape."
+   ],
+   [
+    "Quelqu'un vient-il vérifier sur place ?",
+    "Non. C'est vous qui contrôlez, guidé point par point. Si un doute sérieux touche la charpente, faites venir un professionnel."
+   ],
+   [
+    "Combien coûte l'application ?",
+    "149, 349 ou 690 € selon le montant de vos travaux, payés une fois, pour tout le chantier. Vous avez 14 jours pour changer d'avis, avec un remboursement intégral."
+   ],
+   [
+    "Que doit contenir un devis de toiture ?",
+    "Le modèle et la teinte des tuiles ou des ardoises, ce qui est prévu pour l'écran sous toiture et les liteaux, le faîtage, les rives, les solins et les gouttières, l'échafaudage et le bâchage, l'évacuation des anciens matériaux, et l'attestation décennale couvrant la couverture."
+   ],
+   [
     "Faut-il une autorisation pour refaire sa toiture ?",
-    "Si l'aspect de la toiture change, une déclaration préalable est à déposer en mairie. Pour une réfection à l'identique, posez la question à votre mairie avant de signer."
+    "Si l'aspect de la toiture change, une déclaration préalable est à déposer en mairie. Pour une réfection à l'identique, posez la question à votre mairie avant le démarrage."
    ],
    [
     "Pourquoi cette page ne donne-t-elle pas de prix au m² ?",
@@ -151,7 +162,8 @@
    ]
   ],
   "reassurance": "De 149 à 690 € selon vos travaux · un seul paiement · 14 jours pour changer d'avis, remboursement intégral",
-  "devisNote": "L'outil gratuit vérifie l'acompte, le détail des lignes, l'assurance et les mentions obligatoires. Les huit points de ce tableau, c'est à vous de les relire sur votre devis.",
-  "etapesIntro": "L'acompte de la signature est déjà versé : 30 % au maximum, voir <a href=\"/guides/acompte-artisan/\">l'acompte artisan</a>. Ensuite, chaque versement suit une étape que vous avez vue. Au solde, 5 % peuvent rester retenus jusqu'à la réception si le contrat le prévoit : voir <a href=\"/guides/avant-de-payer-un-artisan/\">que vérifier avant de payer un artisan</a>."
+  "devisNote": "L'outil gratuit vérifie l'acompte, le détail des lignes, l'assurance et les mentions obligatoires. Les lignes de ce tableau, c'est à vous de les relire sur votre devis.",
+  "etapesIntro": "L'acompte de la signature est déjà versé : 30 % en général, c'est l'usage, voir <a href=\"/guides/acompte-artisan/\">l'acompte artisan</a>. Ensuite, chaque versement suit une étape que vous avez vue. Au solde, 5 % peuvent rester retenus jusqu'à la réception si le contrat le prévoit : voir <a href=\"/guides/avant-de-payer-un-artisan/\">que vérifier avant de payer un artisan</a>.",
+  "ordre": "controles"
  }
 ]
