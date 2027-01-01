@@ -674,81 +674,84 @@
   "qui_tape": "futur client",
   "ajout": "2027-01-01"
  },
- "comparatif/hemea-avis": {
-  "requete": "hemea avis",
-  "variantes": [
-   "hemea prix",
-   "hemea tarif",
-   "hemea rénovation avis"
-  ],
-  "intention": "Un particulier qui a vu hemea et vérifie avant de s'engager.",
-  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). hemea publie ses prix (3 % et 6 % HT) : la page d'avis peut être écrite.",
-  "volume": "100-1000",
-  "qui_tape": "futur client et autres",
-  "autres_publics": "Des artisans et des candidats courtiers qui regardent le réseau, et des candidats à l'embauche (Glassdoor).",
-  "google_montre": "le site de hemea, Trustpilot, Houzz, un article de blog, des avis de salariés",
-  "titres_google": [
-   "Découvrez les avis de nos clients",
-   "Avis de hemea - Architecture & Rénovation",
-   "HEMEA - ARCHITECTURE & RÉNOVATION - Paris, FR 75011",
-   "Avis sur Hemea : l'excellence du tiers de confiance",
-   "pourquoi nous faire confiance",
-   "hemea (ex-Travauxlib) avis",
-   "Avis sur hemea : comment est le travail chez hemea - Glassdoor"
-  ],
-  "ajout": "2027-01-01",
-  "releve_google": "2027-01-01"
- },
- "comparatif/illico-travaux-avis": {
-  "requete": "illico travaux avis",
-  "variantes": [
-   "illico travaux prix",
-   "illico travaux honoraires",
-   "illico travaux tarif"
-  ],
-  "intention": "Un particulier qui a vu illiCO travaux et vérifie avant de s'engager.",
-  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Le mode de rémunération est publié (frais de consultation et pourcentage des devis), pas le taux : la page le dit.",
-  "volume": "100-1000",
-  "qui_tape": "futur client et autres",
-  "autres_publics": "Des artisans partenaires, des candidats à la franchise et des salariés (Indeed).",
-  "google_montre": "Avis Vérifiés, Trustpilot, le site d'illiCO travaux, deux forums, une fiche franchise",
-  "titres_google": [
-   "Tous les avis clients pour illico-travaux.com",
-   "Avis de illiCO travaux",
-   "Découvrez les avis de nos clients | illiCO travaux 2026",
-   "Illico travaux, retour d'expérience",
-   "ILLICO TRAVAUX / MAISON DES TRAVAUX",
-   "Tous les avis clients pour Agence RENNES NORD-EST",
-   "Ouvrir Franchise illiCO travaux",
-   "Avis des employés pour illiCO travaux"
-  ],
-  "ajout": "2027-01-01",
-  "releve_google": "2027-01-01"
- },
- "comparatif/la-maison-des-travaux-avis": {
-  "requete": "la maison des travaux avis",
-  "variantes": [
-   "la maison des travaux prix",
-   "la maison des travaux rémunération",
-   "comment se rémunère la maison des travaux"
-  ],
-  "intention": "Un particulier qui a vu La Maison Des Travaux et vérifie avant de s'engager.",
-  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Le mode de rémunération est publié : gratuit pour le client, l'artisan paie. Google affiche la question « Comment se rémunère la maison des travaux ? ».",
-  "volume": "100-1000",
-  "qui_tape": "futur client et autres",
-  "autres_publics": "Des artisans, des candidats à la franchise et des salariés.",
-  "google_montre": "Trustpilot, Avis Vérifiés, Reddit, deux articles de blog, une fiche franchise",
-  "titres_google": [
-   "La Maison Des Travaux Avis",
-   "Tous les avis clients pour lamaisondestravaux.com",
-   "Tous les avis clients pour LA MAISON DES TRAVAUX BRUZ",
-   "Des avis sur la maison des travaux ? : r/immobilier",
-   "La Maison des Travaux Avis : fiable ou pas",
-   "Ouvrir Franchise La Maison Des Travaux",
-   "La Maison des Travaux avis : ce que cachent les notes"
-  ],
-  "ajout": "2027-01-01",
-  "releve_google": "2027-01-01"
+ "_reserve": {
+  "_note": "Pages écrites mais non publiées, décision de Saïd du 1er janvier 2027 : la recherche « avis » attend des avis de clients que nous n'avons pas, et ce lecteur cherche d'abord des artisans. À revoir dans deux mois selon ce que donne la page GérerMonChantier. Textes dans src/data/comparatifs-reserve.json.",
+  "comparatif/hemea-avis": {
+   "requete": "hemea avis",
+   "variantes": [
+    "hemea prix",
+    "hemea tarif",
+    "hemea rénovation avis"
+   ],
+   "intention": "Un particulier qui a vu hemea et vérifie avant de s'engager.",
+   "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). hemea publie ses prix (3 % et 6 % HT) : la page d'avis peut être écrite.",
+   "volume": "100-1000",
+   "qui_tape": "futur client et autres",
+   "autres_publics": "Des artisans et des candidats courtiers qui regardent le réseau, et des candidats à l'embauche (Glassdoor).",
+   "google_montre": "le site de hemea, Trustpilot, Houzz, un article de blog, des avis de salariés",
+   "titres_google": [
+    "Découvrez les avis de nos clients",
+    "Avis de hemea - Architecture & Rénovation",
+    "HEMEA - ARCHITECTURE & RÉNOVATION - Paris, FR 75011",
+    "Avis sur Hemea : l'excellence du tiers de confiance",
+    "pourquoi nous faire confiance",
+    "hemea (ex-Travauxlib) avis",
+    "Avis sur hemea : comment est le travail chez hemea - Glassdoor"
+   ],
+   "ajout": "2027-01-01",
+   "releve_google": "2027-01-01"
+  },
+  "comparatif/illico-travaux-avis": {
+   "requete": "illico travaux avis",
+   "variantes": [
+    "illico travaux prix",
+    "illico travaux honoraires",
+    "illico travaux tarif"
+   ],
+   "intention": "Un particulier qui a vu illiCO travaux et vérifie avant de s'engager.",
+   "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Le mode de rémunération est publié (frais de consultation et pourcentage des devis), pas le taux : la page le dit.",
+   "volume": "100-1000",
+   "qui_tape": "futur client et autres",
+   "autres_publics": "Des artisans partenaires, des candidats à la franchise et des salariés (Indeed).",
+   "google_montre": "Avis Vérifiés, Trustpilot, le site d'illiCO travaux, deux forums, une fiche franchise",
+   "titres_google": [
+    "Tous les avis clients pour illico-travaux.com",
+    "Avis de illiCO travaux",
+    "Découvrez les avis de nos clients | illiCO travaux 2026",
+    "Illico travaux, retour d'expérience",
+    "ILLICO TRAVAUX / MAISON DES TRAVAUX",
+    "Tous les avis clients pour Agence RENNES NORD-EST",
+    "Ouvrir Franchise illiCO travaux",
+    "Avis des employés pour illiCO travaux"
+   ],
+   "ajout": "2027-01-01",
+   "releve_google": "2027-01-01"
+  },
+  "comparatif/la-maison-des-travaux-avis": {
+   "requete": "la maison des travaux avis",
+   "variantes": [
+    "la maison des travaux prix",
+    "la maison des travaux rémunération",
+    "comment se rémunère la maison des travaux"
+   ],
+   "intention": "Un particulier qui a vu La Maison Des Travaux et vérifie avant de s'engager.",
+   "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Le mode de rémunération est publié : gratuit pour le client, l'artisan paie. Google affiche la question « Comment se rémunère la maison des travaux ? ».",
+   "volume": "100-1000",
+   "qui_tape": "futur client et autres",
+   "autres_publics": "Des artisans, des candidats à la franchise et des salariés.",
+   "google_montre": "Trustpilot, Avis Vérifiés, Reddit, deux articles de blog, une fiche franchise",
+   "titres_google": [
+    "La Maison Des Travaux Avis",
+    "Tous les avis clients pour lamaisondestravaux.com",
+    "Tous les avis clients pour LA MAISON DES TRAVAUX BRUZ",
+    "Des avis sur la maison des travaux ? : r/immobilier",
+    "La Maison des Travaux Avis : fiable ou pas",
+    "Ouvrir Franchise La Maison Des Travaux",
+    "La Maison des Travaux avis : ce que cachent les notes"
+   ],
+   "ajout": "2027-01-01",
+   "releve_google": "2027-01-01"
+  }
  },
  "_non_ecrites": {
   "comparatif/camif-habitat-avis": {

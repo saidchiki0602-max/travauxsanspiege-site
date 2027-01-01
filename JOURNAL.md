@@ -1,5 +1,11 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 1er janvier 2027 — trois pages d'avis mises en réserve (décision de Saïd)
+- Les avis sur hemea, illiCO travaux et La Maison Des Travaux ne seront pas publiés pour l'instant. Textes gardés dans `src/data/comparatifs-reserve.json`, recherches dans `src/data/seo.json`, clé `_reserve`.
+- Raison : la recherche « avis » attend des avis de clients, ce lecteur cherche d'abord des artisans, et nommer une marque oblige à tenir ses prix à jour.
+- À revoir dans deux mois selon ce que donne la page GérerMonChantier.
+- Les 5 autres comparatifs sont validés pour la mise en ligne. Le chantier compte 37 pages.
+
 ## 1er janvier 2027 — référencement : 8 comparatifs ajoutés (non publié)
 - Branche `referencement-pages-2027-01`. Rien n'est en ligne : en attente de l'accord de Saïd.
 - 8 pages dans `/comparatif/` : courtier en travaux, constructeur ou maître d'œuvre, expert en bâtiment, AMO, applis de travaux pour particuliers, et les avis sur hemea, illiCO travaux et La Maison Des Travaux. Même gabarit que le comparatif déjà validé.

@@ -32,15 +32,17 @@
   },
   "5": {
    "etat": "en cours",
-   "reste": "21 pages sur 40 écrites (41 prévues, moins la page d'avis Camif Habitat, non écrite)."
+   "reste": "18 pages sur 37 écrites et gardées (41 prévues, moins Camif Habitat non écrite et trois pages d'avis mises en réserve)."
   },
   "6": {
    "etat": "en cours",
    "reste": "Restent 7 guides, 1 modèle Excel, 11 pages terrain."
   },
   "7": {
-   "etat": "en cours",
-   "reste": "9 comparatifs écrits (1 validé le 1er janv. 2027, 8 écrits le même jour). Camif Habitat écartée : ni prix ni mode de rémunération publié. Accord de Saïd sur l'angle des 8 nouveaux comparatifs à obtenir, et sur le passage de 41 à 40 pages."
+   "etat": "fait",
+   "reste": "",
+   "note": "1er janv. 2027 : Saïd valide les 5 nouveaux comparatifs (courtier, constructeur ou maître d'œuvre, expert, AMO, applis) et met en réserve les avis hemea, illiCO travaux et La Maison Des Travaux. Camif Habitat écartée.",
+   "accord_client": "2027-01-01"
   },
   "8": {
    "etat": "fait",
@@ -79,7 +81,7 @@
   "comparatif": {
    "etat": "en cours",
    "dossier": "comparatif",
-   "raison": "9 comparatifs écrits ; angle des 8 nouveaux à valider par Saïd. Camif Habitat écartée (rien de publié sur le prix)."
+   "raison": "6 comparatifs gardés. 3 pages d'avis en réserve, Camif Habitat non écrite."
   },
   "tarifs": {
    "etat": "fait",
