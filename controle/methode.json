@@ -27,7 +27,8 @@
   },
   "4": {
    "etat": "en cours",
-   "reste": "Gabarits Fonctionnalité, Pour qui et Comparatif montrés à Saïd le 1er janv. 2027, accord pas encore donné. Gabarit « terrain » (une page par corps de métier) à faire valider sur une seule page."
+   "accord_client": "2027-01-01",
+   "reste": "Gabarits Fonctionnalité, Pour qui et Comparatif validés par Saïd le 1er janv. 2027 (« si sur téléphone c'est OK, parfait »). Reste le gabarit « terrain » (une page par corps de métier), à faire valider sur une seule page."
   },
   "5": {
    "etat": "en cours",
