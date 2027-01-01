@@ -27,7 +27,7 @@ const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", it
   { "@type": "ListItem", position: 3, name: h1, item: site + path } ] };
 const ctas: Record<string, [string, string, string, string]> = {
   devis: ['Votre devis, vérifié en 2 minutes', 'Cinq questions, une note sur 100, et le message prêt à envoyer à l\'artisan. Gratuit, sans compte.', 'Vérifier mon devis', '/verifier-un-devis/'],
-  appli: ['Fernand vous le rappelle au bon moment', 'Travaux Sans Piège liste les points à vérifier avant chaque paiement, photo à l\'appui, et garde la preuve. Ouverture prochaine, à partir de 149 € pour tout le chantier.', 'Être prévenu à l\'ouverture', '/tarif/'],
+  appli: ['Fernand vous le rappelle au bon moment', 'Travaux Sans Piège liste les points à vérifier avant chaque paiement, photo à l\'appui, et garde la preuve. À partir de 149 € pour tout le chantier, en un seul paiement.', 'Commencer mon suivi', 'https://app.travauxsanspiege.fr/'],
 };
 const c = ctas[cta] || ctas.devis;
 ---
@@ -44,7 +44,7 @@ const c = ctas[cta] || ctas.devis;
   <article class="wrap"><div class="prose">
     <div class="tldr"><div class="lbl">L'essentiel</div><p set:html={tldr} /></div>
     <slot />
-    <div class="cta-g"><div><h3>{c[0]}</h3><p>{c[1]}</p></div><a class="btn w" href={L(c[3], here)}>{c[2]}</a></div>
+    <div class="cta-g"><div><h3>{c[0]}</h3><p>{c[1]}</p></div><a class="btn w" data-mesure={c[3].startsWith('http') ? 'vers-appli' : undefined} href={c[3].startsWith('http') ? c[3] : L(c[3], here)}>{c[2]}</a></div>
     {sources.length > 0 && <section class="srcs"><h2>Sources officielles</h2><ul>{sources.map((s: [string, string]) => <li><a href={s[1]} rel="noopener" target="_blank">{s[0]}</a></li>)}</ul><p class="srcs-d">Liens vérifiés le {dateFr}. <a href={L('/methode/', here)}>Comment nos guides sont vérifiés</a></p></section>}
     <p class="disc">Ce guide donne une information générale, à jour à la date indiquée. Il ne remplace pas un conseil juridique adapté à votre situation : en cas de litige, faites-vous accompagner par un professionnel.</p>
   </div></article>
