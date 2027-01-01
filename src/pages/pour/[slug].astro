@@ -1,0 +1,50 @@
+---
+// Gabarit d'une page « Pour qui » : se reconnaître, trois situations avant / avec, une semaine type, le prix ramené au chantier.
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import profils from '../../data/profils.json';
+import { L } from '../../lib/links';
+export function getStaticPaths() { return profils.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+const { p } = Astro.props;
+const here = Astro.url.pathname;
+const site = 'https://travauxsanspiege.fr';
+const path = `/pour/${p.slug}/`;
+const autres = profils.filter((x) => x.slug !== p.slug);
+const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+  { "@type": "ListItem", position: 1, name: "Accueil", item: site + '/' },
+  { "@type": "ListItem", position: 2, name: "Pour quels travaux", item: site + '/pour/' },
+  { "@type": "ListItem", position: 3, name: p.h1, item: site + path } ] };
+---
+<Base title={p.title} description={p.description} path={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(crumbs)} />
+  <header class="ghero"><div class="wrap">
+    <div class="crumbs" style="padding-top:0;color:rgba(255,255,255,.55)"><a href={L('/', here)} style="color:rgba(255,255,255,.6)">Accueil</a> › <a href={L('/pour/', here)} style="color:rgba(255,255,255,.6)">Pour quels travaux</a></div>
+    <div class="lbl" style="margin-top:18px">{p.etiquette}</div>
+    <h1>{p.h1}</h1>
+    <p class="lead">{p.sub}</p>
+    <p class="hcta"><a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a></p>
+    <p class="meta">{p.prixCourt} · un seul paiement · 14 jours pour changer d'avis</p>
+  </div></header>
+  <article class="wrap"><div class="prose">
+    <div class="tldr"><div class="lbl">Pour vous si</div><p set:html={p.pourVous} /></div>
+    <h2>{p.situationsH}</h2>
+    <table class="cmp"><thead><tr><th scope="col">Le moment</th><th scope="col">Sans suivi</th><th scope="col">Avec Travaux Sans Piège</th></tr></thead>
+      <tbody>{p.situations.map(([a, b, c]: string[]) => <tr><th scope="row">{a}</th><td data-label="Sans suivi">{b}</td><td data-label="Avec Travaux Sans Piège">{c}</td></tr>)}</tbody></table>
+    <div class="apx"><div class="top"><b>{p.apercu.titre}</b><span class="tag mute">Exemple, données fictives</span></div>
+      <ul>{p.apercu.lignes.map(([a, b, etat, t]: string[]) => <li><span><b>{a}</b><br />{b}</span><span class={'tag ' + t}>{etat}</span></li>)}</ul></div>
+    <h2>{p.semaineH}</h2>
+    <ol>{p.semaine.map(([t, x]: string[]) => <li><strong>{t}.</strong> {x}</li>)}</ol>
+    <h2>{p.coutH}</h2>
+    {p.cout.map((x: string) => <p set:html={x} />)}
+    <div class="cta-g"><div><div class="t3">{p.appel[0]}</div><p>{p.appel[1]}</p></div><a class="btn w" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a></div>
+    <h2>Ce que l'application ne fait pas pour vous</h2>
+    <ul>{p.limites.map((i: string) => <li>{i}</li>)}</ul>
+    <h2>À lire avant de commencer</h2>
+    <ul>{p.lies.map(([h, t]: string[]) => <li><a href={L(h, here)}>{t}</a></li>)}</ul>
+  </div></article>
+  <Faq items={p.faq} title={p.faqTitre} />
+  <section class="related wrap" style="padding-top:20px">
+    <h2>Les autres chantiers</h2>
+    <div class="gl">{autres.map((a) => <a href={L(`/pour/${a.slug}/`, here)}><b>{a.nom}</b><span>{a.etiquette}</span></a>)}</div>
+  </section>
+</Base>

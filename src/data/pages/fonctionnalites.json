@@ -1,0 +1,29 @@
+{
+ "title": "Fonctionnalités du suivi de chantier pour particuliers",
+ "h1": "Fonctionnalités du suivi de chantier",
+ "description": "Fonctionnalités du suivi de chantier Travaux Sans Piège : échéancier de paiement, journal et photos datées, espace artisan, réception, dossier PDF.",
+ "lead": "Tout ce que fait l'application, du premier devis à la réception. Chaque fonction a sa page, avec ce qu'elle vous apporte et ce qu'elle ne fait pas.",
+ "h2": "Une seule idée : ne payer que ce qui est fait",
+ "texte": [
+  "Un maître d'œuvre sert d'abord à une chose : dire au client quand il peut payer. Travaux Sans Piège vous donne ce repère quand vous gérez vos travaux vous-même. Avant chaque versement, vous savez ce qui doit être fini, ce que vous devez vérifier sur place et quelle photo garder.",
+  "Le suivi se paie une fois pour tout le chantier : 149, 349 ou 690 € selon le montant des travaux. La <a href=\"/verifier-un-devis/\">vérification d'un devis</a> reste gratuite."
+ ],
+ "faq": [
+  [
+   "Quelle est la meilleure application pour suivre les travaux ?",
+   "Celle qui correspond à votre besoin. Les applications de chantier les plus connues sont faites pour les professionnels. Travaux Sans Piège est faite pour le particulier qui paie des artisans : elle lui dit quoi vérifier avant chaque paiement."
+  ],
+  [
+   "Quel est le coût d'un suivi de chantier ?",
+   "Avec Travaux Sans Piège, 149 € jusqu'à 50 000 € de travaux, 349 € jusqu'à 150 000 €, 690 € au-delà ou pour une construction, en un seul paiement. Un maître d'œuvre se rémunère en pourcentage du montant des travaux."
+  ],
+  [
+   "Faut-il installer une application ?",
+   "Non. Le suivi s'ouvre dans le navigateur du téléphone ou de l'ordinateur."
+  ],
+  [
+   "L'application trouve-t-elle les artisans ?",
+   "Non. Vous choisissez vos artisans ; l'appli vous aide à contrôler leur devis, leur assurance, puis leur travail."
+  ]
+ ]
+}

@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import profils from '../../data/profils.json';
+import d from '../../data/pages/pour.json';
+import { L } from '../../lib/links';
+const here = Astro.url.pathname;
+---
+<Base title={d.title} description={d.description} path="/pour/">
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Pour qui</div>
+    <h1>{d.h1}</h1>
+    <p class="lead">{d.lead}</p>
+    <p class="hcta"><a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a></p>
+  </div></header>
+  <section><div class="wrap">
+    <div class="gl">{profils.map((p) => <a href={L(`/pour/${p.slug}/`, here)}><b>{p.nom} · {p.prixCourt}</b><span>{p.resume}</span></a>)}</div>
+    <div class="prose" style="padding-bottom:0"><h2>{d.h2}</h2>{d.texte.map((x: string) => <p set:html={x} />)}</div>
+  </div></section>
+  <Faq items={d.faq} title="Questions avant de choisir" />
+</Base>

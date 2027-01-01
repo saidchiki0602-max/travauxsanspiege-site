@@ -41,5 +41,24 @@
 - [Questions fréquentes](https://travauxsanspiege.fr/questions/)
 - [Tous les guides](https://travauxsanspiege.fr/guides/) · [Mentions légales](https://travauxsanspiege.fr/mentions-legales/) · [Confidentialité](https://travauxsanspiege.fr/confidentialite/)
 
+## Fonctionnalités
+- [Toutes les fonctionnalités](https://travauxsanspiege.fr/fonctionnalites/)
+- [Échéancier de paiement des travaux](https://travauxsanspiege.fr/fonctionnalites/echeancier-paiement-travaux/) : Acompte, part de chaque étape, solde après réception : vous savez ce qui est dû, et ce qui ne l'est pas encore.
+- [Journal de chantier du particulier](https://travauxsanspiege.fr/fonctionnalites/journal-de-chantier/) : Chaque photo et chaque note sont datées et rattachées à une étape. Rien ne s'efface : c'est ce qui en fait une preuve.
+- [Espace artisan du suivi de chantier](https://travauxsanspiege.fr/fonctionnalites/espace-artisan/) : L'artisan signale la fin d'une étape et dépose sa facture par un simple lien. Il ne valide rien : c'est vous qui vérifiez.
+- [Réception de chantier sur téléphone](https://travauxsanspiege.fr/fonctionnalites/reception-de-chantier/) : Le tour pièce par pièce, les réserves avec leur photo, le procès-verbal signé à l'écran ou imprimé, et la date de reprise suivie.
+- [Dossier de chantier en PDF](https://travauxsanspiege.fr/fonctionnalites/dossier-de-chantier/) : Devis, attestations, factures, photos, paiements, procès-verbaux : un PDF à montrer à un expert, un assureur ou un acheteur.
+- [Questions à Fernand, l'assistant du chantier](https://travauxsanspiege.fr/fonctionnalites/questions-a-fernand/) : Une photo, une question, une réponse gardée au journal. Fernand vous dit aussi quand il faut s'arrêter et appeler un professionnel.
+
+## Pour quels travaux
+- [Pour quels travaux ?](https://travauxsanspiege.fr/pour/)
+- [Suivi de travaux de rénovation](https://travauxsanspiege.fr/pour/renovation-maison/) : Salle de bains, cuisine, électricité, isolation : plusieurs artisans à payer au bon moment, sans personne pour vous dire quand.
+- [Suivi de chantier d'une extension de maison](https://travauxsanspiege.fr/pour/extension-maison/) : Extension, surélévation, rénovation complète : du gros œuvre aux finitions, avec des sommes importantes à chaque étape.
+- [Suivi de chantier d'une maison sans constructeur](https://travauxsanspiege.fr/pour/construction-maison-sans-constructeur/) : Vous construisez sans constructeur ni maître d'œuvre : dix à quinze entreprises, douze étapes, et personne d'autre que vous pour contrôler.
+
+## Comparatifs
+- [Tous les comparatifs](https://travauxsanspiege.fr/comparatif/)
+- [GérerMonChantier et VerifierMonDevis : avis et prix](https://travauxsanspiege.fr/comparatif/gerermonchantier-verifiermondevis-avis/) : Deux outils du même éditeur : l'un analyse le prix d'un devis, l'autre organise le chantier. Prix relevés, et ce qu'ils font mieux.
+
 ## Méthode
 - [Comment nos guides de travaux sont vérifiés](https://travauxsanspiege.fr/methode/) : éditeur (Kaërt Groupe), chaque règle de droit contrôlée sur une source officielle (Service-Public, Légifrance, DGCCRF, impots.gouv.fr), sources listées en fin de guide, date de dernière vérification, signalement d'erreur à contact@travauxsanspiege.fr.

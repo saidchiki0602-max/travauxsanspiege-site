@@ -1,425 +1,568 @@
 {
-  "_note": "Étude de pertinence par page : requête principale visée, variantes, intention, pourquoi. Les volumes seront remplacés par les données Search Console dès qu'elles existent.",
-  "index": {
-    "requete": "application de suivi de chantier",
-    "variantes": [
-      "application de suivi de chantier pour particuliers",
-      "application suivi travaux particulier",
-      "suivi de travaux du particulier",
-      "gérer son chantier sans maître d'œuvre",
-      "payer artisan par étape",
-      "travaux sans se faire avoir"
-    ],
-    "intention": "Un particulier qui rénove ou construit sans maître d'œuvre et a peur de se faire avoir. Intention mixte : information puis outil.",
-    "pourquoi": "Corrigé le 15 déc. 2026. La page Google réelle de « application de suivi de chantier pour particulier » montre trois concurrents récents (Advease, GérerMonChantier, mon-chantier.fr) qui portent la recherche sur leur accueil ; aucun n'affiche d'avis ni de clients. L'accueil, page la plus forte du site, porte donc la recherche (titre, H1, description). L'angle « sans se faire avoir » reste l'accroche."
-  },
-  "verifier-un-devis": {
-    "requete": "vérifier un devis de travaux",
-    "variantes": [
-      "devis travaux vérification gratuite",
-      "comment lire un devis artisan",
-      "mentions obligatoires devis travaux",
-      "acompte 50 % normal",
-      "devis artisan sans quantité"
-    ],
-    "intention": "Un particulier qui a un devis sous les yeux et hésite à signer. Intention immédiate, très forte : c'est la porte d'entrée principale.",
-    "pourquoi": "L'outil a sa propre page pour se classer sur la question exacte. Le titre et le h1 reprennent la requête, la page explique les cinq contrôles (contenu que Google et les IA citent), et la FAQ reprend les questions telles qu'on les tape."
-  },
-  "guides": {
-    "requete": "guide travaux particulier",
-    "variantes": [
-      "conseils travaux particulier",
-      "devis décennale paiement travaux",
-      "réception travaux guide"
-    ],
-    "intention": "Sommaire : distribue vers les guides, ne vise pas de requête forte lui-même.",
-    "pourquoi": "Ce sont les guides qui portent les requêtes ; le sommaire assure le maillage et le schéma ItemList."
-  },
-  "guides/acompte-artisan": {
-    "requete": "acompte travaux",
-    "variantes": [
-      "acompte artisan",
-      "acompte devis travaux",
-      "plafond acompte 15 % travaux",
-      "acompte 50 % artisan",
-      "combien d'acompte pour un artisan",
-      "acompte ou arrhes",
-      "acompte démarchage à domicile"
-    ],
-    "intention": "Un particulier à qui l'artisan demande un acompte élevé. Question très fréquente, réponse attendue chiffrée.",
-    "pourquoi": "La réponse « 30 % » est donnée dès la première ligne (ce que les IA reprennent), avec les textes qui la sécurisent. Angle propre : démentir le faux « plafond légal de 15 % sous 12 000 € » repris par plusieurs sites sans source — être la source juste sur une erreur qui circule est ce que les moteurs et les IA citent. 18 déc. 2026 : requête principale passée à « acompte travaux » (100-1 000 recherches/mois, planificateur Google) ; la page était 84e-99e."
-  },
-  "guides/verifier-decennale-artisan": {
-    "requete": "vérifier décennale artisan",
-    "variantes": [
-      "vérifier assurance décennale",
-      "attestation décennale valide",
-      "artisan sans décennale",
-      "décennale activités couvertes",
-      "attestation décennale modèle 2016"
-    ],
-    "intention": "Un particulier qui a reçu une attestation et ne sait pas la lire, ou qui doute de son artisan.",
-    "pourquoi": "Notre angle propre : le contrôle des activités lot par lot, que personne n'explique. Le tableau devis → activité est le contenu le plus citable."
-  },
-  "guides/avant-de-payer-un-artisan": {
-    "requete": "vérifier avant de payer un artisan",
-    "variantes": [
-      "payer artisan avant fin des travaux",
-      "travaux mal faits ne pas payer",
-      "artisan demande plus que le devis",
-      "photos avant fermeture murs",
-      "paiement par étape travaux"
-    ],
-    "intention": "Un particulier qui a reçu une facture d'étape et se demande s'il doit payer.",
-    "pourquoi": "C'est le cœur du produit : le guide amène naturellement vers l'appli (Fernand, points à vérifier, feu vert du paiement)."
-  },
-  "guides/reception-travaux": {
-    "requete": "réception des travaux",
-    "variantes": [
-      "PV de réception travaux",
-      "réserves réception travaux",
-      "retenue de garantie 5 %",
-      "garantie de parfait achèvement",
-      "levée des réserves",
-      "consignation retenue de garantie"
-    ],
-    "intention": "Un particulier en fin de chantier qui doit signer un procès-verbal.",
-    "pourquoi": "Requête installée, réponses souvent juridiques et abstraites ; on donne le tour pièce par pièce et la façon d'écrire une réserve, ce qui manque ailleurs."
-  },
-  "guides/construire-maison-lots-separes": {
-    "requete": "construire sa maison sans constructeur",
-    "variantes": [
-      "construire sa maison en lots séparés",
-      "être son propre maître d'œuvre",
-      "construction maison sans maître d'œuvre",
-      "ordre des corps de métier construction",
-      "étapes construction maison",
-      "dommages-ouvrage particulier obligatoire",
-      "suivre la construction de sa maison"
-    ],
-    "intention": "Un particulier qui envisage de construire sans constructeur ni maître d'œuvre, souvent pour économiser.",
-    "pourquoi": "Sur Google, « lots séparés » est confondu avec « lotissement » : les résultats parlent de parcelles. Les particuliers écrivent plutôt « sans constructeur » ou « être son propre maître d'œuvre ». On vise donc ces formulations, « lots séparés » reste en variante. Le tableau des 12 étapes avec ce qu'on vérifie à chaque relais est notre contenu propre."
-  },
-  "guides/suivre-son-chantier-seul": {
-    "requete": "suivre son chantier seul",
-    "variantes": [
-      "faire son suivi de chantier",
-      "suivi de chantier particulier",
-      "suivre ses travaux",
-      "compte rendu de chantier",
-      "coordonner les artisans",
-      "planning",
-      "sans maître d'œuvre"
-    ],
-    "intention": "Un particulier qui a décidé de se passer de maître d'œuvre et cherche comment s'y prendre concrètement. Intention information, très proche de l'achat de l'appli.",
-    "pourquoi": "C'est la famille de recherches la plus proche du produit (suivre son chantier seul, faire son suivi de chantier, suivi de chantier particulier, suivre ses travaux). Une seule page pilier couvre toutes ces formulations : Google les regroupe, plusieurs pages se feraient concurrence."
-  },
-  "tarif": {
-    "requete": "prix suivi de chantier",
-    "variantes": [
-      "prix suivi de chantier particulier",
-      "sans abonnement",
-      "combien coûte un maître d'œuvre",
-      "montant des travaux",
-      "paiement unique"
-    ],
-    "intention": "Un particulier qui compare le coût d'un accompagnement avant de s'engager. Intention commerciale.",
-    "pourquoi": "Page dédiée au prix : la section de l'accueil ne pouvait pas se positionner seule. Les requêtes de prix sont proches de l'achat et la comparaison avec un maître d'œuvre joue en notre faveur."
-  },
-  "comment-ca-marche": {
-    "requete": "comment fonctionne Travaux Sans Piège",
-    "variantes": [
-      "points à vérifier avant chaque paiement",
-      "photo datée",
-      "décennale",
-      "sans maître d'œuvre",
-      "application de suivi de chantier"
-    ],
-    "intention": "Un particulier qui cherche un outil pour suivre ses travaux et veut comprendre ce qu'il fait concrètement.",
-    "pourquoi": "Corrigé le 15 déc. 2026. Cette page visait « application de suivi de chantier » : zéro affichage en un mois (Search Console), et elle gênait l'accueil. Elle explique maintenant le fonctionnement et soutient l'accueil par ses liens."
-  },
-  "questions": {
-    "requete": "questions fréquentes travaux particulier",
-    "variantes": [
-      "acompte",
-      "décennale",
-      "suivi de chantier",
-      "sans maître d'œuvre",
-      "prix"
-    ],
-    "intention": "Questions courtes, souvent posées telles quelles à Google ou à une IA.",
-    "pourquoi": "Page FAQ unique avec balisage FAQPage : c'est le format que reprennent les réponses directes de Google et les IA. Le balisage n'est plus dupliqué sur l'accueil."
-  },
-  "modele-pv-reception-travaux": {
-    "requete": "modèle PV de réception de travaux",
-    "variantes": [
-      "PV de réception de travaux",
-      "procès-verbal de réception",
-      "réserves",
-      "gratuit",
-      "PDF",
-      "retenue de garantie"
-    ],
-    "intention": "Un particulier qui approche de la fin de ses travaux et cherche un document à imprimer. Intention très concrète, proche de l'usage de l'application.",
-    "pourquoi": "Les concurrents en tête sur la réception proposent un modèle. Un document qu'on garde et qu'on partage attire des liens, ce qui profite à tout le site."
-  },
-  "guides/malfacon-travaux-que-faire": {
-    "requete": "malfaçon travaux que faire",
-    "variantes": [
-      "travaux mal faits",
-      "mise en demeure",
-      "garantie de parfait achèvement",
-      "conciliateur de justice",
-      "expert",
-      "refuser de payer"
-    ],
-    "intention": "Un particulier qui vient de découvrir un défaut et cherche quoi faire, tout de suite. Intention urgente, forte attente de marche à suivre.",
-    "pourquoi": "Premier guide de la série litiges. Les réponses en tête sont juridiques et écrites par des avocats ; un déroulé pratique par ordre d'action n'existe pas. C'est aussi le moment où l'application et les futurs partenaires (expert, avocat) ont le plus de valeur."
-  },
-  "guides/abandon-de-chantier-que-faire": {
-    "requete": "abandon de chantier que faire",
-    "variantes": [
-      "abandon de chantier",
-      "artisan ne vient plus",
-      "mise en demeure",
-      "commissaire de justice",
-      "liquidation judiciaire",
-      "autre entreprise"
-    ],
-    "intention": "Un particulier dont l'artisan ne vient plus et ne répond plus. Intention urgente : il veut savoir quoi faire aujourd'hui et s'il peut faire finir par un autre.",
-    "pourquoi": "Deuxième guide de la série litiges, après la malfaçon. Les réponses en tête viennent d'avocats et d'assureurs ; un déroulé pratique, avec les deux courriers et le cas de la faillite, manque. C'est aussi l'argument le plus fort pour le paiement à l'étape, cœur de l'application."
-  },
-  "guides/travaux-supplementaires-sans-devis": {
-    "requete": "travaux supplémentaires sans devis",
-    "variantes": [
-      "facture supérieure au devis",
-      "travaux supplémentaires non signés",
-      "avenant au devis",
-      "supplément artisan",
-      "marché à forfait",
-      "faut-il payer"
-    ],
-    "intention": "Un particulier qui reçoit une facture plus élevée que le devis signé, ou à qui l'artisan réclame un supplément en cours de chantier. Il veut savoir s'il doit payer et quoi répondre.",
-    "pourquoi": "Troisième guide de la série litiges. Les premiers résultats s'adressent surtout aux entreprises (comment se faire payer) ou restent très juridiques ; la réponse côté client, avec le courrier et l'avenant en trois lignes, manque. Le sujet rejoint la lecture des factures dans l'application."
-  },
-  "guides/valider-un-devis-travaux": {
-    "requete": "valider un devis",
-    "variantes": [
-      "valider un devis de travaux",
-      "avant de signer un devis",
-      "devis signé rétractation",
-      "bon pour accord",
-      "mentions obligatoires devis",
-      "devis au forfait"
-    ],
-    "intention": "Un particulier qui a un devis en main et s'apprête à le signer. Il veut savoir ce que la signature engage, quoi relire, et s'il pourra revenir en arrière.",
-    "pourquoi": "Le 23 novembre 2026, la Search Console montrait le site en position 59 sur « valider un devis » sans page dédiée. L'outil Vérifier un devis vise la vérification elle-même ; ce guide prend le moment de la signature (engagement, rétractation, formule, précisions à ajouter) et renvoie vers l'outil, pour ne pas se concurrencer."
-  },
-  "guides/retenue-de-garantie-travaux": {
-    "requete": "retenue de garantie 5 %",
-    "variantes": [
-      "retenue de garantie travaux",
-      "retenue de garantie particulier",
-      "consignation",
-      "caution bancaire",
-      "loi du 16 juillet 1971",
-      "libération de la retenue"
-    ],
-    "intention": "Un particulier qui veut garder 5 % jusqu'à la levée des réserves, ou à qui un artisan réclame la somme retenue. Il veut savoir s'il en a le droit et comment faire.",
-    "pourquoi": "Les autres guides renvoient déjà à la retenue de 5 % sans l'expliquer en entier. Les résultats en tête sont écrits pour les entreprises ; la version client, avec la clause, l'opposition type et l'alternative honnête pour un petit chantier, manque."
-  },
-  "methode": {
-    "requete": "comment nos guides de travaux sont vérifiés",
-    "variantes": [
-      "guide de travaux",
-      "sources officielles",
-      "signaler une erreur",
-      "qui édite Travaux Sans Piège"
-    ],
-    "intention": "Un lecteur, un moteur ou une IA qui veut savoir qui est derrière les guides et si l'on peut s'y fier.",
-    "pourquoi": "Page de confiance, pas de trafic : elle dit qui édite, comment les règles sont contrôlées et comment corriger. Les moteurs et les IA cherchent cette information avant de citer un site récent."
-  },
-  "guides/fausse-attestation-decennale": {
-    "requete": "fausse attestation décennale",
-    "variantes": [
-      "fausse assurance décennale",
-      "artisan sans décennale",
-      "vérifier auprès de l'assureur",
-      "faux et usage de faux",
-      "responsabilité du gérant",
-      "porter plainte"
-    ],
-    "intention": "Un particulier qui doute de l'attestation reçue, ou qui vient d'apprendre de l'assureur que le contrat n'existe pas. Il veut savoir comment en être sûr et quoi faire selon l'avancement du chantier.",
-    "pourquoi": "Complète le guide sur la vérification de la décennale sans le répéter : ici l'angle est la fraude. Les résultats en tête viennent de courtiers et s'adressent aux artisans ; la conduite à tenir côté client, avant, pendant et après, manque."
-  },
-  "guides/etre-son-propre-maitre-d-oeuvre": {
-    "requete": "être son propre maître d'œuvre",
-    "variantes": [
-      "sans maître d'œuvre",
-      "maître d'ouvrage",
-      "responsabilité",
-      "dommages-ouvrage",
-      "mission partielle",
-      "honoraires maître d'œuvre"
-    ],
-    "intention": "Un particulier qui hésite à se passer de maître d'œuvre pour une rénovation ou une maison. Il veut savoir ce qu'il risque et s'il en est capable, avant de décider.",
-    "pourquoi": "Les guides existants expliquent comment piloter ; aucun ne traite la décision elle-même. Les résultats en tête viennent de maîtres d'œuvre qui déconseillent, ou de forums qui encouragent. Une réponse équilibrée, centrée sur les responsabilités et la mission partielle, manque."
-  },
-  "modele-mise-en-demeure-artisan": {
-    "requete": "modèle de mise en demeure",
-    "variantes": [
-      "artisan",
-      "mise en demeure",
-      "lettre recommandée",
-      "malfaçon",
-      "chantier à l'arrêt",
-      "réserves",
-      "PDF",
-      "gratuit"
-    ],
-    "intention": "Un particulier en conflit avec un artisan, qui a décidé d'écrire et cherche une lettre prête à remplir. Intention immédiate : il veut envoyer le courrier aujourd'hui.",
-    "pourquoi": "Les guides litiges du site renvoient tous à la mise en demeure sans fournir le document. Un modèle à télécharger répond à la requête la plus concrète de la série et attire des liens, comme le modèle de PV de réception."
-  },
-  "guides/duree-validite-devis": {
-    "requete": "durée de validité d'un devis",
-    "variantes": [
-      "validité devis",
-      "combien de temps est valable un devis",
-      "devis signé validité",
-      "devis expiré",
-      "délai raisonnable"
-    ],
-    "intention": "Un particulier qui a un devis daté et se demande s'il peut encore le signer au même prix, ou à qui l'artisan annonce une hausse.",
-    "pourquoi": "Google affichait déjà le site sur « durée de validité d'un devis avant signature » et « validité devis » en position 96 à 99, faute de page dédiée ; recherche à 100-1 000 par mois, concurrence faible (planificateur de mots-clés, 1er déc. 2026)."
-  },
-  "guides/assurance-dommages-ouvrage-particulier": {
-    "requete": "assurance dommage ouvrage particulier",
-    "variantes": [
-      "assurance dommage ouvrage obligatoire",
-      "assurance dommage ouvrage prix",
-      "construire sans assurance dommage ouvrage",
-      "vente maison sans assurance dommage ouvrage",
-      "quand souscrire assurance dommage ouvrage"
-    ],
-    "intention": "Un particulier qui prépare une construction, une extension ou une grosse rénovation et se demande s'il doit prendre la DO, quand et à quel prix.",
-    "pourquoi": "Recherche à 1 000-10 000 par mois (particulier), 100-1 000 (obligatoire, prix), 50 suggestions Google ; aucune page sur le site ; question posée avant le chantier, au moment où l'appli sert (relevé du 9 déc. 2026)."
-  },
-  "guides/comparer-devis-travaux": {
-    "requete": "comparer devis travaux",
-    "variantes": [
-      "comparer des devis",
-      "comment comparer deux devis",
-      "écart de prix devis travaux",
-      "quel devis choisir"
-    ],
-    "intention": "Un particulier qui a deux ou trois devis en main et doit choisir : le moment exact de l'achat.",
-    "pourquoi": "« comparer devis travaux » : 10-100 recherches/mois (planificateur Google, 18 déc. 2026). Petit volume mais futur client ; mène à l'outil gratuit."
-  },
-  "guides/prix-maitre-d-oeuvre-particulier": {
-    "requete": "prix maître d'œuvre",
-    "variantes": [
-      "maître d'œuvre pour particulier",
-      "honoraires maître d'œuvre",
-      "tarif maître d'œuvre",
-      "se passer de maître d'œuvre"
-    ],
-    "intention": "Un particulier qui hésite à payer un maître d'œuvre pour son chantier.",
-    "pourquoi": "« prix maître d'œuvre » : 10-100 recherches/mois ; « maître d'œuvre pour particulier » : 40 affichages Search Console en 3 mois sans page dédiée. L'appli est l'alternative."
-  },
-  "guides/etapes-construction-maison": {
-    "requete": "étapes construction maison",
-    "variantes": [
-      "planning construction maison",
-      "ordre des travaux construction maison",
-      "étapes de construction d'une maison",
-      "hors d'eau hors d'air"
-    ],
-    "intention": "Quelqu'un qui fait construire, ou va le faire, et veut l'ordre des travaux et les délais.",
-    "pourquoi": "« étapes construction maison » et « planning construction maison » : 100-1 000 recherches/mois chacune, concurrence faible à moyenne (planificateur Google, 24 déc. 2026). Thème où le site est déjà bien placé (construire sans constructeur : 18e)."
-  },
-  "guides/autoconstruction-maison": {
-    "requete": "autoconstruction",
-    "variantes": [
-      "autoconstruction maison",
-      "construire sa maison soi-même",
-      "peut-on construire sa maison soi-même",
-      "autoconstruction assurance"
-    ],
-    "intention": "Quelqu'un qui envisage de construire lui-même tout ou partie de sa maison.",
-    "pourquoi": "« autoconstruction », « autoconstruction maison », « construire sa maison soi même » : 100-1 000 recherches/mois chacune (planificateur Google, 24 déc. 2026). Le site est déjà 3e-4e sur des variantes sans page dédiée."
-  },
-  "_concurrents": {
-    "releve": "2026-12-15",
-    "note": "Relevé complet : PDF « Travaux Sans Piège - Référencement - Étude concurrence ». À refaire tous les trois mois.",
-    "liste": [
-      {
-        "nom": "Chantiers Facile",
-        "site": "chantiers-facile.fr",
-        "cible": "particuliers et artisans",
-        "vend": "tâches et liste de courses par IA, normes, budget",
-        "prix": "gratuit jusqu'à 3 chantiers, 4,99 €/mois"
-      },
-      {
-        "nom": "DomuTrack",
-        "site": "domutrack.fr",
-        "cible": "particuliers, construction ou rénovation",
-        "vend": "suivi du budget, devis et factures par lot",
-        "prix": "gratuit",
-        "preuves": "+400 projets"
-      },
-      {
-        "nom": "Briquette",
-        "site": "briquette.fr",
-        "cible": "particuliers qui rénovent",
-        "vend": "budget, tâches, photos par pièce",
-        "prix": "gratuit pour 1 projet"
-      },
-      {
-        "nom": "BuildIQ",
-        "site": "mybuildiq.com/fr",
-        "cible": "particulier qui fait construire",
-        "vend": "budget, documents, étapes, IA, calculateur",
-        "prix": "non affiché"
-      },
-      {
-        "nom": "GérerMonChantier",
-        "site": "gerermonchantier.fr",
-        "cible": "particuliers en rénovation",
-        "vend": "planning, budget, vérification de devis",
-        "prix": "12 €/mois par chantier"
-      },
-      {
-        "nom": "Advease",
-        "site": "advease.fr",
-        "cible": "pros et particuliers",
-        "vend": "pilotage de chantier à plusieurs",
-        "prix": "non affiché, pas sorti"
-      },
-      {
-        "nom": "mon-chantier.fr",
-        "site": "mon-chantier.fr",
-        "cible": "artisans et maîtres d'œuvre d'abord",
-        "vend": "espace client par chantier",
-        "prix": "gratuit pour le particulier"
-      },
-      {
-        "nom": "Murmur",
-        "site": "murmurapp.fr",
-        "cible": "ceux qui font les travaux eux-mêmes",
-        "vend": "chiffrage, matériaux, guides de pose",
-        "prix": "compte gratuit"
-      },
-      {
-        "nom": "Construires.fr",
-        "site": "construires.fr",
-        "cible": "particuliers avant signature",
-        "vend": "analyse d'un devis par un professionnel",
-        "prix": "à partir de 390 € TTC par devis"
-      }
-    ],
-    "requetes_a_ajouter": [
-      "application suivi budget travaux",
-      "application suivi rénovation"
-    ]
-  }
+ "_note": "Étude de pertinence par page : requête principale visée, variantes, intention, pourquoi. Les volumes seront remplacés par les données Search Console dès qu'elles existent.",
+ "index": {
+  "requete": "application de suivi de chantier",
+  "variantes": [
+   "application de suivi de chantier pour particuliers",
+   "application suivi travaux particulier",
+   "suivi de travaux du particulier",
+   "gérer son chantier sans maître d'œuvre",
+   "payer artisan par étape",
+   "travaux sans se faire avoir"
+  ],
+  "intention": "Un particulier qui rénove ou construit sans maître d'œuvre et a peur de se faire avoir. Intention mixte : information puis outil.",
+  "pourquoi": "Corrigé le 15 déc. 2026. La page Google réelle de « application de suivi de chantier pour particulier » montre trois concurrents récents (Advease, GérerMonChantier, mon-chantier.fr) qui portent la recherche sur leur accueil ; aucun n'affiche d'avis ni de clients. L'accueil, page la plus forte du site, porte donc la recherche (titre, H1, description). L'angle « sans se faire avoir » reste l'accroche."
+ },
+ "verifier-un-devis": {
+  "requete": "vérifier un devis de travaux",
+  "variantes": [
+   "devis travaux vérification gratuite",
+   "comment lire un devis artisan",
+   "mentions obligatoires devis travaux",
+   "acompte 50 % normal",
+   "devis artisan sans quantité"
+  ],
+  "intention": "Un particulier qui a un devis sous les yeux et hésite à signer. Intention immédiate, très forte : c'est la porte d'entrée principale.",
+  "pourquoi": "L'outil a sa propre page pour se classer sur la question exacte. Le titre et le h1 reprennent la requête, la page explique les cinq contrôles (contenu que Google et les IA citent), et la FAQ reprend les questions telles qu'on les tape."
+ },
+ "guides": {
+  "requete": "guide travaux particulier",
+  "variantes": [
+   "conseils travaux particulier",
+   "devis décennale paiement travaux",
+   "réception travaux guide"
+  ],
+  "intention": "Sommaire : distribue vers les guides, ne vise pas de requête forte lui-même.",
+  "pourquoi": "Ce sont les guides qui portent les requêtes ; le sommaire assure le maillage et le schéma ItemList."
+ },
+ "guides/acompte-artisan": {
+  "requete": "acompte travaux",
+  "variantes": [
+   "acompte artisan",
+   "acompte devis travaux",
+   "plafond acompte 15 % travaux",
+   "acompte 50 % artisan",
+   "combien d'acompte pour un artisan",
+   "acompte ou arrhes",
+   "acompte démarchage à domicile"
+  ],
+  "intention": "Un particulier à qui l'artisan demande un acompte élevé. Question très fréquente, réponse attendue chiffrée.",
+  "pourquoi": "La réponse « 30 % » est donnée dès la première ligne (ce que les IA reprennent), avec les textes qui la sécurisent. Angle propre : démentir le faux « plafond légal de 15 % sous 12 000 € » repris par plusieurs sites sans source — être la source juste sur une erreur qui circule est ce que les moteurs et les IA citent. 18 déc. 2026 : requête principale passée à « acompte travaux » (100-1 000 recherches/mois, planificateur Google) ; la page était 84e-99e."
+ },
+ "guides/verifier-decennale-artisan": {
+  "requete": "vérifier décennale artisan",
+  "variantes": [
+   "vérifier assurance décennale",
+   "attestation décennale valide",
+   "artisan sans décennale",
+   "décennale activités couvertes",
+   "attestation décennale modèle 2016"
+  ],
+  "intention": "Un particulier qui a reçu une attestation et ne sait pas la lire, ou qui doute de son artisan.",
+  "pourquoi": "Notre angle propre : le contrôle des activités lot par lot, que personne n'explique. Le tableau devis → activité est le contenu le plus citable."
+ },
+ "guides/avant-de-payer-un-artisan": {
+  "requete": "vérifier avant de payer un artisan",
+  "variantes": [
+   "payer artisan avant fin des travaux",
+   "travaux mal faits ne pas payer",
+   "artisan demande plus que le devis",
+   "photos avant fermeture murs",
+   "paiement par étape travaux"
+  ],
+  "intention": "Un particulier qui a reçu une facture d'étape et se demande s'il doit payer.",
+  "pourquoi": "C'est le cœur du produit : le guide amène naturellement vers l'appli (Fernand, points à vérifier, feu vert du paiement)."
+ },
+ "guides/reception-travaux": {
+  "requete": "réception des travaux",
+  "variantes": [
+   "PV de réception travaux",
+   "réserves réception travaux",
+   "retenue de garantie 5 %",
+   "garantie de parfait achèvement",
+   "levée des réserves",
+   "consignation retenue de garantie"
+  ],
+  "intention": "Un particulier en fin de chantier qui doit signer un procès-verbal.",
+  "pourquoi": "Requête installée, réponses souvent juridiques et abstraites ; on donne le tour pièce par pièce et la façon d'écrire une réserve, ce qui manque ailleurs."
+ },
+ "guides/construire-maison-lots-separes": {
+  "requete": "construire sa maison sans constructeur",
+  "variantes": [
+   "construire sa maison en lots séparés",
+   "être son propre maître d'œuvre",
+   "construction maison sans maître d'œuvre",
+   "ordre des corps de métier construction",
+   "étapes construction maison",
+   "dommages-ouvrage particulier obligatoire",
+   "suivre la construction de sa maison"
+  ],
+  "intention": "Un particulier qui envisage de construire sans constructeur ni maître d'œuvre, souvent pour économiser.",
+  "pourquoi": "Sur Google, « lots séparés » est confondu avec « lotissement » : les résultats parlent de parcelles. Les particuliers écrivent plutôt « sans constructeur » ou « être son propre maître d'œuvre ». On vise donc ces formulations, « lots séparés » reste en variante. Le tableau des 12 étapes avec ce qu'on vérifie à chaque relais est notre contenu propre."
+ },
+ "guides/suivre-son-chantier-seul": {
+  "requete": "suivre son chantier seul",
+  "variantes": [
+   "faire son suivi de chantier",
+   "suivi de chantier particulier",
+   "suivre ses travaux",
+   "compte rendu de chantier",
+   "coordonner les artisans",
+   "planning",
+   "sans maître d'œuvre"
+  ],
+  "intention": "Un particulier qui a décidé de se passer de maître d'œuvre et cherche comment s'y prendre concrètement. Intention information, très proche de l'achat de l'appli.",
+  "pourquoi": "C'est la famille de recherches la plus proche du produit (suivre son chantier seul, faire son suivi de chantier, suivi de chantier particulier, suivre ses travaux). Une seule page pilier couvre toutes ces formulations : Google les regroupe, plusieurs pages se feraient concurrence."
+ },
+ "tarif": {
+  "requete": "prix suivi de chantier",
+  "variantes": [
+   "prix suivi de chantier particulier",
+   "sans abonnement",
+   "combien coûte un maître d'œuvre",
+   "montant des travaux",
+   "paiement unique"
+  ],
+  "intention": "Un particulier qui compare le coût d'un accompagnement avant de s'engager. Intention commerciale.",
+  "pourquoi": "Page dédiée au prix : la section de l'accueil ne pouvait pas se positionner seule. Les requêtes de prix sont proches de l'achat et la comparaison avec un maître d'œuvre joue en notre faveur."
+ },
+ "comment-ca-marche": {
+  "requete": "comment fonctionne Travaux Sans Piège",
+  "variantes": [
+   "points à vérifier avant chaque paiement",
+   "photo datée",
+   "décennale",
+   "sans maître d'œuvre",
+   "application de suivi de chantier"
+  ],
+  "intention": "Un particulier qui cherche un outil pour suivre ses travaux et veut comprendre ce qu'il fait concrètement.",
+  "pourquoi": "Corrigé le 15 déc. 2026. Cette page visait « application de suivi de chantier » : zéro affichage en un mois (Search Console), et elle gênait l'accueil. Elle explique maintenant le fonctionnement et soutient l'accueil par ses liens."
+ },
+ "questions": {
+  "requete": "questions fréquentes travaux particulier",
+  "variantes": [
+   "acompte",
+   "décennale",
+   "suivi de chantier",
+   "sans maître d'œuvre",
+   "prix"
+  ],
+  "intention": "Questions courtes, souvent posées telles quelles à Google ou à une IA.",
+  "pourquoi": "Page FAQ unique avec balisage FAQPage : c'est le format que reprennent les réponses directes de Google et les IA. Le balisage n'est plus dupliqué sur l'accueil."
+ },
+ "modele-pv-reception-travaux": {
+  "requete": "modèle PV de réception de travaux",
+  "variantes": [
+   "PV de réception de travaux",
+   "procès-verbal de réception",
+   "réserves",
+   "gratuit",
+   "PDF",
+   "retenue de garantie"
+  ],
+  "intention": "Un particulier qui approche de la fin de ses travaux et cherche un document à imprimer. Intention très concrète, proche de l'usage de l'application.",
+  "pourquoi": "Les concurrents en tête sur la réception proposent un modèle. Un document qu'on garde et qu'on partage attire des liens, ce qui profite à tout le site."
+ },
+ "guides/malfacon-travaux-que-faire": {
+  "requete": "malfaçon travaux que faire",
+  "variantes": [
+   "travaux mal faits",
+   "mise en demeure",
+   "garantie de parfait achèvement",
+   "conciliateur de justice",
+   "expert",
+   "refuser de payer"
+  ],
+  "intention": "Un particulier qui vient de découvrir un défaut et cherche quoi faire, tout de suite. Intention urgente, forte attente de marche à suivre.",
+  "pourquoi": "Premier guide de la série litiges. Les réponses en tête sont juridiques et écrites par des avocats ; un déroulé pratique par ordre d'action n'existe pas. C'est aussi le moment où l'application et les futurs partenaires (expert, avocat) ont le plus de valeur."
+ },
+ "guides/abandon-de-chantier-que-faire": {
+  "requete": "abandon de chantier que faire",
+  "variantes": [
+   "abandon de chantier",
+   "artisan ne vient plus",
+   "mise en demeure",
+   "commissaire de justice",
+   "liquidation judiciaire",
+   "autre entreprise"
+  ],
+  "intention": "Un particulier dont l'artisan ne vient plus et ne répond plus. Intention urgente : il veut savoir quoi faire aujourd'hui et s'il peut faire finir par un autre.",
+  "pourquoi": "Deuxième guide de la série litiges, après la malfaçon. Les réponses en tête viennent d'avocats et d'assureurs ; un déroulé pratique, avec les deux courriers et le cas de la faillite, manque. C'est aussi l'argument le plus fort pour le paiement à l'étape, cœur de l'application."
+ },
+ "guides/travaux-supplementaires-sans-devis": {
+  "requete": "travaux supplémentaires sans devis",
+  "variantes": [
+   "facture supérieure au devis",
+   "travaux supplémentaires non signés",
+   "avenant au devis",
+   "supplément artisan",
+   "marché à forfait",
+   "faut-il payer"
+  ],
+  "intention": "Un particulier qui reçoit une facture plus élevée que le devis signé, ou à qui l'artisan réclame un supplément en cours de chantier. Il veut savoir s'il doit payer et quoi répondre.",
+  "pourquoi": "Troisième guide de la série litiges. Les premiers résultats s'adressent surtout aux entreprises (comment se faire payer) ou restent très juridiques ; la réponse côté client, avec le courrier et l'avenant en trois lignes, manque. Le sujet rejoint la lecture des factures dans l'application."
+ },
+ "guides/valider-un-devis-travaux": {
+  "requete": "valider un devis",
+  "variantes": [
+   "valider un devis de travaux",
+   "avant de signer un devis",
+   "devis signé rétractation",
+   "bon pour accord",
+   "mentions obligatoires devis",
+   "devis au forfait"
+  ],
+  "intention": "Un particulier qui a un devis en main et s'apprête à le signer. Il veut savoir ce que la signature engage, quoi relire, et s'il pourra revenir en arrière.",
+  "pourquoi": "Le 23 novembre 2026, la Search Console montrait le site en position 59 sur « valider un devis » sans page dédiée. L'outil Vérifier un devis vise la vérification elle-même ; ce guide prend le moment de la signature (engagement, rétractation, formule, précisions à ajouter) et renvoie vers l'outil, pour ne pas se concurrencer."
+ },
+ "guides/retenue-de-garantie-travaux": {
+  "requete": "retenue de garantie 5 %",
+  "variantes": [
+   "retenue de garantie travaux",
+   "retenue de garantie particulier",
+   "consignation",
+   "caution bancaire",
+   "loi du 16 juillet 1971",
+   "libération de la retenue"
+  ],
+  "intention": "Un particulier qui veut garder 5 % jusqu'à la levée des réserves, ou à qui un artisan réclame la somme retenue. Il veut savoir s'il en a le droit et comment faire.",
+  "pourquoi": "Les autres guides renvoient déjà à la retenue de 5 % sans l'expliquer en entier. Les résultats en tête sont écrits pour les entreprises ; la version client, avec la clause, l'opposition type et l'alternative honnête pour un petit chantier, manque."
+ },
+ "methode": {
+  "requete": "comment nos guides de travaux sont vérifiés",
+  "variantes": [
+   "guide de travaux",
+   "sources officielles",
+   "signaler une erreur",
+   "qui édite Travaux Sans Piège"
+  ],
+  "intention": "Un lecteur, un moteur ou une IA qui veut savoir qui est derrière les guides et si l'on peut s'y fier.",
+  "pourquoi": "Page de confiance, pas de trafic : elle dit qui édite, comment les règles sont contrôlées et comment corriger. Les moteurs et les IA cherchent cette information avant de citer un site récent."
+ },
+ "guides/fausse-attestation-decennale": {
+  "requete": "fausse attestation décennale",
+  "variantes": [
+   "fausse assurance décennale",
+   "artisan sans décennale",
+   "vérifier auprès de l'assureur",
+   "faux et usage de faux",
+   "responsabilité du gérant",
+   "porter plainte"
+  ],
+  "intention": "Un particulier qui doute de l'attestation reçue, ou qui vient d'apprendre de l'assureur que le contrat n'existe pas. Il veut savoir comment en être sûr et quoi faire selon l'avancement du chantier.",
+  "pourquoi": "Complète le guide sur la vérification de la décennale sans le répéter : ici l'angle est la fraude. Les résultats en tête viennent de courtiers et s'adressent aux artisans ; la conduite à tenir côté client, avant, pendant et après, manque."
+ },
+ "guides/etre-son-propre-maitre-d-oeuvre": {
+  "requete": "être son propre maître d'œuvre",
+  "variantes": [
+   "sans maître d'œuvre",
+   "maître d'ouvrage",
+   "responsabilité",
+   "dommages-ouvrage",
+   "mission partielle",
+   "honoraires maître d'œuvre"
+  ],
+  "intention": "Un particulier qui hésite à se passer de maître d'œuvre pour une rénovation ou une maison. Il veut savoir ce qu'il risque et s'il en est capable, avant de décider.",
+  "pourquoi": "Les guides existants expliquent comment piloter ; aucun ne traite la décision elle-même. Les résultats en tête viennent de maîtres d'œuvre qui déconseillent, ou de forums qui encouragent. Une réponse équilibrée, centrée sur les responsabilités et la mission partielle, manque."
+ },
+ "modele-mise-en-demeure-artisan": {
+  "requete": "modèle de mise en demeure",
+  "variantes": [
+   "artisan",
+   "mise en demeure",
+   "lettre recommandée",
+   "malfaçon",
+   "chantier à l'arrêt",
+   "réserves",
+   "PDF",
+   "gratuit"
+  ],
+  "intention": "Un particulier en conflit avec un artisan, qui a décidé d'écrire et cherche une lettre prête à remplir. Intention immédiate : il veut envoyer le courrier aujourd'hui.",
+  "pourquoi": "Les guides litiges du site renvoient tous à la mise en demeure sans fournir le document. Un modèle à télécharger répond à la requête la plus concrète de la série et attire des liens, comme le modèle de PV de réception."
+ },
+ "guides/duree-validite-devis": {
+  "requete": "durée de validité d'un devis",
+  "variantes": [
+   "validité devis",
+   "combien de temps est valable un devis",
+   "devis signé validité",
+   "devis expiré",
+   "délai raisonnable"
+  ],
+  "intention": "Un particulier qui a un devis daté et se demande s'il peut encore le signer au même prix, ou à qui l'artisan annonce une hausse.",
+  "pourquoi": "Google affichait déjà le site sur « durée de validité d'un devis avant signature » et « validité devis » en position 96 à 99, faute de page dédiée ; recherche à 100-1 000 par mois, concurrence faible (planificateur de mots-clés, 1er déc. 2026)."
+ },
+ "guides/assurance-dommages-ouvrage-particulier": {
+  "requete": "assurance dommage ouvrage particulier",
+  "variantes": [
+   "assurance dommage ouvrage obligatoire",
+   "assurance dommage ouvrage prix",
+   "construire sans assurance dommage ouvrage",
+   "vente maison sans assurance dommage ouvrage",
+   "quand souscrire assurance dommage ouvrage"
+  ],
+  "intention": "Un particulier qui prépare une construction, une extension ou une grosse rénovation et se demande s'il doit prendre la DO, quand et à quel prix.",
+  "pourquoi": "Recherche à 1 000-10 000 par mois (particulier), 100-1 000 (obligatoire, prix), 50 suggestions Google ; aucune page sur le site ; question posée avant le chantier, au moment où l'appli sert (relevé du 9 déc. 2026)."
+ },
+ "guides/comparer-devis-travaux": {
+  "requete": "comparer devis travaux",
+  "variantes": [
+   "comparer des devis",
+   "comment comparer deux devis",
+   "écart de prix devis travaux",
+   "quel devis choisir"
+  ],
+  "intention": "Un particulier qui a deux ou trois devis en main et doit choisir : le moment exact de l'achat.",
+  "pourquoi": "« comparer devis travaux » : 10-100 recherches/mois (planificateur Google, 18 déc. 2026). Petit volume mais futur client ; mène à l'outil gratuit."
+ },
+ "guides/prix-maitre-d-oeuvre-particulier": {
+  "requete": "prix maître d'œuvre",
+  "variantes": [
+   "maître d'œuvre pour particulier",
+   "honoraires maître d'œuvre",
+   "tarif maître d'œuvre",
+   "se passer de maître d'œuvre"
+  ],
+  "intention": "Un particulier qui hésite à payer un maître d'œuvre pour son chantier.",
+  "pourquoi": "« prix maître d'œuvre » : 10-100 recherches/mois ; « maître d'œuvre pour particulier » : 40 affichages Search Console en 3 mois sans page dédiée. L'appli est l'alternative."
+ },
+ "guides/etapes-construction-maison": {
+  "requete": "étapes construction maison",
+  "variantes": [
+   "planning construction maison",
+   "ordre des travaux construction maison",
+   "étapes de construction d'une maison",
+   "hors d'eau hors d'air"
+  ],
+  "intention": "Quelqu'un qui fait construire, ou va le faire, et veut l'ordre des travaux et les délais.",
+  "pourquoi": "« étapes construction maison » et « planning construction maison » : 100-1 000 recherches/mois chacune, concurrence faible à moyenne (planificateur Google, 24 déc. 2026). Thème où le site est déjà bien placé (construire sans constructeur : 18e)."
+ },
+ "guides/autoconstruction-maison": {
+  "requete": "autoconstruction",
+  "variantes": [
+   "autoconstruction maison",
+   "construire sa maison soi-même",
+   "peut-on construire sa maison soi-même",
+   "autoconstruction assurance"
+  ],
+  "intention": "Quelqu'un qui envisage de construire lui-même tout ou partie de sa maison.",
+  "pourquoi": "« autoconstruction », « autoconstruction maison », « construire sa maison soi même » : 100-1 000 recherches/mois chacune (planificateur Google, 24 déc. 2026). Le site est déjà 3e-4e sur des variantes sans page dédiée."
+ },
+ "fonctionnalites": {
+  "requete": "fonctionnalités du suivi de chantier",
+  "variantes": [
+   "suivi de chantier particulier",
+   "application travaux maison"
+  ],
+  "intention": "Un particulier déjà sur le site qui veut voir tout ce que fait l'appli.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Page sommaire : aucun volume mesuré. Elle relie les pages de fonction et sert à convaincre."
+ },
+ "fonctionnalites/echeancier-paiement-travaux": {
+  "requete": "échéancier de paiement des travaux",
+  "variantes": [
+   "échéancier paiement construction maison (10-100/mois)",
+   "paiement artisan (10-100)",
+   "comment payer un artisan (10-100)",
+   "échéancier paiement travaux rénovation (suggestion Google)"
+  ],
+  "intention": "Un particulier à qui un artisan demande un paiement et qui ne sait pas s'il est dû.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Mesure Google Ads du 1er janv. 2027 : la forme exacte n'a pas de volume, les voisines font 10 à 100. La Search Console montre déjà des affichages sur « paiement artisan » et « comment payer un artisan » (au-delà de la 90e place)."
+ },
+ "fonctionnalites/journal-de-chantier": {
+  "requete": "journal de chantier",
+  "variantes": [
+   "photos chantier",
+   "preuve travaux",
+   "suivi de chantier photo"
+  ],
+  "intention": "Un particulier qui veut garder la trace de ce qui est fait.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). « journal de chantier » : 10 à 100 recherches/mois, en partie tapées par des professionnels. Page qui convainc d'abord."
+ },
+ "fonctionnalites/espace-artisan": {
+  "requete": "espace artisan",
+  "variantes": [
+   "lien artisan",
+   "facture artisan"
+  ],
+  "intention": "Un particulier qui se demande comment l'artisan entre dans le suivi.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume mesuré : page qui convainc, pas qui attire."
+ },
+ "fonctionnalites/reception-de-chantier": {
+  "requete": "réception de chantier",
+  "variantes": [
+   "réception de chantier sur téléphone",
+   "PV de réception signé",
+   "réserves"
+  ],
+  "intention": "Un particulier en fin de chantier qui cherche comment faire la réception avec l'appli.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). « réception de chantier » : 100 à 1 000/mois. Le guide « réception des travaux » porte l'explication ; cette page porte l'usage de l'appli, d'où « sur téléphone » dans le titre et le H1. À surveiller : si les deux pages se gênent dans la Search Console, celle-ci cède."
+ },
+ "fonctionnalites/dossier-de-chantier": {
+  "requete": "dossier de chantier",
+  "variantes": [
+   "documents travaux à garder",
+   "factures travaux"
+  ],
+  "intention": "Un particulier qui veut retrouver ses papiers de travaux.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume mesuré. « carnet d'information du logement » (1 000 à 10 000/mois) a été écarté : le PDF de l'appli n'est pas le carnet prévu par la loi, et le sujet relève de Conformité Travaux."
+ },
+ "fonctionnalites/questions-a-fernand": {
+  "requete": "questions à Fernand",
+  "variantes": [
+   "assistant de chantier",
+   "défaut chantier photo"
+  ],
+  "intention": "Un particulier déjà sur le site qui veut savoir à qui demander quand il a un doute.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume : page qui convainc."
+ },
+ "pour": {
+  "requete": "suivi de chantier pour quels travaux",
+  "variantes": [
+   "rénovation",
+   "extension",
+   "construction"
+  ],
+  "intention": "Page sommaire des trois profils.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume : distribue vers les trois pages."
+ },
+ "pour/renovation-maison": {
+  "requete": "suivi de travaux de rénovation",
+  "variantes": [
+   "suivi travaux maison (10-100/mois)",
+   "comment suivre un chantier (10-100)"
+  ],
+  "intention": "Un particulier qui rénove avec deux à cinq artisans, sans maître d'œuvre.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Google montre des sites publics et des guides : la page sert d'abord à convaincre le visiteur déjà arrivé."
+ },
+ "pour/extension-maison": {
+  "requete": "suivi de chantier d'une extension de maison",
+  "variantes": [
+   "construire une extension (10-100/mois)",
+   "extension maison"
+  ],
+  "intention": "Un particulier qui agrandit ou rénove toute la maison, de 50 000 à 150 000 €.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). « extension maison étapes » n'a pas de volume, « extension maison » (10 000+) est tenu par les prix et les constructeurs. Page qui convainc."
+ },
+ "pour/construction-maison-sans-constructeur": {
+  "requete": "suivi de chantier d'une maison sans constructeur",
+  "variantes": [
+   "suivi chantier construction maison (10-100/mois)",
+   "suivre la construction de sa maison (10-100)"
+  ],
+  "intention": "Le particulier qui construit en lots séparés : la cible prioritaire retenue le 1er janv. 2027.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Ne vise pas « construire sa maison sans constructeur », déjà porté par le guide (18e place, 3 clics) : le H1 parle du suivi de chantier."
+ },
+ "comparatif": {
+  "requete": "comparatifs travaux",
+  "variantes": [
+   "application suivi de chantier comparatif",
+   "courtier ou maître d'œuvre"
+  ],
+  "intention": "Sommaire des comparatifs.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume : distribue vers les comparatifs."
+ },
+ "comparatif/gerermonchantier-verifiermondevis-avis": {
+  "requete": "GérerMonChantier avis",
+  "variantes": [
+   "VerifierMonDevis avis",
+   "gerermonchantier prix",
+   "application suivi budget travaux (10-100/mois)"
+  ],
+  "intention": "Un particulier qui a vu GérerMonChantier ou VerifierMonDevis et compare avant de choisir.",
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Concurrent le plus sérieux, relevé le 1er janv. 2027 : un seul éditeur, deux outils, 199 pages, 1er sur « vérifier devis travaux ». Volume de marque non mesurable ; la page sert à convaincre celui qui compare. Prix relevés dans leurs conditions de vente."
+ },
+ "_concurrents": {
+  "releve": "2027-01-01",
+  "note": "Relevé complet : PDF « Travaux Sans Piège - Référencement - Étude concurrence ». À refaire tous les trois mois.",
+  "liste": [
+   {
+    "nom": "Chantiers Facile",
+    "site": "chantiers-facile.fr",
+    "cible": "particuliers et artisans",
+    "vend": "tâches et liste de courses par IA, normes, budget",
+    "prix": "gratuit jusqu'à 3 chantiers, 4,99 €/mois"
+   },
+   {
+    "nom": "DomuTrack",
+    "site": "domutrack.fr",
+    "cible": "particuliers, construction ou rénovation",
+    "vend": "suivi du budget, devis et factures par lot",
+    "prix": "gratuit",
+    "preuves": "+400 projets"
+   },
+   {
+    "nom": "Briquette",
+    "site": "briquette.fr",
+    "cible": "particuliers qui rénovent",
+    "vend": "budget, tâches, photos par pièce",
+    "prix": "gratuit pour 1 projet"
+   },
+   {
+    "nom": "BuildIQ",
+    "site": "mybuildiq.com/fr",
+    "cible": "particulier qui fait construire",
+    "vend": "budget, documents, étapes, IA, calculateur",
+    "prix": "non affiché"
+   },
+   {
+    "nom": "GérerMonChantier",
+    "site": "gerermonchantier.fr",
+    "cible": "particuliers en rénovation",
+    "vend": "planning, budget, vérification de devis",
+    "prix": "12 €/mois par chantier"
+   },
+   {
+    "nom": "Advease",
+    "site": "advease.fr",
+    "cible": "pros et particuliers",
+    "vend": "pilotage de chantier à plusieurs",
+    "prix": "non affiché, pas sorti"
+   },
+   {
+    "nom": "mon-chantier.fr",
+    "site": "mon-chantier.fr",
+    "cible": "artisans et maîtres d'œuvre d'abord",
+    "vend": "espace client par chantier",
+    "prix": "gratuit pour le particulier"
+   },
+   {
+    "nom": "Murmur",
+    "site": "murmurapp.fr",
+    "cible": "ceux qui font les travaux eux-mêmes",
+    "vend": "chiffrage, matériaux, guides de pose",
+    "prix": "compte gratuit"
+   },
+   {
+    "nom": "Construires.fr",
+    "site": "construires.fr",
+    "cible": "particuliers avant signature",
+    "vend": "analyse d'un devis par un professionnel",
+    "prix": "à partir de 390 € TTC par devis"
+   },
+   {
+    "nom": "VerifierMonDevis et GérerMonChantier (même éditeur)",
+    "site": "verifiermondevis.fr, gerermonchantier.fr",
+    "cible": "particuliers avant signature, puis pendant le chantier",
+    "vend": "analyse du prix d'un devis (947 références), entreprise vérifiée dans les registres, planning, messages, budget",
+    "prix": "10 analyses gratuites puis 4,99 €/mois ; suivi 12 €/mois ou 120 €/an",
+    "preuves": "Trustpilot 4,7/5 affiché, 791 devis analysés annoncés, 199 pages"
+   }
+  ],
+  "requetes_a_ajouter": [
+   "application suivi budget travaux",
+   "application suivi rénovation"
+  ],
+  "autres_analyse_de_devis": [
+   "meilleurdevis.fr",
+   "quotable.fr",
+   "ilovedevis.com",
+   "deviscan.fr",
+   "krno.fr",
+   "Travaux Rocket",
+   "Travaux Ninja"
+  ],
+  "portes_d_entree": [
+   "construiresamaison.com (« 5 applications pour gérer votre projet de maison ») : y figurer"
+  ]
+ }
 }

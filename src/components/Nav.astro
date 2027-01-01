@@ -1,28 +1,46 @@
 ---
 import { L } from '../lib/links';
+import { menuFonctions, menuProfils, menuGuides } from '../data/menu.mjs';
 const here = Astro.url.pathname;
+const APP = 'https://app.travauxsanspiege.fr/';
 ---
 <nav class="nav" aria-label="Principale"><div class="wrap">
-  <a class="logo" href={L('/', here)} aria-label="Travaux Sans Piège — accueil"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" stroke="#D95F2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10.5V20h12v-9.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="m9.5 15 2 2 3.5-4" stroke="#D95F2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Travaux <span style="color:#D95F2B">Sans Piège</span></span></a>
+  <a class="logo" href={L('/', here)} aria-label="Travaux Sans Piège — accueil"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5" stroke="#D95F2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10.5V20h12v-9.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="m9.5 15 2 2 3.5-4" stroke="#D95F2B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Travaux Sans Piège</a>
   <ul>
     <li><a href={L('/verifier-un-devis/', here)}>Vérifier un devis</a></li>
-    <li><a href={L('/comment-ca-marche/', here)}>Comment ça marche</a></li>
-    <li><a href={L('/guides/', here)}>Guides</a></li>
+    <li class="dd"><button type="button" aria-expanded="false" aria-controls="dd-fn">Fonctionnalités <span aria-hidden="true">▾</span></button>
+      <div class="pan" id="dd-fn">{menuFonctions.map(([n, h]) => <a href={L(h, here)}>{n}</a>)}</div></li>
+    <li class="dd"><button type="button" aria-expanded="false" aria-controls="dd-qui">Pour qui <span aria-hidden="true">▾</span></button>
+      <div class="pan" id="dd-qui">{menuProfils.map(([n, h]) => <a href={L(h, here)}>{n}</a>)}</div></li>
+    <li class="dd wide"><button type="button" aria-expanded="false" aria-controls="dd-guides">Guides <span aria-hidden="true">▾</span></button>
+      <div class="pan mega" id="dd-guides">{menuGuides.map(([t, l]) => <div><b>{t}</b>{l.map(([n, h]) => <a href={L(h, here)}>{n}</a>)}</div>)}</div></li>
     <li><a href={L('/tarif/', here)}>Tarif</a></li>
-    <li><a href={L('/questions/', here)}>Questions</a></li>
   </ul>
-  <a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/" style="padding:11px 18px;font-size:14.5px">Commencer mon suivi</a>
+  <a class="btn p" data-mesure="vers-appli" href={APP} style="padding:11px 18px;font-size:14.5px">Commencer mon suivi</a>
   <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mob"><span></span><span></span><span></span></button>
 </div>
 <div class="mob" id="mob" hidden>
-  <a href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a>
+  <a href={APP}>Commencer mon suivi</a>
   <a href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a>
-  <a href={L('/comment-ca-marche/', here)}>Comment ça marche</a>
-  <a href={L('/guides/', here)}>Guides</a>
+  <button type="button" class="acc" aria-expanded="false">Fonctionnalités</button><div class="sous" hidden>{menuFonctions.map(([n, h]) => <a href={L(h, here)}>{n}</a>)}</div>
+  <button type="button" class="acc" aria-expanded="false">Pour qui</button><div class="sous" hidden>{menuProfils.map(([n, h]) => <a href={L(h, here)}>{n}</a>)}</div>
+  {menuGuides.map(([t, l]) => <><button type="button" class="acc" aria-expanded="false">{t === 'Comparer et modèles' ? t : 'Guides : ' + t.toLowerCase()}</button><div class="sous" hidden>{l.map(([n, h]) => <a href={L(h, here)}>{n}</a>)}</div></>)}
   <a href={L('/tarif/', here)}>Tarif</a>
-  <a href={L('/questions/', here)}>Questions</a>
 </div></nav>
-<script>
-  const b = document.querySelector('.burger') as HTMLButtonElement | null; const m = document.getElementById('mob');
-  b?.addEventListener('click', () => { const open = m!.hidden; m!.hidden = !open; b.setAttribute('aria-expanded', String(open)); });
+<script is:inline>
+  (function () {
+    var b = document.querySelector('.burger'), m = document.getElementById('mob');
+    if (b && m) {
+      b.addEventListener('click', function () { var open = m.hidden; m.hidden = !open; b.setAttribute('aria-expanded', String(open)); });
+      [].forEach.call(m.querySelectorAll('.acc'), function (a) { a.addEventListener('click', function () { var s = a.nextElementSibling, o = s.hidden; s.hidden = !o; a.setAttribute('aria-expanded', String(o)); }); });
+    }
+    var dds = [].slice.call(document.querySelectorAll('.nav .dd'));
+    function fermer(sauf) { dds.forEach(function (d) { if (d !== sauf) { d.classList.remove('open'); d.querySelector('button').setAttribute('aria-expanded', 'false'); } }); }
+    dds.forEach(function (d) {
+      var bt = d.querySelector('button');
+      bt.addEventListener('click', function (e) { e.stopPropagation(); var o = !d.classList.contains('open'); fermer(d); d.classList.toggle('open', o); bt.setAttribute('aria-expanded', String(o)); });
+    });
+    document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('.nav .dd')) fermer(null); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { var o = document.querySelector('.nav .dd.open button'); fermer(null); if (o) o.focus(); } });
+  })();
 </script>

@@ -1,0 +1,746 @@
+[
+ {
+  "slug": "echeancier-paiement-travaux",
+  "nom": "Échéancier de paiement",
+  "etiquette": "Ne plus payer en avance sur le chantier",
+  "resume": "Acompte, part de chaque étape, solde après réception : vous savez ce qui est dû, et ce qui ne l'est pas encore.",
+  "title": "Échéancier de paiement des travaux : payer étape par étape",
+  "h1": "Échéancier de paiement des travaux",
+  "description": "Échéancier de paiement des travaux : l'acompte, la part de chaque étape et le solde après réception. L'appli vous dit si la somme demandée est due.",
+  "sub": "Vous savez à tout moment combien vous devez, et pour quoi. Quand l'artisan demande un paiement, vous voyez tout de suite s'il correspond à une étape finie ou si vous payez d'avance.",
+  "gain": "Vous ne versez plus d'argent <strong>en avance sur les travaux</strong>. L'échéancier reprend ce qui est écrit sur le devis signé et répartit le prix : un acompte, une part à la fin de chaque étape, un solde gardé jusqu'à la réception. Une demande de paiement qui dépasse ce qui est fait s'affiche en clair.",
+  "apercu": {
+   "titre": "Salle de bains · plombier · 8 400 €",
+   "lignes": [
+    [
+     "Acompte à la commande",
+     "30 % du devis, versé à la signature",
+     "Payé",
+     "ok"
+    ],
+    [
+     "Réseaux posés, avant fermeture",
+     "Essai sous pression fait devant vous",
+     "Vérifié, à payer",
+     "ac"
+    ],
+    [
+     "Appareils posés",
+     "Étape en cours : rien n'est dû pour l'instant",
+     "Pas encore dû",
+     "mute"
+    ],
+    [
+     "Solde après réception",
+     "5 % gardés jusqu'à la levée des réserves",
+     "Retenu",
+     "warn"
+    ]
+   ]
+  },
+  "etapesH": "Comment fonctionne l'échéancier de paiement ?",
+  "etapes": [
+   [
+    "Vous reprenez le devis signé",
+    "Le montant, l'acompte prévu et le solde. Si le devis a été vérifié avec l'outil gratuit, l'échéancier est prérempli."
+   ],
+   [
+    "Le prix est réparti sur les étapes",
+    "Les étapes sont proposées selon le métier de l'artisan. Vous pouvez changer la part de chacune, tant que le total fait 100 %."
+   ],
+   [
+    "L'artisan demande un paiement",
+    "Vous saisissez la somme. L'appli la compare à ce qui est fini et vérifié, et vous dit si elle est due."
+   ],
+   [
+    "Vous notez le paiement",
+    "Date, montant, moyen de paiement. La trace est gardée dans le dossier du chantier."
+   ]
+  ],
+  "vuesH": "Ce que vous voyez dans l'échéancier",
+  "vues": [
+   [
+    "Ce qui est dû aujourd'hui",
+    "Le montant des étapes finies et vérifiées, moins ce que vous avez déjà versé. Si rien n'est dû, c'est écrit."
+   ],
+   [
+    "Une alerte quand on vous demande trop",
+    "« C'est plus que ce que prévoit le devis à ce stade » : vous le savez avant de faire le virement, pas après."
+   ],
+   [
+    "Un acompte trop élevé signalé",
+    "Au-delà de 30 % à la commande, l'appli vous prévient que vous payez en avance sur les travaux."
+   ]
+  ],
+  "appel": [
+   "Un artisan vient de vous demander un paiement ?",
+   "Entrez la somme : vous saurez en une minute si elle correspond à ce qui est fait."
+  ],
+  "limites": [
+   "Elle n'effectue aucun paiement : vous payez l'artisan vous-même, l'appli garde la trace.",
+   "Elle ne juge pas si le prix du devis est cher ou non.",
+   "Elle ne remplace pas un avenant écrit : si le montant change en cours de chantier, il doit être signé avant d'être fait."
+  ],
+  "lies": [
+   [
+    "/guides/avant-de-payer-un-artisan/",
+    "Que vérifier avant de payer un artisan"
+   ],
+   [
+    "/guides/acompte-artisan/",
+    "Acompte travaux : combien verser à la signature"
+   ],
+   [
+    "/guides/retenue-de-garantie-travaux/",
+    "Retenue de garantie de 5 % : comment ça marche"
+   ]
+  ],
+  "faqTitre": "Questions sur l'échéancier de paiement des travaux",
+  "faq": [
+   [
+    "Comment se passe le paiement d'un chantier ?",
+    "En plusieurs fois : un acompte à la commande, puis un paiement à la fin de chaque étape, et un solde après la réception. L'échéancier doit être écrit sur le devis ou le contrat avant la signature."
+   ],
+   [
+    "Est-il possible de payer un artisan avant la fin des travaux ?",
+    "Oui, par étapes. Ce qu'il faut éviter, c'est de payer une étape qui n'est pas finie : vous perdez alors le seul moyen de pression que vous avez pour qu'elle soit terminée correctement."
+   ],
+   [
+    "Quel acompte donner à un artisan ?",
+    "L'usage est de 30 % à la commande. Aucun texte général ne fixe de plafond pour des travaux chez un particulier, mais un acompte de 50 % vous fait payer en avance : l'appli le signale."
+   ],
+   [
+    "Quand payer les 5 % restants ?",
+    "À la levée des réserves notées à la réception, ou au plus tard un an après la réception. Cette retenue de garantie doit être prévue au contrat."
+   ],
+   [
+    "Que faire si l'artisan demande plus que prévu ?",
+    "Demandez par écrit à quoi correspond la somme. Si ce sont des travaux en plus, il faut un avenant signé avec son prix avant qu'ils soient faits. Sinon, vous payez ce que prévoit le devis pour l'étape finie."
+   ],
+   [
+    "L'application paie-t-elle l'artisan à ma place ?",
+    "Non. Vous faites vos virements vous-même. L'appli vous dit ce qui est dû et garde la date et le montant de chaque paiement."
+   ]
+  ]
+ },
+ {
+  "slug": "journal-de-chantier",
+  "nom": "Journal de chantier et photos datées",
+  "etiquette": "Garder la preuve de ce qui a été fait et dit",
+  "resume": "Chaque photo et chaque note sont datées et rattachées à une étape. Rien ne s'efface : c'est ce qui en fait une preuve.",
+  "title": "Journal de chantier : photos datées et notes qui font preuve",
+  "h1": "Journal de chantier du particulier",
+  "description": "Journal de chantier pour un particulier : photos datées par étape, notes dictées, paiements. Rien ne s'efface, et tout sort en PDF si un litige arrive.",
+  "sub": "Le jour où un défaut apparaît, vous avez la photo de ce qui est derrière la cloison, la date, et ce que l'artisan avait promis. Vous n'avez rien à reconstituer de mémoire.",
+  "gain": "Vous gardez <strong>la preuve de ce qui a été fait</strong>, sans y penser. À chaque étape, l'appli vous demande de photographier ce qui va disparaître sous une chape, un doublage ou un carrelage. Les photos et les notes sont datées, et une fois enregistrées elles ne se modifient plus.",
+  "apercu": {
+   "titre": "Journal · extension de 28 m²",
+   "lignes": [
+    [
+     "12 mars · Maçon",
+     "Ferraillage des fondations, 6 photos avant coulage",
+     "Photos datées",
+     "ok"
+    ],
+    [
+     "19 mars · Note dictée",
+     "« Le maçon s'engage à reprendre le seuil avant vendredi »",
+     "Note gardée",
+     "ac"
+    ],
+    [
+     "2 avril · Plombier",
+     "Réseaux posés : défaut signalé sur une évacuation",
+     "Défaut ouvert",
+     "warn"
+    ],
+    [
+     "4 avril · Paiement",
+     "Maçon, étape 2 : 6 200 € par virement",
+     "Noté",
+     "mute"
+    ]
+   ]
+  },
+  "etapesH": "Comment tenir un journal de chantier ?",
+  "etapes": [
+   [
+    "Vous photographiez à chaque étape",
+    "L'appli vous dit quoi prendre en photo avant que ce soit recouvert. Chaque photo est datée et rangée dans l'étape."
+   ],
+   [
+    "Vous notez ce qui se dit",
+    "Une promesse, un retard annoncé, un défaut constaté. Vous pouvez dicter la note au lieu de l'écrire."
+   ],
+   [
+    "Les paiements et les défauts s'y ajoutent",
+    "Sans nouvelle saisie : ce que vous faites dans le suivi apparaît au journal, à sa date."
+   ],
+   [
+    "Vous sortez le tout en PDF",
+    "Un seul fichier, dans l'ordre des dates, à montrer à un expert, à votre assureur ou à un conciliateur."
+   ]
+  ],
+  "vuesH": "Ce que vous voyez dans le journal",
+  "vues": [
+   [
+    "Le fil du chantier, jour après jour",
+    "Photos, notes, paiements, défauts, réponses de Fernand : tout est au même endroit, du plus récent au plus ancien."
+   ],
+   [
+    "Ce qui est derrière les murs",
+    "Les réseaux, le ferraillage, l'isolant : ce que vous ne reverrez plus une fois le chantier fini."
+   ],
+   [
+    "Une trace qui ne bouge pas",
+    "Une photo ne se supprime pas, une note ne se réécrit pas. On peut seulement les masquer, et le journal le mentionne."
+   ]
+  ],
+  "appel": [
+   "Le chantier commence bientôt ?",
+   "Le journal vaut surtout par ses premières photos : celles qu'on ne pourra plus refaire."
+  ],
+  "limites": [
+   "Il ne remplace pas un constat de commissaire de justice quand un litige est déjà engagé.",
+   "Il ne juge pas la qualité d'un ouvrage à votre place : une photo peut tromper.",
+   "Il ne supprime rien : une photo prise par erreur se masque, elle ne s'efface pas."
+  ],
+  "lies": [
+   [
+    "/guides/suivre-son-chantier-seul/",
+    "Suivre son chantier seul : la méthode semaine par semaine"
+   ],
+   [
+    "/guides/malfacon-travaux-que-faire/",
+    "Malfaçon de travaux : que faire, dans quel ordre"
+   ],
+   [
+    "/fonctionnalites/dossier-de-chantier/",
+    "Le dossier du chantier en PDF"
+   ]
+  ],
+  "faqTitre": "Questions sur le journal de chantier",
+  "faq": [
+   [
+    "Comment suivre l'avancement des travaux ?",
+    "En passant sur le chantier à la fin de chaque étape, avec la liste de ce qui doit être fini, et en gardant une photo datée de ce que vous constatez. Le journal met ces traces dans l'ordre."
+   ],
+   [
+    "Un journal de chantier est-il obligatoire pour un particulier ?",
+    "Non. Aucun texte ne l'impose à un particulier qui fait faire des travaux. Il sert à prouver ce qui s'est passé si un désaccord survient."
+   ],
+   [
+    "Une photo prise avec un téléphone fait-elle preuve ?",
+    "Elle compte comme un élément de preuve parmi d'autres, que le juge apprécie. Une photo datée, prise au fil du chantier et rangée avec les autres, pèse plus qu'une image isolée sortie après coup."
+   ],
+   [
+    "Que faut-il photographier pendant des travaux ?",
+    "Tout ce qui va être recouvert : réseaux d'eau et d'électricité avant fermeture des cloisons, ferraillage avant coulage, isolant avant doublage, étanchéité avant carrelage."
+   ],
+   [
+    "Peut-on modifier une note après coup ?",
+    "Non. Une note enregistrée ne se modifie plus. Vous pouvez en ajouter une nouvelle pour corriger ou compléter."
+   ],
+   [
+    "Combien de photos peut-on garder ?",
+    "Jusqu'à 30 photos par étape."
+   ]
+  ]
+ },
+ {
+  "slug": "espace-artisan",
+  "nom": "Espace artisan",
+  "etiquette": "Travailler avec l'artisan, pas contre lui",
+  "resume": "L'artisan signale la fin d'une étape et dépose sa facture par un simple lien. Il ne valide rien : c'est vous qui vérifiez.",
+  "title": "Espace artisan : il signale l'étape finie, vous vérifiez",
+  "h1": "Espace artisan du suivi de chantier",
+  "description": "Espace artisan du suivi de chantier : par un lien, sans compte, l'artisan signale une étape finie et dépose sa facture. Vous vérifiez avant de payer.",
+  "sub": "Vous n'avez plus à courir après les factures ni à deviner où en est le lot. L'artisan vous prévient quand une étape est finie, et il sait d'avance ce que vous allez vérifier.",
+  "gain": "Vous gagnez <strong>des échanges clairs avec l'artisan</strong>. Il reçoit un lien, sans compte ni application à installer. Il y voit son lot, les points que vous vérifierez, et il signale la fin d'une étape ou dépose sa facture. Vous êtes prévenu, vous passez vérifier, puis vous payez.",
+  "apercu": {
+   "titre": "Ce que voit l'électricien par son lien",
+   "lignes": [
+    [
+     "Votre lot",
+     "Électricité · rénovation complète",
+     "Lien actif",
+     "ok"
+    ],
+    [
+     "Ce que votre client vérifiera",
+     "Gaines posées, avant fermeture des cloisons",
+     "3 points",
+     "mute"
+    ],
+    [
+     "Signaler une étape finie",
+     "Le client reçoit un message et passe vérifier",
+     "À faire",
+     "ac"
+    ],
+    [
+     "À reprendre, signalé par votre client",
+     "Une prise sans terre dans la cuisine",
+     "1 défaut",
+     "warn"
+    ]
+   ]
+  },
+  "etapesH": "Comment fonctionne l'espace artisan ?",
+  "etapes": [
+   [
+    "Vous créez le lien",
+    "Un lien par artisan, depuis son lot. Il ne s'affiche qu'au moment où il est créé."
+   ],
+   [
+    "Vous le lui envoyez",
+    "Par SMS ou par e-mail, comme vous voulez. Il l'ouvre sur son téléphone."
+   ],
+   [
+    "Il signale et dépose",
+    "Fin d'une étape, facture. Il voit aussi les défauts que vous lui demandez de reprendre."
+   ],
+   [
+    "Vous vérifiez, puis vous payez",
+    "Rien n'est validé par l'artisan. L'étape ne passe « vérifiée » que lorsque vous l'avez contrôlée sur place."
+   ]
+  ],
+  "vuesH": "Ce que vous voyez de votre côté",
+  "vues": [
+   [
+    "L'étape annoncée comme finie",
+    "Avec la liste de ce que vous devez contrôler avant de payer."
+   ],
+   [
+    "La facture, rangée au bon endroit",
+    "Déposée par l'artisan, rattachée à son lot, sans que vous ayez à la classer."
+   ],
+   [
+    "Un lien que vous pouvez couper",
+    "À tout moment. L'artisan ne voit que son lot, jamais ceux des autres ni vos paiements aux autres."
+   ]
+  ],
+  "appel": [
+   "Vos artisans sont déjà choisis ?",
+   "Ajoutez-les au chantier : chacun reçoit son lien, avec ce que vous vérifierez à chaque étape."
+  ],
+  "limites": [
+   "L'artisan ne valide aucune étape et ne déclenche aucun paiement.",
+   "Ce n'est pas une messagerie : les échanges courants restent par téléphone ou par écrit, et vous notez l'essentiel au journal.",
+   "L'appli ne contacte pas l'assureur de l'artisan et ne trouve pas d'artisan pour vous."
+  ],
+  "lies": [
+   [
+    "/guides/avant-de-payer-un-artisan/",
+    "Que vérifier avant de payer un artisan"
+   ],
+   [
+    "/guides/travaux-supplementaires-sans-devis/",
+    "Travaux supplémentaires sans devis : faut-il payer ?"
+   ],
+   [
+    "/fonctionnalites/echeancier-paiement-travaux/",
+    "L'échéancier de paiement des travaux"
+   ]
+  ],
+  "faqTitre": "Questions sur l'espace artisan",
+  "faq": [
+   [
+    "L'artisan doit-il créer un compte ?",
+    "Non. Il ouvre le lien que vous lui envoyez, sur son téléphone ou son ordinateur. Il n'a rien à installer."
+   ],
+   [
+    "Que voit l'artisan de mon chantier ?",
+    "Son lot, ses étapes, les points que vous vérifierez et les défauts que vous lui avez signalés. Il ne voit ni les autres artisans ni ce que vous leur payez."
+   ],
+   [
+    "Et si l'artisan refuse d'utiliser le lien ?",
+    "Le suivi fonctionne sans lui. Vous notez vous-même qu'il annonce une étape finie et vous rangez sa facture."
+   ],
+   [
+    "Puis-je retirer l'accès à un artisan ?",
+    "Oui. Vous coupez le lien quand vous voulez ; vous pouvez en créer un nouveau s'il l'a perdu."
+   ],
+   [
+    "L'artisan peut-il dire qu'une étape est validée ?",
+    "Non. Il la signale comme finie. Elle n'est vérifiée que lorsque vous avez contrôlé sur place les points essentiels."
+   ],
+   [
+    "Mon conjoint peut-il suivre le chantier aussi ?",
+    "Oui. Vous pouvez inviter une autre personne à suivre le chantier, sans supplément."
+   ]
+  ]
+ },
+ {
+  "slug": "reception-de-chantier",
+  "nom": "Réception et réserves",
+  "etiquette": "Ne rien oublier le jour où tout se joue",
+  "resume": "Le tour pièce par pièce, les réserves avec leur photo, le procès-verbal signé à l'écran ou imprimé, et la date de reprise suivie.",
+  "title": "Réception de chantier sur téléphone : réserves et PV signé",
+  "h1": "Réception de chantier sur téléphone",
+  "description": "Réception de chantier sur téléphone : le tour pièce par pièce, chaque réserve avec sa photo, le procès-verbal signé sur place et la date de reprise suivie.",
+  "sub": "Vous arrivez à la réception avec la liste, vous repartez avec un procès-verbal signé et des réserves écrites. Le solde ne part qu'une fois les défauts repris.",
+  "gain": "Vous ne signez plus <strong>une réception sans réserve par oubli</strong>. L'appli vous guide pièce par pièce, note chaque défaut avec sa photo et prépare le procès-verbal. La date de reprise convenue est suivie, et le solde reste retenu tant que les réserves ne sont pas levées.",
+  "apercu": {
+   "titre": "Réception · lot carrelage",
+   "lignes": [
+    [
+     "Le tour, pièce par pièce",
+     "Salle de bains, WC, cuisine",
+     "3 pièces vues",
+     "ok"
+    ],
+    [
+     "Réserve n° 1",
+     "Carreau fendu derrière la porte de la salle de bains",
+     "Photo jointe",
+     "warn"
+    ],
+    [
+     "Réserve n° 2",
+     "Joint manquant le long de la baignoire",
+     "Photo jointe",
+     "warn"
+    ],
+    [
+     "Reprise convenue",
+     "Avant le 14 juin · solde de 5 % retenu",
+     "À suivre",
+     "ac"
+    ]
+   ]
+  },
+  "etapesH": "Comment se passe la réception de chantier avec l'application ?",
+  "etapes": [
+   [
+    "Vous faites le tour avec l'entreprise",
+    "Pièce par pièce, en plein jour. Les défauts signalés pendant le chantier et pas encore repris sont rappelés."
+   ],
+   [
+    "Vous notez chaque défaut",
+    "L'endroit, le défaut, une photo. Pas d'appréciation générale : des faits."
+   ],
+   [
+    "Vous décidez",
+    "Réception sans réserve, avec réserves, ou refus. On ne réceptionne pas des travaux inachevés."
+   ],
+   [
+    "Vous signez le procès-verbal",
+    "À l'écran avec l'entreprise, ou imprimé en deux exemplaires et signé à la main."
+   ]
+  ],
+  "vuesH": "Ce que vous voyez après la réception",
+  "vues": [
+   [
+    "La date de reprise, suivie",
+    "Si elle est dépassée, l'appli vous le dit et vous indique quoi écrire à l'entreprise."
+   ],
+   [
+    "Le solde encore retenu",
+    "Il ne se libère qu'à la levée des réserves, ou au plus tard un an après la réception."
+   ],
+   [
+    "Les dates de fin de garantie",
+    "Un an pour le parfait achèvement, deux ans pour le bon fonctionnement, dix ans pour la décennale, comptés depuis la réception."
+   ]
+  ],
+  "appel": [
+   "La fin du chantier approche ?",
+   "Préparez la réception avant le jour J : c'est elle qui fait partir les garanties."
+  ],
+  "limites": [
+   "Elle ne remplace pas un expert : pour un défaut de structure, de gaz ou d'électricité, faites venir un professionnel.",
+   "Elle ne convoque pas l'entreprise à votre place.",
+   "Elle est faite pour des travaux confiés par devis, pas pour la livraison d'une maison par un constructeur."
+  ],
+  "lies": [
+   [
+    "/guides/reception-travaux/",
+    "Réception des travaux : comment faire, réserves et retenue de 5 %"
+   ],
+   [
+    "/modele-pv-reception-travaux/",
+    "Modèle de PV de réception de travaux (PDF gratuit)"
+   ],
+   [
+    "/guides/retenue-de-garantie-travaux/",
+    "Retenue de garantie de 5 %"
+   ]
+  ],
+  "faqTitre": "Questions sur la réception de chantier",
+  "faq": [
+   [
+    "C'est quoi une levée de réserves ?",
+    "C'est le moment où l'entreprise a repris les défauts notés à la réception, et où vous le constatez par écrit. C'est elle qui libère la retenue de garantie."
+   ],
+   [
+    "Quel est le délai pour lever les réserves ?",
+    "Celui que vous fixez avec l'entreprise sur le procès-verbal. À défaut, l'entreprise doit reprendre les défauts signalés pendant l'année de parfait achèvement qui suit la réception."
+   ],
+   [
+    "Qui doit signer le procès-verbal de réception ?",
+    "Vous, et l'entreprise. Un procès-verbal par entreprise, en deux exemplaires."
+   ],
+   [
+    "Peut-on refuser de signer la réception ?",
+    "Oui. Si les travaux ne sont pas finis ou si un défaut empêche d'utiliser l'ouvrage, vous pouvez refuser et fixer une nouvelle date."
+   ],
+   [
+    "Faut-il payer le solde le jour de la réception ?",
+    "Non, pas avant d'avoir signé le procès-verbal. S'il y a des réserves et qu'une retenue est prévue au contrat, le solde attend qu'elles soient levées."
+   ],
+   [
+    "Le procès-verbal signé à l'écran est-il valable ?",
+    "Il constate l'accord des deux parties à une date donnée. Si vous préférez, imprimez-le en deux exemplaires et signez à la main : l'appli le prévoit."
+   ]
+  ]
+ },
+ {
+  "slug": "dossier-de-chantier",
+  "nom": "Dossier du chantier en PDF",
+  "etiquette": "Tout le chantier dans un seul fichier",
+  "resume": "Devis, attestations, factures, photos, paiements, procès-verbaux : un PDF à montrer à un expert, un assureur ou un acheteur.",
+  "title": "Dossier de chantier : devis, photos et paiements en un PDF",
+  "h1": "Dossier de chantier en PDF",
+  "description": "Dossier de chantier en PDF : devis, attestations décennales, factures, photos datées et paiements réunis, à montrer à un expert ou à un acheteur.",
+  "sub": "Dans dix ans, quand un acheteur ou un assureur vous demandera qui a fait quoi, vous aurez la réponse dans un fichier. Vous n'aurez pas à fouiller des cartons.",
+  "gain": "Vous avez <strong>tous les papiers du chantier au même endroit</strong>, rangés sans effort. Chaque document est rattaché à son artisan. Le dossier sort en PDF à tout moment : il sert de preuve pendant les travaux, puis de mémoire du logement une fois tous les lots réceptionnés.",
+  "apercu": {
+   "titre": "Dossier · rénovation de la maison",
+   "lignes": [
+    [
+     "Entreprises",
+     "4 artisans, avec leur devis et leur attestation décennale",
+     "Complet",
+     "ok"
+    ],
+    [
+     "Factures et paiements",
+     "11 paiements notés, 38 600 €",
+     "À jour",
+     "ok"
+    ],
+    [
+     "Photos datées",
+     "96 photos, classées par étape",
+     "Gardées",
+     "ac"
+    ],
+    [
+     "Réceptions",
+     "3 lots sur 4 réceptionnés",
+     "1 en attente",
+     "warn"
+    ]
+   ]
+  },
+  "etapesH": "Comment se constitue le dossier de chantier ?",
+  "etapes": [
+   [
+    "Vous ajoutez les documents au fil de l'eau",
+    "Devis, attestation d'assurance, facture : en photo ou en PDF, depuis le téléphone."
+   ],
+   [
+    "L'appli les range",
+    "Par artisan et par type. Les factures déposées par l'artisan arrivent directement dans son lot."
+   ],
+   [
+    "Les photos et les paiements s'y joignent",
+    "Sans nouvelle saisie : ce sont ceux du suivi."
+   ],
+   [
+    "Vous téléchargez le PDF",
+    "Ou vous le partagez depuis le téléphone. Il est préparé sur votre appareil."
+   ]
+  ],
+  "vuesH": "Ce que contient le dossier",
+  "vues": [
+   [
+    "Qui a fait quoi",
+    "Chaque entreprise, ses coordonnées, son assurance décennale, les travaux confiés."
+   ],
+   [
+    "Ce qui a été payé, et quand",
+    "La liste des paiements par artisan, avec les dates."
+   ],
+   [
+    "Les garanties et leurs dates",
+    "Une fois tous les lots réceptionnés, le dossier devient la mémoire du logement : entreprises, documents, dates de fin de garantie."
+   ]
+  ],
+  "appel": [
+   "Des papiers déjà éparpillés ?",
+   "Commencez par les devis et les attestations : ce sont ceux qu'on vous redemandera."
+  ],
+  "limites": [
+   "Ce n'est pas le carnet d'information du logement prévu par la loi pour certains travaux : il peut vous aider à le remplir, il ne le remplace pas.",
+   "Un document rangé ne se supprime pas : il se masque, et reste dans le dossier.",
+   "Le dossier ne remplace pas les originaux : gardez les factures et les attestations reçues."
+  ],
+  "lies": [
+   [
+    "/guides/verifier-decennale-artisan/",
+    "Vérifier la décennale d'un artisan : les 4 contrôles"
+   ],
+   [
+    "/fonctionnalites/journal-de-chantier/",
+    "Le journal de chantier et les photos datées"
+   ],
+   [
+    "/guides/reception-travaux/",
+    "Réception des travaux"
+   ]
+  ],
+  "faqTitre": "Questions sur le dossier de chantier",
+  "faq": [
+   [
+    "Quels documents garder après des travaux ?",
+    "Les devis signés, les attestations d'assurance décennale, les factures, les procès-verbaux de réception, et les notices des équipements. Ce sont ceux qu'un assureur, un expert ou un acheteur demandera."
+   ],
+   [
+    "Combien de temps garder les factures de travaux ?",
+    "Au moins dix ans après la réception pour les travaux couverts par la garantie décennale. Beaucoup de propriétaires les gardent tant qu'ils possèdent le logement, car elles servent aussi à la revente."
+   ],
+   [
+    "Où sont gardés mes documents ?",
+    "Sur des serveurs situés en Europe. Ils ne sont lisibles que par vous et par la personne que vous invitez sur le chantier."
+   ],
+   [
+    "Puis-je supprimer un document ?",
+    "Vous pouvez le masquer. Il reste dans le dossier, pour que celui-ci soit complet si vous en avez besoin un jour."
+   ],
+   [
+    "Le dossier sert-il pour vendre la maison ?",
+    "Oui : il réunit les factures et les attestations que le notaire demande pour des travaux de moins de dix ans."
+   ],
+   [
+    "Le PDF est-il envoyé à quelqu'un ?",
+    "Non. Il est préparé sur votre appareil, et c'est vous qui choisissez à qui le montrer."
+   ]
+  ]
+ },
+ {
+  "slug": "questions-a-fernand",
+  "nom": "Questions à Fernand",
+  "etiquette": "Avoir quelqu'un à qui demander « c'est normal ? »",
+  "resume": "Une photo, une question, une réponse gardée au journal. Fernand vous dit aussi quand il faut s'arrêter et appeler un professionnel.",
+  "title": "Doute sur le chantier : une photo, une question, la réponse",
+  "h1": "Questions à Fernand, l'assistant du chantier",
+  "description": "Questions à Fernand, l'assistant du suivi de chantier : une photo et une question sur ce que vous voyez, une réponse claire gardée au journal du chantier.",
+  "sub": "Vous êtes sur le chantier, quelque chose vous paraît bizarre, et vous n'avez personne à appeler. Vous prenez une photo, vous posez la question, et vous savez quoi demander à l'artisan.",
+  "gain": "Vous n'êtes plus <strong>seul devant un doute</strong>. Fernand regarde votre photo, répond en français simple et vous dit quoi demander à l'artisan. Quand le sujet touche à la structure, au gaz ou à l'électricité, il vous dit de ne rien recouvrir, de ne pas payer l'étape et de faire venir un professionnel.",
+  "apercu": {
+   "titre": "Une question posée depuis le chantier",
+   "lignes": [
+    [
+     "Votre question",
+     "« Le tuyau d'évacuation remonte avant le mur, c'est normal ? »",
+     "2 photos",
+     "mute"
+    ],
+    [
+     "La réponse de Fernand",
+     "Une évacuation doit descendre régulièrement vers la sortie",
+     "À montrer à l'artisan",
+     "ac"
+    ],
+    [
+     "Ce que vous faites",
+     "Ne fermez pas la cloison, ne payez pas cette étape",
+     "Avant d'aller plus loin",
+     "warn"
+    ],
+    [
+     "Au journal",
+     "Question et réponse gardées, à leur date",
+     "Gardé",
+     "ok"
+    ]
+   ]
+  },
+  "etapesH": "Comment poser une question à Fernand ?",
+  "etapes": [
+   [
+    "Vous prenez une ou plusieurs photos",
+    "De près, avec de la lumière. Si elles sont trop sombres ou trop floues, Fernand vous le dit au lieu de répondre au hasard."
+   ],
+   [
+    "Vous posez votre question",
+    "Comme vous la poseriez à quelqu'un du métier."
+   ],
+   [
+    "Vous lisez la réponse",
+    "Ce que la photo montre, ce qu'il faut demander à l'artisan, et s'il faut s'arrêter."
+   ],
+   [
+    "Tout est gardé au journal",
+    "La question, les photos et la réponse, à leur date."
+   ]
+  ],
+  "vuesH": "Ce que Fernand vous dit",
+  "vues": [
+   [
+    "Ce qu'il voit, et ce qu'il ne peut pas voir",
+    "Une photo peut tromper. La réponse le dit, et vous renvoie vers l'artisan pour vérifier."
+   ],
+   [
+    "Quoi demander à l'artisan",
+    "Une question précise à lui poser par écrit, plutôt qu'un reproche."
+   ],
+   [
+    "Quand appeler un professionnel",
+    "Pour tout ce qui engage la solidité ou la sécurité, Fernand ne tranche pas : il vous dit de faire venir quelqu'un sur place."
+   ]
+  ],
+  "appel": [
+   "Un doute sur ce que vous voyez ?",
+   "Posez la question avant que ce soit recouvert : après, il faudra casser pour vérifier."
+  ],
+  "limites": [
+   "Fernand n'est pas un expert et ne remplace pas une visite sur place.",
+   "Il ne rend pas un avis opposable à l'artisan : sa réponse vous aide à poser la bonne question.",
+   "Il ne juge pas un prix."
+  ],
+  "lies": [
+   [
+    "/guides/malfacon-travaux-que-faire/",
+    "Malfaçon de travaux : que faire, dans quel ordre"
+   ],
+   [
+    "/guides/suivre-son-chantier-seul/",
+    "Suivre son chantier seul"
+   ],
+   [
+    "/fonctionnalites/journal-de-chantier/",
+    "Le journal de chantier"
+   ]
+  ],
+  "faqTitre": "Questions sur Fernand, l'assistant du chantier",
+  "faq": [
+   [
+    "Qui est Fernand ?",
+    "C'est le nom de l'assistant de l'application. Ses réponses sont produites par une intelligence artificielle, à partir de votre photo et de votre question."
+   ],
+   [
+    "Fernand peut-il se tromper ?",
+    "Oui. Une photo ne montre pas tout. C'est pour cela que la réponse vous dit quoi vérifier avec l'artisan, et vous envoie vers un professionnel dès que la sécurité est en jeu."
+   ],
+   [
+    "Comment faire suivre mon chantier quand je n'y connais rien ?",
+    "En vérifiant peu de choses, mais au bon moment : deux ou trois points par étape, avant de payer. L'appli vous les donne, et Fernand répond quand vous avez un doute."
+   ],
+   [
+    "Mes photos sont-elles gardées ?",
+    "Oui, au journal du chantier, avec la question et la réponse. Elles sont conservées en Europe et lisibles par vous seul."
+   ],
+   [
+    "Puis-je poser une question sur mon devis ?",
+    "Pour un devis, utilisez la vérification de devis : elle contrôle l'acompte, le détail des lignes, la décennale et les mentions."
+   ],
+   [
+    "Les questions à Fernand sont-elles payantes ?",
+    "Les questions sont comprises dans le prix du suivi. Chaque question accepte jusqu'à trois photos."
+   ]
+  ]
+ }
+]

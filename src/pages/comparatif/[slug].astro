@@ -1,0 +1,52 @@
+---
+// Gabarit d'un comparatif : le verdict d'abord, le tableau ligne par ligne avec sa source et sa date, ce que l'autre fait mieux, pour qui il reste le bon choix.
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import comparatifs from '../../data/comparatifs.json';
+import { L } from '../../lib/links';
+export function getStaticPaths() { return comparatifs.map((c) => ({ params: { slug: c.slug }, props: { c } })); }
+const { c } = Astro.props;
+const here = Astro.url.pathname;
+const site = 'https://travauxsanspiege.fr';
+const path = `/comparatif/${c.slug}/`;
+const autres = comparatifs.filter((x) => x.slug !== c.slug);
+const dateFr = new Date(c.releve + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+const article = { "@context": "https://schema.org", "@type": "Article", headline: c.h1, description: c.description, inLanguage: "fr-FR", datePublished: c.releve, dateModified: c.releve, mainEntityOfPage: site + path,
+  citation: c.sources.map((s: string[]) => ({ "@type": "WebPage", name: s[0], url: s[1] })),
+  author: { "@type": "Organization", name: "Travaux Sans Piège", url: site }, publisher: { "@type": "Organization", name: "Kaërt Groupe", url: "https://kaertgroupe.com" } };
+const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+  { "@type": "ListItem", position: 1, name: "Accueil", item: site + '/' },
+  { "@type": "ListItem", position: 2, name: "Comparatifs", item: site + '/comparatif/' },
+  { "@type": "ListItem", position: 3, name: c.h1, item: site + path } ] };
+---
+<Base title={c.title} description={c.description} path={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(article)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(crumbs)} />
+  <header class="ghero"><div class="wrap">
+    <div class="crumbs" style="padding-top:0;color:rgba(255,255,255,.55)"><a href={L('/', here)} style="color:rgba(255,255,255,.6)">Accueil</a> › <a href={L('/comparatif/', here)} style="color:rgba(255,255,255,.6)">Comparatifs</a></div>
+    <div class="lbl" style="margin-top:18px">Comparatif</div>
+    <h1>{c.h1}</h1>
+    <p class="lead">{c.chapo}</p>
+    <div class="meta">Prix et offres relevés le {dateFr} sur les sites officiels</div>
+  </div></header>
+  <article class="wrap"><div class="prose">
+    <div class="tldr"><div class="lbl">Le verdict</div><p set:html={c.verdict} /></div>
+    <h2>{c.tableH}</h2>
+    <table class="cmp"><thead><tr><th scope="col">Point comparé</th><th scope="col">{c.col}</th><th scope="col">Travaux Sans Piège</th></tr></thead>
+      <tbody>{c.lignes.map(([a, b, d]: string[]) => <tr><th scope="row">{a}</th><td data-label={c.col}>{b}</td><td data-label="Travaux Sans Piège">{d}</td></tr>)}</tbody></table>
+    <p class="src">Sources : {c.sources.map((s: string[], i: number) => <>{i > 0 && ' ; '}<a href={s[1]} rel="noopener nofollow" target="_blank">{s[0]}</a></>)}, relevé du {dateFr}. Une offre peut changer : vérifiez à la source.</p>
+    <h2>{c.mieux.h}</h2>
+    <ul>{c.mieux.items.map((i: string) => <li>{i}</li>)}</ul>
+    <p>{c.pourqui}</p>
+    <h2>{c.raisons.h}</h2>
+    {c.raisons.items.map(([t, x]: string[]) => <><h3>{t}</h3><p>{x}</p></>)}
+    {c.corps && c.corps.map(([t, x]: string[]) => <><h2>{t}</h2><p set:html={x} /></>)}
+    <div class="cta-g"><div><div class="t3">{c.appel[0]}</div><p>{c.appel[1]}</p></div><a class="btn w" href={L(c.appel[3], here)}>{c.appel[2]}</a></div>
+    <p class="disc">Comparaison établie à partir des informations publiées par chaque service à la date indiquée. Les marques citées appartiennent à leurs propriétaires. Une erreur ? Écrivez à contact@travauxsanspiege.fr, nous corrigeons.</p>
+  </div></article>
+  <Faq items={c.faq} title={c.faqTitre} />
+  {autres.length > 0 && <section class="related wrap" style="padding-top:20px">
+    <h2>Autres comparatifs</h2>
+    <div class="gl">{autres.map((a) => <a href={L(`/comparatif/${a.slug}/`, here)}><b>{a.nom}</b><span>{a.resume}</span></a>)}</div>
+  </section>}
+</Base>

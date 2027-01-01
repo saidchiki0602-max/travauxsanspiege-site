@@ -1,0 +1,29 @@
+{
+ "title": "Suivi de chantier : pour quels travaux ?",
+ "h1": "Suivi de chantier : pour quels travaux ?",
+ "description": "Suivi de chantier Travaux Sans Piège : pour une rénovation, une extension ou une maison construite sans constructeur. Trois formules, un seul paiement.",
+ "lead": "Rénovation, extension ou construction : choisissez le chantier qui ressemble au vôtre. La formule dépend du montant des travaux, pas du nombre d'artisans.",
+ "h2": "Pour qui l'application n'est pas faite",
+ "texte": [
+  "Travaux Sans Piège s'adresse au particulier qui confie des travaux à des artisans et qui les suit lui-même. Elle ne vous sera pas utile si un constructeur vous livre une maison clés en main, si un maître d'œuvre suit déjà le chantier pour vous, ou si vous faites tous les travaux vous-même.",
+  "Elle n'est pas faite non plus pour sortir d'un litige déjà engagé : dans ce cas, les guides <a href=\"/guides/malfacon-travaux-que-faire/\">malfaçon</a> et <a href=\"/guides/abandon-de-chantier-que-faire/\">abandon de chantier</a> vous donnent la marche à suivre."
+ ],
+ "faq": [
+  [
+   "Quelle formule choisir ?",
+   "Celle qui correspond au montant total prévu de vos travaux, tous artisans confondus : 149 € jusqu'à 50 000 €, 349 € jusqu'à 150 000 €, 690 € au-delà ou pour la construction d'une maison."
+  ],
+  [
+   "Et si le chantier grossit en cours de route ?",
+   "Vous passez à la formule suivante en ne payant que la différence."
+  ],
+  [
+   "Est-ce que ça marche pour un appartement ?",
+   "Oui. Le suivi dépend des artisans et des étapes, pas du type de logement."
+  ],
+  [
+   "Puis-je d'abord essayer gratuitement ?",
+   "La vérification d'un devis est gratuite. Après l'achat du suivi, vous avez 14 jours pour changer d'avis et être remboursé en totalité."
+  ]
+ ]
+}

@@ -1,0 +1,51 @@
+---
+// Gabarit d'une page Fonctionnalité : le gain en tête, un aperçu marqué « Exemple », les étapes, ce que la fonction ne fait pas, le prix.
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import fonctions from '../../data/fonctionnalites.json';
+import { L } from '../../lib/links';
+export function getStaticPaths() { return fonctions.map((f) => ({ params: { slug: f.slug }, props: { f } })); }
+const { f } = Astro.props;
+const here = Astro.url.pathname;
+const site = 'https://travauxsanspiege.fr';
+const path = `/fonctionnalites/${f.slug}/`;
+const autres = fonctions.filter((x) => x.slug !== f.slug);
+const howto = { "@context": "https://schema.org", "@type": "HowTo", name: f.etapesH, step: f.etapes.map(([t, p]: string[], i: number) => ({ "@type": "HowToStep", position: i + 1, name: t, text: p })) };
+const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+  { "@type": "ListItem", position: 1, name: "Accueil", item: site + '/' },
+  { "@type": "ListItem", position: 2, name: "Fonctionnalités", item: site + '/fonctionnalites/' },
+  { "@type": "ListItem", position: 3, name: f.h1, item: site + path } ] };
+---
+<Base title={f.title} description={f.description} path={path}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(howto)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(crumbs)} />
+  <header class="ghero"><div class="wrap">
+    <div class="crumbs" style="padding-top:0;color:rgba(255,255,255,.55)"><a href={L('/', here)} style="color:rgba(255,255,255,.6)">Accueil</a> › <a href={L('/fonctionnalites/', here)} style="color:rgba(255,255,255,.6)">Fonctionnalités</a></div>
+    <div class="lbl" style="margin-top:18px">{f.etiquette}</div>
+    <h1>{f.h1}</h1>
+    <p class="lead">{f.sub}</p>
+    <p class="hcta"><a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a></p>
+    <p class="meta">De 149 à 690 € selon vos travaux · un seul paiement · 14 jours pour changer d'avis</p>
+  </div></header>
+  <article class="wrap"><div class="prose">
+    <div class="tldr"><div class="lbl">Ce que vous y gagnez</div><p set:html={f.gain} /></div>
+    <div class="apx"><div class="top"><b>{f.apercu.titre}</b><span class="tag mute">Exemple, données fictives</span></div>
+      <ul>{f.apercu.lignes.map(([a, b, etat, t]: string[]) => <li><span><b>{a}</b><br />{b}</span><span class={'tag ' + t}>{etat}</span></li>)}</ul></div>
+    <h2>{f.etapesH}</h2>
+    <ol>{f.etapes.map(([t, p]: string[]) => <li><strong>{t}.</strong> {p}</li>)}</ol>
+    <h2>{f.vuesH}</h2>
+    {f.vues.map(([t, p]: string[]) => <><h3>{t}</h3><p>{p}</p></>)}
+    <div class="cta-g"><div><div class="t3">{f.appel[0]}</div><p>{f.appel[1]}</p></div><a class="btn w" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a></div>
+    <h2>Ce que cette fonction ne fait pas</h2>
+    <ul>{f.limites.map((i: string) => <li>{i}</li>)}</ul>
+    <h2>Combien ça coûte ?</h2>
+    <p><strong>{f.nom}</strong> : c'est compris dans le suivi de chantier, sans option à ajouter. Il coûte 149 € jusqu'à 50 000 € de travaux, 349 € de 50 000 à 150 000 €, 690 € au-delà ou pour la construction d'une maison. Un seul paiement pour tout le chantier, sans abonnement. <a href={L('/tarif/', here)}>Voir le tarif</a>.</p>
+    <h2>À lire aussi</h2>
+    <ul>{f.lies.map(([h, t]: string[]) => <li><a href={L(h, here)}>{t}</a></li>)}</ul>
+  </div></article>
+  <Faq items={f.faq} title={f.faqTitre} />
+  <section class="related wrap" style="padding-top:20px">
+    <h2>Les autres fonctionnalités</h2>
+    <div class="gl">{autres.map((a) => <a href={L(`/fonctionnalites/${a.slug}/`, here)}><b>{a.nom}</b><span>{a.etiquette}</span></a>)}</div>
+  </section>
+</Base>

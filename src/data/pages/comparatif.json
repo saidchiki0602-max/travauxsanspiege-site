@@ -1,0 +1,25 @@
+{
+ "title": "Comparatifs : applis, courtiers et suivi de chantier",
+ "h1": "Comparatifs pour vos travaux",
+ "description": "Comparatifs pour un particulier qui prépare des travaux : applications de suivi de chantier et autres solutions, prix relevés et datés à la source.",
+ "lead": "Avant de choisir comment vous faire accompagner, comparez. Chaque page donne les prix relevés à la source, avec leur date, et dit aussi ce que l'autre solution fait mieux que nous.",
+ "h2": "Comment ces comparatifs sont faits",
+ "texte": [
+  "Chaque prix vient du site officiel du service, relevé à la date affichée en haut de la page. Nous comparons des offres équivalentes, et nous écrivons les lignes où l'autre solution est meilleure ou moins chère.",
+  "Une offre peut changer entre deux relevés : vérifiez toujours à la source avant de décider. Si vous repérez une erreur, écrivez à contact@travauxsanspiege.fr."
+ ],
+ "faq": [
+  [
+   "Ces comparatifs sont-ils objectifs ?",
+   "Ils sont écrits par l'éditeur de Travaux Sans Piège, donc par une partie intéressée. C'est pour cela que chaque chiffre a sa source et sa date, et que chaque page dit ce que l'autre solution fait mieux."
+  ],
+  [
+   "À quelle fréquence les prix sont-ils revus ?",
+   "La date du relevé est en haut de chaque page. Les prix sont revérifiés avant chaque mise à jour."
+  ],
+  [
+   "Pourquoi ne pas écrire que vous êtes moins chers ?",
+   "Parce que ce n'est pas toujours vrai : pour un chantier court, un abonnement au mois peut coûter moins qu'un paiement unique."
+  ]
+ ]
+}

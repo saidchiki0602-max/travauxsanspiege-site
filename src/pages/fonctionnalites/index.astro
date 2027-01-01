@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import fonctions from '../../data/fonctionnalites.json';
+import d from '../../data/pages/fonctionnalites.json';
+import { L } from '../../lib/links';
+const here = Astro.url.pathname;
+const site = 'https://travauxsanspiege.fr';
+const list = { "@context": "https://schema.org", "@type": "ItemList", itemListElement: fonctions.map((f, i) => ({ "@type": "ListItem", position: i + 1, url: `${site}/fonctionnalites/${f.slug}/`, name: f.h1 })) };
+---
+<Base title={d.title} description={d.description} path="/fonctionnalites/">
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(list)} />
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Fonctionnalités</div>
+    <h1>{d.h1}</h1>
+    <p class="lead">{d.lead}</p>
+    <p class="hcta"><a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier un devis gratuitement</a></p>
+  </div></header>
+  <section><div class="wrap">
+    <div class="gl">
+      <a href={L('/verifier-un-devis/', here)}><b>Vérifier un devis, gratuitement</b><span>Avant de signer : acompte, détail des lignes, décennale, mentions. Une note sur 100 et le message pour l'artisan.</span></a>
+      {fonctions.map((f) => <a href={L(`/fonctionnalites/${f.slug}/`, here)}><b>{f.nom}</b><span>{f.resume}</span></a>)}
+    </div>
+    <div class="prose" style="padding-bottom:0"><h2>{d.h2}</h2>{d.texte.map((p: string) => <p set:html={p} />)}</div>
+  </div></section>
+  <Faq items={d.faq} title="Questions sur les fonctionnalités" />
+</Base>

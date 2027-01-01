@@ -1,0 +1,401 @@
+[
+ {
+  "slug": "renovation-maison",
+  "nom": "Rénovation",
+  "etiquette": "Deux à cinq artisans, pas de maître d'œuvre",
+  "prixCourt": "149 € jusqu'à 50 000 € de travaux",
+  "resume": "Salle de bains, cuisine, électricité, isolation : plusieurs artisans à payer au bon moment, sans personne pour vous dire quand.",
+  "title": "Suivi de travaux de rénovation : payez ce qui est fait",
+  "h1": "Suivi de travaux de rénovation",
+  "description": "Suivi de travaux de rénovation pour un particulier : ce qu'il faut vérifier avant chaque paiement, les photos à garder, la réception. 149 € le chantier.",
+  "sub": "Vous rénovez avec deux à cinq artisans et vous n'avez pas de maître d'œuvre. À chaque demande de paiement, vous savez quoi regarder sur place, et si la somme est due.",
+  "pourVous": "Vous faites refaire une salle de bains, une cuisine, l'électricité ou l'isolation, pour <strong>moins de 50 000 €</strong>. Vous avez choisi vos artisans, ou vous êtes en train de signer les devis. Vous n'êtes pas du métier et vous ne voulez pas payer des travaux mal faits ou pas finis.",
+  "situationsH": "Trois moments d'une rénovation, avec et sans suivi",
+  "situations": [
+   [
+    "Le plombier demande 40 % « pour avancer »",
+    "Vous payez pour ne pas bloquer le chantier, sans savoir si c'est justifié.",
+    "L'échéancier montre que l'étape n'est pas finie : rien n'est dû, et vous avez la phrase pour le dire."
+   ],
+   [
+    "Le plaquiste veut fermer les cloisons",
+    "Les réseaux disparaissent sans que personne les ait regardés.",
+    "L'appli vous fait vérifier l'essai sous pression et photographier les réseaux avant fermeture."
+   ],
+   [
+    "Le carreleur annonce qu'il a fini",
+    "Vous signez et vous payez le solde le jour même.",
+    "Vous faites le tour, vous notez les réserves avec leur photo, et le solde attend qu'elles soient reprises."
+   ]
+  ],
+  "apercu": {
+   "titre": "Rénovation d'une salle de bains et d'une cuisine · 31 000 €",
+   "lignes": [
+    [
+     "Plombier",
+     "Réseaux posés : vérifié sur place, 6 photos",
+     "À payer",
+     "ac"
+    ],
+    [
+     "Électricien",
+     "Gaines posées : une prise sans terre à reprendre",
+     "Ne pas payer",
+     "warn"
+    ],
+    [
+     "Plaquiste",
+     "Attestation décennale lue, activité couverte",
+     "Prêt à démarrer",
+     "ok"
+    ],
+    [
+     "Carreleur",
+     "Démarre après le plaquiste",
+     "En attente",
+     "mute"
+    ]
+   ]
+  },
+  "semaineH": "Une semaine type de rénovation",
+  "semaine": [
+   [
+    "Lundi",
+    "Le plombier signale par son lien que les réseaux sont posés. Vous recevez un message."
+   ],
+   [
+    "Mardi soir",
+    "Vous passez dix minutes sur place avec la liste : trois points essentiels, six photos."
+   ],
+   [
+    "Mercredi",
+    "Tout est bon : l'appli indique la somme due pour cette étape. Vous faites le virement et vous le notez."
+   ],
+   [
+    "Vendredi",
+    "L'électricien demande un paiement alors qu'un défaut est ouvert. L'appli vous dit de ne pas payer cette étape tant qu'il n'est pas repris."
+   ]
+  ],
+  "coutH": "Ce que ça coûte, ramené à votre chantier",
+  "cout": [
+   "Pour une rénovation jusqu'à 50 000 € de travaux, le suivi coûte <strong>149 €, payés une fois</strong>, quel que soit le nombre d'artisans et la durée du chantier. Sur un chantier de 30 000 €, cela représente 0,5 % du montant.",
+   "À titre de repère, un maître d'œuvre se rémunère en pourcentage du montant des travaux : voir le guide <a href=\"/guides/prix-maitre-d-oeuvre-particulier/\">prix d'un maître d'œuvre pour un particulier</a>. Il fait beaucoup plus que l'application ; la comparaison est détaillée sur la page <a href=\"/tarif/\">Tarif</a>."
+  ],
+  "appel": [
+   "Vos devis ne sont pas encore signés ?",
+   "Commencez par les faire vérifier, gratuitement. Le suivi reprendra les montants et les étapes."
+  ],
+  "limites": [
+   "Elle ne trouve pas les artisans et ne négocie pas les prix.",
+   "Elle ne coordonne pas le planning entre les artisans : c'est vous qui les appelez.",
+   "Elle ne remplace pas un professionnel pour une question de structure, de gaz ou d'électricité."
+  ],
+  "lies": [
+   [
+    "/guides/valider-un-devis-travaux/",
+    "Valider un devis de travaux : les points à vérifier avant de signer"
+   ],
+   [
+    "/guides/suivre-son-chantier-seul/",
+    "Suivre son chantier seul : la méthode semaine par semaine"
+   ],
+   [
+    "/guides/avant-de-payer-un-artisan/",
+    "Que vérifier avant de payer un artisan"
+   ]
+  ],
+  "faqTitre": "Questions sur le suivi de travaux de rénovation",
+  "faq": [
+   [
+    "Comment suivre l'avancement des travaux ?",
+    "En vérifiant la fin de chaque étape sur place avant de payer, plutôt qu'en passant tous les jours. Deux ou trois points par étape suffisent, à condition de les regarder avant que ce soit recouvert."
+   ],
+   [
+    "Faut-il un maître d'œuvre pour une rénovation ?",
+    "Ce n'est pas obligatoire. Il devient utile quand les lots sont nombreux, que la structure est touchée ou que vous ne pouvez pas vous rendre sur place. Pour deux à cinq artisans, beaucoup de particuliers s'en passent."
+   ],
+   [
+    "Quel est le coût d'un suivi de chantier ?",
+    "149 € avec Travaux Sans Piège pour une rénovation jusqu'à 50 000 € de travaux, en un seul paiement."
+   ],
+   [
+    "Puis-je commencer le suivi si le chantier a déjà démarré ?",
+    "Oui. Vous ajoutez vos artisans et leurs devis, et vous reprenez à l'étape en cours. Les paiements déjà faits se notent aussi."
+   ],
+   [
+    "Et si mes travaux dépassent 50 000 € ?",
+    "Vous passez à la formule suivante en ne payant que la différence."
+   ],
+   [
+    "Le suivi fonctionne-t-il avec un seul artisan ?",
+    "Oui. Il est aussi utile pour un seul lot important, par exemple une toiture ou une salle de bains complète."
+   ]
+  ]
+ },
+ {
+  "slug": "extension-maison",
+  "nom": "Extension et gros chantier",
+  "etiquette": "Gros œuvre, plusieurs corps de métier, un budget élevé",
+  "prixCourt": "349 € de 50 000 à 150 000 € de travaux",
+  "resume": "Extension, surélévation, rénovation complète : du gros œuvre aux finitions, avec des sommes importantes à chaque étape.",
+  "title": "Suivi de chantier d'une extension de maison, sans architecte",
+  "h1": "Suivi de chantier d'une extension de maison",
+  "description": "Suivi de chantier d'une extension de maison ou d'une rénovation complète : fondations, élévation, réseaux, réception. Quoi vérifier avant chaque paiement.",
+  "sub": "Vous agrandissez ou vous rénovez toute la maison, avec un maçon, un charpentier, des menuiseries, puis le second œuvre. Vous savez quoi vérifier avant que le béton soit coulé et avant chaque versement.",
+  "pourVous": "Votre chantier coûte <strong>entre 50 000 et 150 000 €</strong> : une extension, une surélévation, une rénovation complète. Il y a du gros œuvre, donc des erreurs qui ne se rattrapent pas une fois recouvertes. Vous n'avez pas pris de maître d'œuvre, ou seulement pour les plans.",
+  "situationsH": "Trois moments d'une extension, avec et sans suivi",
+  "situations": [
+   [
+    "Le maçon va couler les fondations",
+    "Vous découvrez le ferraillage sur la facture.",
+    "Vous vérifiez avant coulage : fouilles propres, ferraillage sur cales, réservations pour les réseaux. Photos gardées."
+   ],
+   [
+    "Une ouverture dans un mur porteur",
+    "Personne ne vous a remis de note de calcul.",
+    "L'appli la réclame avant de démarrer, avec l'attestation décennale qui couvre le gros œuvre."
+   ],
+   [
+    "Le chantier prend trois semaines de retard",
+    "Vous ne savez plus qui a promis quoi.",
+    "Chaque engagement est au journal, à sa date, et les étapes finies mais non vérifiées vous sont rappelées."
+   ]
+  ],
+  "apercu": {
+   "titre": "Extension de 28 m² · 86 000 €",
+   "lignes": [
+    [
+     "Maçon · fondations",
+     "Ferraillage vérifié avant coulage, 6 photos",
+     "Payé",
+     "ok"
+    ],
+    [
+     "Maçon · élévation",
+     "Linteaux et dimensions des ouvertures à contrôler",
+     "À vérifier",
+     "ac"
+    ],
+    [
+     "Charpentier",
+     "Attestation décennale : activité « couverture » absente",
+     "À réclamer",
+     "warn"
+    ],
+    [
+     "Menuisier",
+     "Commande des fenêtres : attend les cotes du maçon",
+     "En attente",
+     "mute"
+    ]
+   ]
+  },
+  "semaineH": "Une semaine type sur une extension",
+  "semaine": [
+   [
+    "Lundi",
+    "Le maçon annonce la fin de l'élévation. L'appli vous donne les points à contrôler : aplomb des murs, linteaux, dimensions des ouvertures."
+   ],
+   [
+    "Mercredi",
+    "Vous vérifiez sur place avec le menuisier : les ouvertures correspondent aux fenêtres commandées."
+   ],
+   [
+    "Jeudi",
+    "Un doute sur une fissure : vous envoyez une photo à Fernand, qui vous dit quoi demander au maçon."
+   ],
+   [
+    "Vendredi",
+    "L'étape est vérifiée. L'échéancier indique la somme due ; le solde de 5 % reste retenu jusqu'à la réception."
+   ]
+  ],
+  "coutH": "Ce que ça coûte, ramené à votre chantier",
+  "cout": [
+   "De 50 000 à 150 000 € de travaux, le suivi coûte <strong>349 €, payés une fois</strong>. Sur une extension de 86 000 €, cela représente 0,4 % du montant.",
+   "À ce niveau de budget, la question d'un maître d'œuvre se pose vraiment. Le guide <a href=\"/guides/etre-son-propre-maitre-d-oeuvre/\">être son propre maître d'œuvre</a> dit ce que cela implique, et quand il vaut mieux en prendre un."
+  ],
+  "appel": [
+   "Le permis ou la déclaration est déposé ?",
+   "C'est le bon moment : faites vérifier les devis et les attestations avant de signer le premier."
+  ],
+  "limites": [
+   "Elle ne fait ni les plans ni le dossier de permis.",
+   "Elle ne calcule pas une structure : une ouverture dans un mur porteur demande une étude, que l'appli vous fait réclamer.",
+   "Elle ne souscrit pas l'assurance dommages-ouvrage à votre place."
+  ],
+  "lies": [
+   [
+    "/guides/etre-son-propre-maitre-d-oeuvre/",
+    "Être son propre maître d'œuvre : ce que ça implique vraiment"
+   ],
+   [
+    "/guides/assurance-dommages-ouvrage-particulier/",
+    "Assurance dommages-ouvrage pour un particulier"
+   ],
+   [
+    "/guides/verifier-decennale-artisan/",
+    "Vérifier la décennale d'un artisan"
+   ]
+  ],
+  "faqTitre": "Questions sur le suivi de chantier d'une extension",
+  "faq": [
+   [
+    "Faut-il un architecte pour une extension de maison ?",
+    "Il est obligatoire pour déposer le permis de construire quand la surface de plancher totale de la maison dépasse 150 m² après travaux. En dessous, vous pouvez vous en passer. Vérifiez votre cas auprès de la mairie."
+   ],
+   [
+    "Quand faut-il prendre un maître d'œuvre ?",
+    "Quand vous ne pouvez pas venir sur le chantier, quand la structure est très touchée, ou quand les lots sont trop nombreux pour que vous les coordonniez. L'appli vous aide à contrôler, elle ne coordonne pas à votre place."
+   ],
+   [
+    "Que vérifier avant de couler des fondations ?",
+    "Que les fouilles sont propres et à la profondeur prévue, que le ferraillage est posé sur cales et non à même la terre, et que les passages des réseaux sont réservés. Prenez des photos : après coulage, plus rien ne se voit."
+   ],
+   [
+    "L'assurance dommages-ouvrage est-elle obligatoire pour une extension ?",
+    "Oui en principe, pour les travaux qui relèvent de la garantie décennale. Elle se souscrit avant l'ouverture du chantier."
+   ],
+   [
+    "Le suivi couvre-t-il tous mes artisans ?",
+    "Oui : tous les artisans et toutes les étapes, pour un seul prix."
+   ],
+   [
+    "Puis-je inviter mon conjoint ?",
+    "Oui, sans supplément. Il voit et note tout comme vous."
+   ]
+  ]
+ },
+ {
+  "slug": "construction-maison-sans-constructeur",
+  "nom": "Construction sans constructeur",
+  "etiquette": "Vous faites construire en lots séparés",
+  "prixCourt": "690 € pour la construction d'une maison",
+  "resume": "Vous construisez sans constructeur ni maître d'œuvre : dix à quinze entreprises, douze étapes, et personne d'autre que vous pour contrôler.",
+  "title": "Suivi de chantier d'une maison sans constructeur : 690 €",
+  "h1": "Suivi de chantier d'une maison sans constructeur",
+  "description": "Suivi de chantier d'une maison construite sans constructeur, en lots séparés : quoi vérifier à chaque relais entre artisans, avant chaque paiement. 690 €.",
+  "sub": "Vous avez choisi de construire en lots séparés pour économiser la marge d'un constructeur. Vous gardez cette économie à condition de ne rien payer qui ne soit fini et vérifié.",
+  "pourVous": "Vous faites <strong>construire votre maison sans constructeur</strong>, avec ou sans architecte pour les plans, et vous passez les marchés vous-même avec chaque entreprise. Vous êtes le seul à voir tout le chantier, et c'est vous qui signez chaque paiement.",
+  "situationsH": "Trois moments d'une construction, avec et sans suivi",
+  "situations": [
+   [
+    "Avant l'ouverture du chantier",
+    "Vous signez les devis un par un, sans vue d'ensemble des assurances.",
+    "Chaque attestation décennale est lue, activité par activité, et vous savez lesquelles manquent."
+   ],
+   [
+    "Le relais entre deux artisans",
+    "Le plaquiste recouvre ce que l'électricien a posé, sans contrôle.",
+    "Vous vérifiez et photographiez avant que le suivant commence. Un défaut ouvert bloque le paiement de l'étape."
+   ],
+   [
+    "Les appels de fonds s'enchaînent",
+    "Vous payez ce qu'on vous demande, dans l'ordre où on vous le demande.",
+    "Chaque demande est comparée à ce qui est fini. Vous voyez ce que vous avez payé à chacun, et ce qui reste dû."
+   ]
+  ],
+  "apercu": {
+   "titre": "Maison de 110 m² en lots séparés · 214 000 €",
+   "lignes": [
+    [
+     "Terrassement et maçonnerie",
+     "Dalle coulée, élévation en cours",
+     "Payé à 45 %",
+     "ok"
+    ],
+    [
+     "Charpente et couverture",
+     "Attestation décennale lue, activités couvertes",
+     "Prêt à démarrer",
+     "ok"
+    ],
+    [
+     "Menuiseries extérieures",
+     "Cotes à confirmer avec le maçon avant commande",
+     "À vérifier",
+     "ac"
+    ],
+    [
+     "Électricité, plomberie, placo",
+     "Devis signés, attestation du plaquiste manquante",
+     "À réclamer",
+     "warn"
+    ]
+   ]
+  },
+  "semaineH": "Une semaine type de construction",
+  "semaine": [
+   [
+    "Lundi",
+    "Le maçon annonce la fin de l'élévation. Vous recevez la liste des points à contrôler avant l'arrivée du charpentier."
+   ],
+   [
+    "Mercredi",
+    "Visite sur place, photos, deux notes dictées au journal. Un seuil est à reprendre : vous le signalez au maçon par son lien."
+   ],
+   [
+    "Jeudi",
+    "Le charpentier demande son acompte. L'échéancier confirme qu'il est prévu au devis et qu'il ne dépasse pas 30 %."
+   ],
+   [
+    "Dimanche",
+    "L'appli vous rappelle par e-mail qu'une étape finie n'est pas vérifiée et qu'un défaut reste ouvert."
+   ]
+  ],
+  "coutH": "Ce que ça coûte, ramené à votre chantier",
+  "cout": [
+   "Pour la construction d'une maison, le suivi coûte <strong>690 €, payés une fois</strong>, pour toutes les entreprises et toute la durée du chantier. Sur une maison de 214 000 €, cela représente 0,3 % du montant.",
+   "Construire sans constructeur demande du temps et de la présence. Le guide <a href=\"/guides/construire-maison-lots-separes/\">construire sa maison sans constructeur</a> détaille les douze étapes, le prêt et les assurances avant de vous lancer."
+  ],
+  "appel": [
+   "Vous en êtes aux devis ?",
+   "Faites-les vérifier un par un, gratuitement, avant de signer le premier marché."
+  ],
+  "limites": [
+   "Elle ne remplace ni l'architecte pour les plans, ni le bureau d'études pour la structure.",
+   "Elle ne vous apporte pas les garanties d'un contrat de construction de maison individuelle (prix ferme, garantie de livraison).",
+   "Elle ne coordonne pas les entreprises : le planning reste entre vos mains."
+  ],
+  "lies": [
+   [
+    "/guides/construire-maison-lots-separes/",
+    "Construire sa maison sans constructeur : les 12 étapes"
+   ],
+   [
+    "/guides/etapes-construction-maison/",
+    "Étapes de construction d'une maison : ordre et planning"
+   ],
+   [
+    "/guides/assurance-dommages-ouvrage-particulier/",
+    "Assurance dommages-ouvrage pour un particulier"
+   ]
+  ],
+  "faqTitre": "Questions sur le suivi de chantier d'une maison",
+  "faq": [
+   [
+    "Peut-on faire construire sa maison sans constructeur ?",
+    "Oui. Vous passez alors un marché avec chaque entreprise, et vous assumez le rôle de maître d'ouvrage sans l'intermédiaire d'un constructeur. Vous n'avez pas les garanties du contrat de construction de maison individuelle."
+   ],
+   [
+    "Qui est le moins cher, constructeur ou maître d'œuvre ?",
+    "Cela dépend du projet. En lots séparés, vous ne payez pas la marge d'un constructeur, mais vous portez le risque des dépassements et le temps du suivi."
+   ],
+   [
+    "Quand commence-t-on à payer une maison en construction ?",
+    "En lots séparés, à la signature de chaque devis pour l'acompte, puis à la fin de chaque étape. L'échéancier de chaque entreprise doit être écrit avant de signer."
+   ],
+   [
+    "Comment suivre la construction de sa maison ?",
+    "En contrôlant chaque relais entre deux entreprises : ce que la première laisse doit être vérifié avant que la suivante le recouvre."
+   ],
+   [
+    "Le suivi à 690 € vaut-il pour toute la durée du chantier ?",
+    "Oui. Un seul paiement, sans abonnement, quel que soit le nombre d'entreprises."
+   ],
+   [
+    "L'application remplace-t-elle l'assurance dommages-ouvrage ?",
+    "Non. L'assurance dommages-ouvrage est une obligation distincte, à souscrire avant l'ouverture du chantier."
+   ]
+  ]
+ }
+]

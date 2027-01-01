@@ -1,0 +1,147 @@
+[
+ {
+  "slug": "gerermonchantier-verifiermondevis-avis",
+  "nom": "GérerMonChantier et VerifierMonDevis",
+  "resume": "Deux outils du même éditeur : l'un analyse le prix d'un devis, l'autre organise le chantier. Prix relevés, et ce qu'ils font mieux.",
+  "title": "GérerMonChantier : avis, prix (12 €/mois) et différences",
+  "h1": "GérerMonChantier et VerifierMonDevis : avis et prix",
+  "description": "GérerMonChantier : avis et prix relevés le 1er janvier 2027 (12 € par mois), avec VerifierMonDevis du même éditeur. Ce qu'ils font mieux que nous.",
+  "chapo": "GérerMonChantier et VerifierMonDevis viennent du même éditeur. Le premier organise votre chantier, le second juge le prix de votre devis. Voici ce qu'ils coûtent, ce qu'ils font mieux que nous, et à qui chacun convient.",
+  "releve": "2027-01-01",
+  "sources": [
+   [
+    "Conditions générales de vente de VerifierMonDevis et GérerMonChantier",
+    "https://www.verifiermondevis.fr/cgv"
+   ],
+   [
+    "Pass Sérénité",
+    "https://www.verifiermondevis.fr/pass-serenite"
+   ],
+   [
+    "GérerMonChantier",
+    "https://www.gerermonchantier.fr/"
+   ]
+  ],
+  "verdict": "Ces outils et Travaux Sans Piège ne répondent pas à la même question. <strong>VerifierMonDevis</strong> vous dit si un devis est cher, poste par poste : nous ne le faisons pas. <strong>GérerMonChantier</strong> organise le chantier (planning, messages, budget) pour 12 € par mois. <strong>Travaux Sans Piège</strong> vous dit quoi vérifier sur place avant chaque paiement, garde la preuve, et va jusqu'à la réception, pour 149 € payés une fois. Si votre souci est le prix du devis, allez chez eux. S'il est de ne pas payer des travaux mal faits, c'est notre métier.",
+  "tableH": "GérerMonChantier, VerifierMonDevis et Travaux Sans Piège, point par point",
+  "col": "GérerMonChantier et VerifierMonDevis",
+  "lignes": [
+   [
+    "Vérifier un devis",
+    "Gratuit, 10 analyses. Au-delà : Pass Sérénité à 4,99 € TTC par mois",
+    "Gratuit : acompte, détail des lignes, décennale, mentions"
+   ],
+   [
+    "Juger le prix du devis",
+    "Oui : écart poste par poste face à 947 références de prix",
+    "Non"
+   ],
+   [
+    "Vérifier l'entreprise",
+    "Registres officiels : radiation, procédure collective, certification RGE",
+    "Attestation décennale lue, activité par activité. Pas de contrôle dans les registres"
+   ],
+   [
+    "Prix du suivi de chantier",
+    "12 € TTC par mois ou 120 € par an pour un chantier ; 25 € par mois ou 210 € par an pour plusieurs",
+    "149, 349 ou 690 € selon le montant des travaux, en une fois"
+   ],
+   [
+    "Essai",
+    "Un mois gratuit, sans carte bancaire",
+    "14 jours pour changer d'avis, remboursement intégral"
+   ],
+   [
+    "Planning des artisans",
+    "Oui, avec dépendances et recalcul",
+    "Non"
+   ],
+   [
+    "Messages avec les artisans",
+    "Groupes WhatsApp et e-mails lus par un assistant",
+    "Un lien par artisan pour signaler une étape et déposer une facture"
+   ],
+   [
+    "Quoi vérifier avant de payer",
+    "Non mis en avant",
+    "Oui : deux ou trois points essentiels par étape, selon le métier"
+   ],
+   [
+    "Photos et notes qui font preuve",
+    "Documents classés",
+    "Photos datées et notes qui ne s'effacent pas"
+   ],
+   [
+    "Réception et réserves",
+    "Non mis en avant",
+    "Tour pièce par pièce, réserves, procès-verbal, suivi de la reprise"
+   ],
+   [
+    "Éditeur",
+    "Société en cours de création, d'après leurs conditions de vente du 17 novembre 2026",
+    "Kaërt Groupe, SASU immatriculée au RCS de Rennes"
+   ]
+  ],
+  "mieux": {
+   "h": "Ce que GérerMonChantier et VerifierMonDevis font mieux",
+   "items": [
+    "Ils jugent le prix d'un devis avec leurs propres références : Travaux Sans Piège ne le fait pas.",
+    "Ils vérifient l'entreprise dans les registres officiels.",
+    "Ils proposent un planning et regroupent les messages des artisans.",
+    "Pour un chantier court, l'abonnement au mois revient moins cher : six mois coûtent 72 €.",
+    "On peut essayer le suivi un mois sans payer."
+   ]
+  },
+  "pourqui": "GérerMonChantier reste le bon choix si vous cherchez surtout à organiser : des dates, des messages, un budget. VerifierMonDevis est le bon outil si votre question est « ce devis est-il trop cher ? ».",
+  "raisons": {
+   "h": "Ce que Travaux Sans Piège apporte de différent",
+   "items": [
+    [
+     "Vous savez quoi regarder sur place",
+     "Pour chaque métier et chaque étape, deux ou trois points décident du paiement : l'essai sous pression devant vous, le ferraillage sur cales, la pente des évacuations. Un planning ne vous dit pas si le travail est bien fait."
+    ],
+    [
+     "Vous ne payez pas en avance",
+     "Chaque demande de paiement est comparée à ce qui est fini et vérifié. Un défaut ouvert bloque l'étape."
+    ],
+    [
+     "Vous payez une fois",
+     "Un chantier qui prend du retard ne vous coûte pas un mois d'abonnement de plus, et le dossier reste à vous après la réception."
+    ]
+   ]
+  },
+  "appel": [
+   "Un devis sous les yeux ?",
+   "Faites-le vérifier gratuitement : acompte, détail des lignes, décennale, mentions.",
+   "Vérifier mon devis",
+   "/verifier-un-devis/"
+  ],
+  "faqTitre": "Questions sur GérerMonChantier et VerifierMonDevis",
+  "faq": [
+   [
+    "Combien coûte GérerMonChantier ?",
+    "12 € TTC par mois ou 120 € par an pour un chantier, 25 € par mois ou 210 € par an pour des chantiers illimités, avec un mois d'essai sans carte bancaire. Prix relevés le 1er janvier 2027 dans leurs conditions de vente."
+   ],
+   [
+    "VerifierMonDevis est-il gratuit ?",
+    "Oui pour 10 analyses. Le Pass Sérénité, à 4,99 € TTC par mois sans engagement, donne des analyses illimitées et un rapport PDF."
+   ],
+   [
+    "Quelle application puis-je utiliser pour suivre le budget des travaux ?",
+    "GérerMonChantier propose un suivi de budget et de trésorerie. Travaux Sans Piège suit les paiements étape par étape, mais ne fait pas de budget prévisionnel."
+   ],
+   [
+    "Quelle est la différence avec Travaux Sans Piège ?",
+    "Eux organisent et jugent les prix. Nous vous faisons contrôler le travail avant chaque paiement, avec la preuve gardée, jusqu'à la réception."
+   ],
+   [
+    "Peut-on utiliser les deux ?",
+    "Oui. Rien n'empêche de faire analyser le prix d'un devis chez eux, puis de suivre les paiements et la réception avec Travaux Sans Piège."
+   ],
+   [
+    "Lequel est le moins cher ?",
+    "Pour un chantier de moins d'un an, GérerMonChantier : 72 € pour six mois, 120 € pour un an, contre 149 € au minimum chez nous. Au-delà d'un an, ou pour une construction longue, le paiement unique devient plus intéressant."
+   ]
+  ]
+ }
+]

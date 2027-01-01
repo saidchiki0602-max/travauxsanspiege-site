@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import comparatifs from '../../data/comparatifs.json';
+import d from '../../data/pages/comparatif.json';
+import { L } from '../../lib/links';
+const here = Astro.url.pathname;
+---
+<Base title={d.title} description={d.description} path="/comparatif/">
+  <header class="ghero"><div class="wrap">
+    <div class="lbl">Comparatifs</div>
+    <h1>{d.h1}</h1>
+    <p class="lead">{d.lead}</p>
+  </div></header>
+  <section><div class="wrap">
+    <div class="gl">{comparatifs.map((c) => <a href={L(`/comparatif/${c.slug}/`, here)}><b>{c.nom}</b><span>{c.resume}</span></a>)}</div>
+    <div class="prose" style="padding-bottom:0"><h2>{d.h2}</h2>{d.texte.map((x: string) => <p set:html={x} />)}</div>
+  </div></section>
+  <Faq items={d.faq} title="Questions sur ces comparatifs" />
+</Base>
