@@ -44,7 +44,7 @@ Rien ne vous oblige à tout lui confier : le contrat peut ne porter que sur une 
 
 Les honoraires sont **libres**. Deux façons de les fixer existent, et le contrat doit dire laquelle :
 
-- **au pourcentage** du montant des travaux. Pour une mission complète, c'est souvent de l'ordre de **8 à 12 %**, parfois davantage sur un petit chantier ou une rénovation compliquée ;
+- **au pourcentage** du montant des travaux. Pour une mission complète, c'est souvent de l'ordre de **8 à 12 %**, parfois davantage sur un petit chantier ou une rénovation compliquée. C'est un repère de métier : il n'existe aucun barème officiel ;
 - **au forfait** : une somme fixe, définie au départ, pour une mission décrite.
 
 Ce que cela représente pour une mission complète à 8, 10 et 12 % :

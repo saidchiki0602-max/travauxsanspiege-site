@@ -33,7 +33,7 @@ Le **maître d'œuvre** est celui qui conçoit, consulte les entreprises, coordo
 
 ## Ce que vous gagnez
 
-- **Ses honoraires**, souvent de l'ordre de 8 à 12 % du montant des travaux pour une mission complète. Sur 80 000 € de travaux, cela représente 6 000 à 10 000 €.
+- **Ses honoraires**, souvent de l'ordre de 8 à 12 % du montant des travaux pour une mission complète. Sur 80 000 € de travaux, cela représente 6 400 à 9 600 €. C'est un repère de métier : il n'existe aucun barème officiel.
 - **Le choix direct des artisans**, sans intermédiaire.
 - **La maîtrise du rythme et des décisions.**
 

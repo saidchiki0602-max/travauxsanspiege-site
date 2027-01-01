@@ -132,11 +132,10 @@
    }
   ],
   "a_trancher_par_said": [
-   "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi (côté appli).",
-   "Honoraires d'un maître d'œuvre : le guide écrit « 8 à 12 % », la page Tarif « 6 à 12 % », et la fiche du CAUE 13 citée ne donne aucun chiffre. À sourcer ou à retirer.",
-   "Deux guides en ligne disent que l'appli tient le planning (« Étapes de construction », « Suivre son chantier seul ») alors qu'elle n'en fait pas. À corriger dans leur texte.",
-   "Guides : un seul bouton en bas de l'article, et trois libellés pour deux actions. Décision de gabarit pour les 26 guides.",
-   "Le guide « Étapes de construction » donne des durées sans source (4 à 8 mois, autour d'un an)."
+   "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi (côté appli)."
+  ],
+  "tranche_par_said": [
+   "1er janv. 2027 : corriger les phrases sur le planning dans deux guides, marquer les honoraires et les durées comme repères de métier sans barème officiel, et mettre le bouton en haut, après l'article et en bas des 26 guides."
   ]
  }
 }

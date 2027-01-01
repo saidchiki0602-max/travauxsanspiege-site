@@ -26,7 +26,7 @@ const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", it
   { "@type": "ListItem", position: 2, name: "Guides", item: site + '/guides/' },
   { "@type": "ListItem", position: 3, name: h1, item: site + path } ] };
 const ctas: Record<string, [string, string, string, string]> = {
-  devis: ['Votre devis, vérifié en 2 minutes', 'Cinq questions, une note sur 100, et le message prêt à envoyer à l\'artisan. Gratuit, sans compte.', 'Vérifier mon devis', '/verifier-un-devis/'],
+  devis: ['Votre devis, vérifié en 2 minutes', 'Cinq questions, une note sur 100, et le message prêt à envoyer à l\'artisan. Gratuit, sans compte.', 'Vérifier mon devis gratuitement', '/verifier-un-devis/'],
   appli: ['Fernand vous le rappelle au bon moment', 'Travaux Sans Piège liste les points à vérifier avant chaque paiement, photo à l\'appui, et garde la preuve. À partir de 149 € pour tout le chantier, en un seul paiement.', 'Commencer mon suivi', 'https://app.travauxsanspiege.fr/'],
 };
 ctas.suivi = ['Payez chaque étape une fois vérifiée', 'Travaux Sans Piège liste deux ou trois points à contrôler avant chaque paiement, photo datée à l\'appui, jusqu\'à la réception. À partir de 149 €, en un seul paiement. 14 jours pour changer d\'avis.', 'Commencer mon suivi', 'https://app.travauxsanspiege.fr/'];
@@ -40,7 +40,8 @@ const c = ctas[cta] || ctas.devis;
     <div class="lbl" style="margin-top:18px">Guide</div>
     <h1>{h1}</h1>
     <p class="lead">{lead}</p>
-    <div class="meta">Mis à jour le {dateFr} · {minutes} min de lecture</div>
+    <p class="hcta"><a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a><a class="btn gh" href={L('/verifier-un-devis/', here)}>Vérifier mon devis gratuitement</a></p>
+    <div class="meta">Mis à jour le {dateFr} · {minutes} min de lecture<br />Après le clic sur « Commencer mon suivi » : vous entrez votre e-mail, vous payez par carte, et votre suivi s'ouvre.</div>
   </div></header>
   <article class="wrap"><div class="prose">
     <div class="tldr"><div class="lbl">L'essentiel</div><p set:html={tldr} /></div>
@@ -53,5 +54,6 @@ const c = ctas[cta] || ctas.devis;
   <section class="related wrap" style="padding-top:20px">
     <h2>À lire aussi</h2>
     <div class="gl">{related.map((g) => <a href={L(`/guides/${g.slug}/`, here)}><b>{g.title}</b><span>{g.teaser}</span></a>)}</div>
+    <div class="cta-g"><div><div class="t3">Ne payez que ce qui est fait</div><p>De 149 à 690 € selon vos travaux, en un seul paiement. 14 jours pour changer d'avis, remboursement intégral.</p></div><a class="btn w" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a></div>
   </section>
 </Base>

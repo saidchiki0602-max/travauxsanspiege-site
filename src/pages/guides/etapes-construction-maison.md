@@ -75,7 +75,7 @@ Après la réception, il reste à déposer la déclaration d'achèvement en mair
 
 ## Un planning type, à adapter
 
-Ces durées sont des ordres de grandeur pour une maison individuelle classique, pas un engagement : chaque artisan vous donnera les siennes, à faire écrire au devis.
+Ces durées sont des repères de terrain pour une maison individuelle classique. Elles ne viennent d'aucun texte officiel et n'engagent personne : chaque artisan vous donnera les siennes, à faire écrire au devis.
 
 | Phase | Durée indicative | Ce qui la rallonge |
 |---|---|---|
@@ -97,9 +97,9 @@ Ces durées sont des ordres de grandeur pour une maison individuelle classique, 
 
 La parade tient en trois gestes : faire écrire la date de démarrage dans chaque devis, la faire confirmer quinze jours avant, et ne jamais laisser un lot recouvrir le précédent sans l'avoir vérifié. La méthode complète est dans [suivre son chantier seul](/guides/suivre-son-chantier-seul/).
 
-## Tenir ce planning sans y passer ses soirées
+## Garder le fil sans y passer ses soirées
 
-Quinze étapes, une dizaine d'artisans, des dates qui bougent : le plus dur est de garder l'ensemble en tête pendant un an. Travaux Sans Piège tient ce fil pour vous :
+Quinze étapes, une dizaine d'artisans, des dates qui bougent : le plus dur est de garder l'ensemble en tête pendant un an. Travaux Sans Piège ne fait pas le planning à votre place. L'application garde le reste :
 
 - les étapes de votre maison dans l'ordre, avec ce qu'il faut vérifier avant de laisser passer la suivante ;
 - ce qu'il faut photographier avant que ce soit recouvert ;

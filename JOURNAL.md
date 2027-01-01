@@ -1,5 +1,11 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 1er janvier 2027 — trois corrections sur des pages en ligne, validées par Saïd (non publié)
+- Gabarit des 26 guides : boutons « Commencer mon suivi » et « Vérifier mon devis gratuitement » sous le titre, bloc de fin d'article inchangé, nouveau bloc en bas de page. Deux libellés pour deux actions, et ce qui se passe après le clic est écrit.
+- « Étapes de construction » et « Suivre son chantier seul » : l'appli ne fait pas le planning, les deux phrases qui le laissaient croire sont corrigées. Le titre de section « Tenir ce planning… » devient « Garder le fil… ». Aucun H1 touché.
+- Honoraires d'un maître d'œuvre : « 8 à 12 % » gardé comme repère de métier, avec la mention « aucun barème officiel » ; la page Tarif disait « 6 à 12 % », alignée ; l'exemple sur 80 000 € corrigé (6 400 à 9 600 €).
+- Durées du guide « Étapes de construction » : gardées, présentées comme des repères de terrain qui ne viennent d'aucun texte officiel.
+
 ## 1er janvier 2027 — référencement : 7 guides ajoutés (non publié)
 - Guides : choisir un artisan, contrat de travaux, planning de rénovation, levée des réserves, déclaration d'ouverture de chantier, rénover une maison ancienne, devis trop élevé.
 - Sources officielles ouvertes et lues le jour même : Service-Public (F2533, F34554, F17578, F2082, F1992, F2032, F2958), Code civil article 1792-6, DGCCRF, Institut national de la consommation, ministère chargé de la santé (amiante), Justice.fr (plomb). France Rénov' en maintenance : aucune de ses pages n'est citée.
