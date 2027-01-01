@@ -1,0 +1,1399 @@
+        Kaërt                                                                                                                                       Document de méthode
+
+
+
+
+MÉTHODE SAAS
+
+
+
+Site et architecture
+Dix étapes pour passer d'un produit à un site complet : arborescence,
+pages, comparatifs et parcours d'inscription.
+
+
+
+
+00                             01                          Étape 0                       Étape 1                     Étape 2                       Étape 3
+Guide pour l'IA                Vue d'ensemble et entrées   Définir l'ICP                 Cadrer avant de dessiner    Poser le mood board           Construire la page d'accueil
+
+Étape 4                        Étape 5                     Étape 6                       Étape 7                     Étape 8                       Étape 9
+Valider un gabarit sur une     Décliner par le contenu     Répéter pour chaque type de   Étudier la concurrence et   Passer les blocs communs en   Dessiner le parcours
+seule page                                                 page                          sourcer                     composants                    d'inscription
+
+Étape 10                       Étape 11                    Variante                      Journal                     Annexe
+Finir par les passes           Mesurer                     Site client Webenvue 2.0      Ajouts du 30 déc. 2026      Les 82 critères de contrôle
+transversales
+
+
+
+
+Kaërt Groupe · Les logiciels des métiers du bâtiment                                                                                                           kaertgroupe.com
+  À lire en premier · instructions pour Claude                                                                                                                                         0 0 · G U I D E P O U R L' I A
+
+
+
+Guide pour l'IA
+Ce fichier décrit une méthode pour concevoir le site d'un produit SaaS. Si tu es une IA à qui l'on vient de le confier, ces instructions passent avant tout le reste du fichier.
+
+
+1. Comment lire le fichier
+Chaque onglet est une étape. Lis-les dans l'ordre : « 01 · Vue d'ensemble et entrées », puis « Étape 0 · ICP », puis « Étape 1 » à « Étape 10 ».
+Sur chaque onglet d'étape, tu trouves toujours les mêmes blocs : l'objectif, les entrées, ce qu'il faut faire, le livrable, le critère « C'est validé quand », le piège, le modèle à reprendre et un
+encadré « Pour l'IA » avec ce que tu dois demander, produire et vérifier.
+Ce fichier se lit, il ne se modifie pas. Tu travailles dans le fichier Figma du produit.
+
+
+2. Les règles de travail
+          Ne saute aucune étape                                                                                   Termine une étape avant d'ouvrir la suivante
+      1                                                                                                     2
+          S'il manque une entrée, demande-la avant de continuer, ou propose de la                                 Annonce le livrable et vérifie le critère « C'est validé quand ».
+          produire.
+
+
+          Valide sur une page avant de multiplier                                                                 Vérifie chaque modification en capture
+      3                                                                                                     4
+          Jamais dix pages d'un coup sans un gabarit approuvé par l'utilisateur.                                  Ne dis pas « c'est fait » sans l'avoir vu. Dis aussi ce que tu n'as pas vérifié.
+
+
+          Signale tout ce que tu supposes                                                                         N'invente aucune preuve
+      5                                                                                                     6
+          Fonctions du produit, chiffres, promesses : liste-les à part, à valider.                                Ni témoignage, ni note, ni client, ni chiffre présenté comme réel. Les exemples
+                                                                                                                  sont marqués comme exemples.
+
+
+          N'utilise que les logos fournis                                                                         Source tout ce qui concerne un concurrent
+      7                                                                                                     8
+          Ne télécharge pas et ne redessine pas le logo d'un tiers.                                               Chaque prix ou limite porte sa source et sa date. Affiche aussi ce que le
+                                                                                                                  concurrent fait mieux.
+
+
+          Un mot-clé principal par page                                                                           Écris dans la langue du site
+      9                                                                                                     10
+          Jamais deux pages sur le même mot-clé. Signale les chevauchements.                                      Phrases courtes, vocabulaire du client, pas de jargon inutile.
+
+
+3. Les décisions à faire prendre à l'utilisateur
+À ces moments, arrête-toi et demande. Ne décide pas à sa place.
+ Étape                Décision
+
+ 0                    Choisir l'ICP prioritaire et confirmer les hypothèses
+
+ 1                    Valider l'arborescence et le mot-clé de chaque page
+
+ 2                    Choisir la direction du mood board
+
+ 3                    Valider le hero et le système graphique
+
+ 4                    Valider le gabarit avant toute déclinaison
+
+ 7                    Valider l'angle de chaque comparatif
+
+ 9                    Choisir le modèle d'entrée : essai avec carte, essai sans carte, version gratuite ou démo
+
+ 10                   Trancher chaque point resté ouvert
+
+
+4. Les conventions dans le fichier du produit
+
+  Onglets                                        Nom des pages maquettées             Sections                                  Composants                                Textes
+  « Site », « Design System », «                 « Type · Nom (devise, langue) »,     Numérotées dans l'ordre, « 01 ·           Préfixés par leur usage, « Page           Toujours en vrai texte, jamais
+  Onboarding », « Concurrence                    par exemple « Fonctionnalité ·       Hero », « 02 · … ».                       / Header », « Tarifs / Plans ».           en image.
+  ».                                             Nom de la fonctionnalité (€,
+                                                 FR) ».
+
+
+
+5. Comment rendre compte
+Après chaque étape, quatre points, dans cet ordre : ce qui est fait, ce qui a été vérifié et ce qui ne l'a pas été, ce qui est supposé, la prochaine décision à prendre.
+
+6. Le message de démarrage
+À copier par l'utilisateur quand il te confie ce fichier :
+
+
+     Voici ma méthode pour concevoir le site d'un SaaS : [lien de ce fichier]. Applique-la à [nom du produit], dont le site actuel est [adresse]. Commence par l'onglet « 00 · Guide
+     pour l'IA », puis « 01 · Vue d'ensemble et entrées », et dis-moi quelles entrées il te manque avant de dessiner quoi que ce soit.
+
+
+
+
+      Kaërt   Méthode SaaS · Site et architecture                                                                                                                                                              2 / 18
+   Méthode réutilisable · tout produit SaaS                                                                                                                                           01 · VUE D'ENSEMBLE ET ENTRÉES
+
+
+
+Concevoir le site d'un SaaS
+Concevoir le site d'un SaaS. Dix étapes pour passer d'un produit à un site complet : arborescence, pages, comparatifs et parcours d'inscription. À dérouler dans l'ordre, pour chaque
+nouveau produit.
+
+               Réunir les entrées                                                           Dérouler les dix étapes                                                S'appuyer sur les modèles
+      1                                                                             2                                                                         3
+               La partie 1 liste ce qu'il faut avoir avant d'ouvrir                         Chaque étape a un livrable et un critère de                            L'arborescence type, les gabarits de page et la
+               une maquette. Sans elles, on dessine à l'aveugle.                            validation. On ne passe pas à la suivante tant qu'il                   liste de contrôle se reprennent tels quels, puis
+                                                                                            n'est pas rempli.                                                      s'adaptent au produit.
+
+
+
+  0                      1                  2                     3                     4                  5                     6                   7                 8                  9                 10
+  ICP                    Cadrer             Mood board            Page                  Gabarit            Décliner              Types de            Concurrence       Composants         Inscription       Finitions
+  À qui on vend, et      L'arborescence     Une direction
+                                                                  d'accueil             Une page           Le contenu
+                                                                                                                                 page                Comparatifs       Une                Du premier clic   Passes
+  à qui on ne vend       et un mot-clé      visuelle choisie      La promesse et        validée par type   change, pas la        Tous les piliers,   sourcés et        modification,      au compte         transversales et
+  pas                    par page                                 le système                               structure             puis les pages      tunnels           toutes les pages                     contrôle
+                                                                  graphique                                                      uniques
+
+
+
+
+PA R T I E 1
+Ce qu'il faut réunir avant de commencer
+Sept entrées. Si l'une manque, c'est la première chose à produire.
+
+   Le produit                                                  Les cibles                                              Les concurrents                                        Les mots-clés
+        La liste des fonctionnalités                             La buyer journey par profil                                3 à 5 concurrents directs                            Une étude avec les volumes
+        Les plans, les prix et les limites de                    Les questions de chaque profil avant                       L'alternative gratuite                               Les requêtes par fonctionnalité
+        chaque plan                                              d'acheter                                                  Ce que fait le visiteur aujourd'hui sans             Les requêtes de comparaison
+        Ce que le produit ne fait pas                            Le profil prioritaire                                      vous
+
+
+   La marque                                                   Les preuves                                             Le modèle d'entrée                                     L'existant Ajout
+        Le nom et le logo                                        Les avis et témoignages réels                              Essai, version gratuite ou démo                      Le site actuel et ses pages déjà
+        Les couleurs et la typographie                           Les clients que l'on peut citer                            Avec ou sans carte bancaire                          référencées
+        Le ton                                                   Les chiffres vérifiables                                   Ce qui se passe après l'inscription                  Les adresses à conserver ou à
+                                                                                                                                                                                 rediriger
+                                                                                                                                                                                 La charte et les photos déjà là
+
+
+
+Trois principes
+   Valider sur une page avant de multiplier                                        Vérifier en capture après chaque modification                            Dire ce qui est supposé
+   Chaque type de page est d'abord réglé seul. Les                                 Une page n'est dite terminée que vue. Ce qui n'a pas été                 Tout ce qui ne vient pas du client ou d'une source est
+   déclinaisons héritent de ses corrections.                                       contrôlé est signalé.                                                    listé à valider.
+
+
+
+
+      Kaërt       Méthode SaaS · Site et architecture                                                                                                                                                                    3 / 18
+  Étape 0 · avant les dix étapes                                                                                                                                                                      É TA P E 0 · D É F I N I R L' I C P
+
+
+                                                                                                                                                                              LIVRABLE
+                                                             Entrées                                 À faire
+     0                                                          Les clients actuels ou les                Lister les segments possibles : taille, secteur,
+                                                                                                                                                                              La fiche ICP et la buyer journey par profil.
+
+                                                                premiers utilisateurs                     équipe, pays
+   Définir l'ICP                                                Les échanges de vente                     Noter chaque segment : douleur, budget, facilité                     C' EST VA L I DÉ Q UA N D
+                                                                et de support                             à joindre, vitesse de décision                                       On peut dire en une phrase pour qui est
+   Savoir à qui on vend avant de décider
+                                                                Le produit et ses prix                    Choisir un ICP prioritaire et deux secondaires au                    le produit, et pour qui il ne l'est pas.
+   quoi montrer.
+                                                                                                          plus
+                                                                                                          Décrire pour chacun l'acheteur, l'utilisateur et le                 L E PI ÈG E
+                                                                                                          déclencheur d'achat                                                 Viser tout le monde : le site ne parle alors à
+                                                                                                          Écrire noir sur blanc qui n'est pas la cible                        personne.
+
+
+LE MODÈLE À REPRENDRE
+La fiche ICP
+Une fiche par profil retenu. La dernière colonne dit où chaque réponse sert dans le site.
+
+ Champ                                                 Ce qu'on y met                                                                               Où ça sert dans le site
+
+ L'entreprise                                          Taille, secteur, pays, langue, maturité                                                      Les pages « Pour qui » et le choix des preuves
+
+ L'acheteur                                            Son rôle, qui signe, qui influence                                                           Le ton, la page tarifs, l'offre accompagnée
+
+ L'utilisateur                                         Qui se sert du produit au quotidien, et à quelle fréquence                                   Les aperçus du produit et les pages de fonctionnalité
+
+ La douleur principale                                 Le problème, dans ses mots à lui                                                             Le hero et la section « constat » de l'accueil
+
+ Le déclencheur                                        L'événement qui le fait chercher une solution maintenant                                     L'action principale et les portes d'entrée
+
+ La solution actuelle                                  Un concurrent, un tableur, un prestataire, ou rien                                           Les pages comparatif
+
+ Les critères de choix                                 Ce qu'il compare avant de décider                                                            Le tableau comparatif et l'ordre des fonctionnalités
+
+ Les objections                                        Ce qui le fait hésiter                                                                       La FAQ et les réassurances sous les boutons
+
+ Le budget et le mode d'achat                          Ce qu'il peut payer, seul ou à plusieurs, carte ou devis                                     Les plans et le modèle d'entrée de l'étape 9
+
+ Ce qu'il cherche                                      Ses recherches, ses sources, ses communautés                                                 L'étude de mots-clés et les ressources
+
+ Ses mots                                              Le vocabulaire qu'il emploie pour le produit et la tâche                                     Les titres, les étiquettes, le menu
+
+ Hors cible                                            Les signes qu'il n'est pas fait pour le produit                                              Ce que le site ne promet pas
+
+LE MODÈLE À REPRENDRE
+
+La grille pour choisir l'ICP prioritaire
+Une ligne par segment, une note de 1 à 5 par colonne. Le meilleur total devient l'ICP prioritaire.
+
+ Segment                        Douleur forte                    Budget disponible                       Facile à joindre                Décide vite                 Preuves déjà disponibles                             Total
+
+ [Segment 1]
+
+ [Segment 2]
+
+ [Segment 3]
+
+ [Segment 4]
+
+LE MODÈLE À REPRENDRE
+La buyer journey par profil
+À remplir pour l'ICP prioritaire, puis pour les secondaires. Elle donne les piliers de l'étape 1.
+
+ Moment                                          Ce qu'il se dit                Ce qu'il cherche                                                                           Le pilier qui répond
+
+ Il découvre le problème                         [sa phrase]                    Des explications, des guides                                                               Ressources
+
+ Il cherche une solution                         [sa phrase]                    Un outil pour une tâche, ou pour une plateforme                                            Fonctionnalités, terrain d'usage
+
+ Il compare                                      [sa phrase]                    Des alternatives, des avis, « est-ce fait pour moi »                                       Comparatif, pour qui
+
+ Il décide                                       [sa phrase]                    Le prix, l'essai, les conditions                                                           Tarifs, inscription
+
+ Il utilise                                      [sa phrase]                    De l'aide, des résultats rapides                                                           Produit, centre d'aide
+
+
+  Où trouver les réponses                                                        Les règles                                                                    Ce que l'ICP décide ensuite
+     Cinq à dix entretiens avec des clients ou des                                 Un seul ICP prioritaire, deux secondaires au plus                              Les profils des pages « Pour qui »
+     prospects                                                                     Des faits observés, pas des intuitions                                         Les concurrents à comparer
+     Les appels de vente et les messages de support                                Ce qui n'est pas vérifié est marqué « hypothèse »                              Le plan mis en avant et le modèle d'entrée
+     Les avis laissés sur les concurrents                                          On garde ses mots, on ne les reformule pas                                     Les preuves à montrer en premier
+     Les données d'usage du produit, si elles existent
+
+
+
+     Pour l'IA
+
+  Ce que tu fais à cette étape
+     DEMANDE                                                    PRODUIS                                                VÉRIFIE                                                 ARRÊTE-TOI POUR
+         Qui achète aujourd'hui ou a montré                        La grille de notation                                    Chaque ligne vient d'un fait ou est                    Faire choisir l'ICP prioritaire
+         de l'intérêt                                              Une fiche ICP par profil retenu                          marquée « hypothèse »                                  Faire confirmer les hypothèses avant
+         Les entretiens, appels ou messages                        La buyer journey de chaque profil                        La phrase « pour qui, pour qui pas »                   l'étape 1
+         disponibles                                                                                                        tient en une ligne
+         Les segments déjà en tête                                                                                          Trois profils au plus
+
+
+
+
+    Kaërt        Méthode SaaS · Site et architecture                                                                                                                                                                               4 / 18
+  Étape 1 sur 10                                                                                                                                                          É TA P E 1 · C A D R E R AVA N T D E D E S S I N E R
+
+
+                                                                                                                                                                     LIVRABLE
+                                                          Entrées                             À faire
+     1                                                     L'ICP validé à l'étape 0               Lister les façons dont on cherche le produit : par
+                                                                                                                                                                     L'arborescence, avec un mot-clé par page.
+
+                                                           La buyer journey                       tâche, par profil, par comparaison, par
+  Cadrer avant de                                          L'étude de mots-clés                   plateforme
+
+  dessiner                                                 La liste des                           En déduire les piliers du site
+                                                                                                                                                                     C' EST VA L I DÉ Q UA N D
+                                                           fonctionnalités                        Attribuer un mot-clé principal à chaque page, et
+  Décider de l'arborescence avant toute                                                           un seul                                                            Chaque page a une adresse, un mot-clé
+  maquette.                                                                                       Repérer les pages qui visent le même mot-clé                       et un rôle. Aucun mot-clé n'est attribué
+                                                                                                                                                                     deux fois.
+                                                                                                  Noter pour chaque mot-clé qui le tape : futur
+                                                                                                  client ou simple curieux. Écarter les pages qui ne
+                                                                                                  servent pas la cible. Ajout
+                                                                                                  En cas de refonte, garder chaque ancienne
+                                                                                                  adresse ou prévoir sa redirection. Ajout                           L E PI ÈG E
+                                                                                                  Taper chaque mot-clé dans Google et noter qui                      Ouvrir la maquette avant d'avoir la liste des
+                                                                                                  sort en première page. Une page produit ne vise                    pages.
+                                                                                                  un mot-clé que si Google y montre déjà des
+                                                                                                  pages produit. Ajout
+
+
+LE MODÈLE À REPRENDRE
+L'arborescence type d'un site SaaS
+Un pilier par façon de chercher le produit. Les noms entre crochets se remplacent par ceux du produit.
+ Pilier                   La question du visiteur              Modèle d'adresse                             Type de mot-clé                                                   Nombre de pages
+
+ Accueil                  « Qu'est-ce que c'est ? »            /                                            Le nom de la catégorie : « outil de… », « logiciel de… »          1
+
+ Fonctionnalités          « Je cherche un outil pour… »        /fonctionnalites/[fonctionnalité]            L'outil ou la tâche : « suivi de… », « audit de… »                1 par fonctionnalité, plus la page pilier
+
+ Terrain d'usage          « Est-ce que ça marche avec… »       /[terrain]/[plateforme]                      Le nom de la plateforme, du canal ou du moteur                    1 par plateforme, plus la page pilier
+
+ Pour qui                 « Est-ce fait pour moi ? »           /pour/[profil]                               La catégorie suivie du profil                                     1 par profil, plus la page pilier
+
+ Comparatif               « Est-ce mieux que… »                /comparatif/alternative-[concurrent]         « alternative [concurrent] », « [catégorie] gratuit »             1 par concurrent, plus le gratuit
+
+ Tarifs                   « Combien ça coûte ? »               /tarifs                                      « prix » ou « tarif » suivi de la catégorie                       1
+
+ Ressources               « Comment faire pour… »              /ressources/[sujet]                          Les questions, les guides, les outils gratuits                    Le plus gros du trafic
+
+ Conversion               « Comment je commence ? »            /contact, inscription, connexion             Aucun                                                             2 à 8 écrans
+
+
+  Les quatre règles                                                       Les pages qu'on oublie                                                    À ranger hors étude de mots-clés
+     Un mot-clé principal par page                                            Les outils gratuits et les guides, souvent les plus                         Inscription et connexion
+     L'adresse porte le nom de l'outil, le texte parle de la                  cherchés                                                                    Parcours d'essai et de paiement
+     tâche                                                                    L'alternative gratuite au produit                                           Mentions légales, confidentialité, conditions
+     Chaque dossier a sa page pilier, qui résume ses pages                    La page 404, le contact, les pages légales                                  Centre d'aide
+     filles                                                                   L'écran qui suit le clic sur le bouton principal
+     Deux pages qui se chevauchent : on fusionne, ou on
+     sépare nettement les angles
+
+
+
+     Pour l'IA
+
+  Ce que tu fais à cette étape
+     DEMANDE                                               PRODUIS                                            VÉRIFIE                                                 ARRÊTE-TOI POUR
+          La buyer journey par profil                        L'arborescence sous forme d'arbre                    Aucun mot-clé sur deux pages                            Faire valider l'arborescence
+          L'étude de mots-clés, ou propose de                copiable                                             Chaque profil et chaque concurrent                      Faire trancher les chevauchements
+          la faire                                           Un tableau page, adresse, mot-clé                    a sa page
+          La liste des fonctionnalités et des                principal, volume, rôle                              Chaque page a un rôle clair
+          concurrents                                        La liste des pages à forte demande
+                                                             qui manquent
+
+
+
+
+    Kaërt        Méthode SaaS · Site et architecture                                                                                                                                                                    5 / 18
+  Étape 2 sur 10                                                                                                                                                                É TA P E 2 · P O S E R L E M O O D B OA R D
+
+
+                                                                                                                                                                  LIVRABLE
+                                                          Entrées                                À faire
+     2                                                      La fiche ICP de l'étape 0               Relever ce que font les concurrents, pour s'en
+                                                                                                                                                                  Le mood board, avec une direction
+                                                                                                                                                                  retenue.
+                                                            La marque existante, si                 distinguer
+   Poser le mood                                            elle existe                             Rassembler 15 à 30 références : sites, interfaces,
+   board                                                    Les sites des                           typographies, motifs                                          C' EST VA L I DÉ Q UA N D
+                                                                                                                                                                  L'utilisateur a choisi une direction et
+                                                            concurrents                             Les trier en deux ou trois directions, chacune
+   Fixer la direction visuelle avant de                                                             avec un nom                                                   peut dire en trois mots l'effet recherché.
+   dessiner la première page.                                                                       Pour chaque direction : couleurs, typographie,
+                                                                                                    formes, images, ton                                           L E PI ÈG E
+                                                                                                    Faire choisir une direction, et noter ce qu'on                Dessiner la page d'accueil « pour voir » : on
+                                                                                                    refuse                                                        valide alors un goût, pas une direction.
+
+
+LE MODÈLE À REPRENDRE
+La planche d'une direction
+Une planche par direction, toutes construites de la même façon pour pouvoir les comparer.
+
+ Bloc                                    Ce qu'on y met                                                                                                     Combien
+
+ L'intention                             Trois adjectifs qui décrivent l'effet recherché, et leur contraire                                                 3
+
+ Les couleurs                            Un fond, un noir, une couleur d'accent, un gris, montrés en aplats                                                 4à6
+
+ La typographie                          Une police de titres et une de texte, montrées sur un vrai titre du produit                                        1à2
+
+ Les formes                              Rayons des cartes, traits, ombres, densité de la page                                                              Un exemple de carte et de bouton
+
+ Le motif de marque                      Un décor de fond répétable : trame, lignes, grain, dégradé                                                         1
+
+ Les images                              Illustrations, captures stylisées, photos ou icônes                                                                4 à 6 références
+
+ L'interface                             La façon de montrer le produit dans les pages                                                                      3 à 5 références
+
+ Le ton                                  Trois titres d'exemple écrits dans le ton visé                                                                     3
+
+ À éviter                                Ce qui ressemble trop à un concurrent, ou ne parle pas à l'ICP                                                     Autant que nécessaire
+
+LE MODÈLE À REPRENDRE
+
+Le relevé visuel des concurrents
+Une ligne par concurrent. Il sert à se distinguer, pas à imiter.
+ Concurrent                          Couleur dominante                      Typographie                Façon de montrer le produit                       Ce qu'on garde                       Ce qu'on évite
+
+ [Concurrent 1]
+
+ [Concurrent 2]
+
+ [Concurrent 3]
+
+LE MODÈLE À REPRENDRE
+
+La grille pour choisir la direction
+Oui ou non par case. La direction retenue doit répondre oui partout.
+ Critère                                                                                                                    Direction A                  Direction B                         Direction C
+
+ Elle parle à l'ICP prioritaire
+
+ Elle se distingue des concurrents
+
+ Elle tient sur trente pages, pas seulement sur l'accueil
+
+ Les textes restent lisibles, le contraste est suffisant
+
+ Elle respecte la marque existante
+
+ Elle peut servir aussi dans le produit
+
+
+  Où chercher les références                                                 Les règles                                                          Ce que le mood board décide ensuite
+     Des SaaS d'autres secteurs, pour ne pas copier la                         Deux ou trois directions, pas plus                                    Le système graphique de l'étape 3
+     catégorie                                                                 Chaque direction a un nom                                             Le motif de fond et les signes de marque
+     Les galeries de sites et d'interfaces                                     Les références inspirent, elles ne se copient pas                     Le style des aperçus du produit
+     Les fonderies, pour la typographie                                        Aucun logo ni élément de marque d'un tiers dans le                    Le ton des titres
+     Le produit lui-même, dont les écrans donnent déjà un                      rendu
+     style
+
+
+
+     Pour l'IA
+
+  Ce que tu fais à cette étape
+     DEMANDE                                                PRODUIS                                             VÉRIFIE                                            ARRÊTE-TOI POUR
+         La marque existante et ce qui est                     Le relevé visuel des concurrents                   Le contraste des textes sur chaque                  Faire choisir une direction avant
+         imposé                                                Deux ou trois planches de direction                fond                                                d'ouvrir la page d'accueil
+         Les sites que l'utilisateur aime, ceux                La grille de choix remplie                         Les directions sont vraiment                        Noter ce que l'utilisateur refuse
+         qu'il n'aime pas, et pourquoi                                                                            différentes
+         Trois adjectifs pour l'effet recherché                                                                   Rien n'est copié d'une marque tierce
+
+
+
+
+    Kaërt        Méthode SaaS · Site et architecture                                                                                                                                                                 6 / 18
+  Étape 3 sur 10                                                                                                                                                É TA P E 3 · C O N S T R U I R E L A PAG E D 'AC C U E I L
+
+
+                                                                                                                                                                 LIVRABLE
+                                                            Entrées                            À faire
+     3                                                       Le mood board validé à               Écrire le hero : une promesse, une action
+                                                                                                                                                                 La page d'accueil et le système graphique.
+
+                                                             l'étape 2                            Ajouter une section par pilier, avec un lien vers lui
+   Construire la                                             L'arborescence                       Poser les tarifs et les preuves
+   page d'accueil                                            La marque                            Fixer les couleurs, les titres, les cartes et les
+                                                             Les plans et les prix                boutons                                                        C' EST VA L I DÉ Q UA N D
+   Fixer la promesse et le système
+                                                                                                  Chaque page parle à l'acheteur. Accueil : le H1                Depuis l'accueil, on atteint chaque pilier
+   graphique sur la page la plus vue.
+                                                                                                  porte le mot-clé en entier, puis « qui » et ce que             en un clic. Le hero dit quoi faire.
+                                                                                                  l'acheteur obtient. Pages intérieures : le H1 est le
+                                                                                                  mot-clé seul, et la phrase du dessous dit ce que
+                                                                                                  l'acheteur obtient. Test : « et alors, qu'est-ce que
+                                                                                                  j'y gagne ? » Ajout
+                                                                                                  Lister les 5 raisons d'hésiter et y répondre sur la            L E PI ÈG E
+
+                                                                                                  page. Sans preuve disponible, montrer qui est                  Multiplier les versions du hero sans avoir
+                                                                                                  derrière et signaler le manque. Ajout                          écrit le reste de la page.
+                                                                                                  Dessiner et vérifier la page au format téléphone.
+                                                                                                   Ajout
+
+
+
+LE MODÈLE À REPRENDRE
+Les sections d'une page d'accueil SaaS
+Dans l'ordre. Chaque section a un rôle et renvoie vers un pilier.
+ Section                            Son rôle                                         Ce qu'elle contient                                                                                        Vers quel pilier
+
+ Menu                               Donner accès aux piliers                         Logo à gauche, piliers au centre, action principale à droite                                               Tous
+
+ Hero                               Dire ce que c'est et faire agir                  Promesse avec le mot-clé, champ ou bouton, réassurances, aperçu du produit                                 Inscription
+
+ Constat                            Montrer qu'on a compris                          Les questions que se pose le visiteur, par situation                                                       Aucun
+
+ Terrain d'usage                    Montrer où le produit agit                       Une carte par plateforme, canal ou moteur                                                                  Terrain d'usage
+
+ Fonctionnalités                    Montrer ce qu'il fait                            Une grille : deux cartes phares, puis les autres                                                           Fonctionnalités
+
+ Appel intermédiaire                Rattraper ceux qui sont convaincus               Titre, phrase, action principale                                                                           Inscription
+
+ Tarifs                             Répondre à « combien »                           Les plans, la bascule mensuel ou annuel, l'offre accompagnée                                               Tarifs
+
+ Pour qui                           Aider à se reconnaître                           Une carte par profil                                                                                       Pour qui
+
+ Comparatif                         Répondre à « pourquoi vous »                     Un tableau court et les liens vers chaque comparatif                                                       Comparatif
+
+ Preuves                            Rassurer                                         Témoignages réels, logos clients autorisés                                                                 Aucun
+
+ FAQ                                Lever les dernières objections                   5 à 7 questions                                                                                            Ressources
+
+ Appel final                        Dernière chance d'agir                           La même action que le hero                                                                                 Inscription
+
+ Pied de page                       Tout retrouver                                   Une colonne par pilier                                                                                     Tous
+
+
+  Le système graphique à fixer                                               Les signes de marque                                                   Les règles de rythme
+     Une couleur d'accent, un noir, un gris de fond                            Un motif de fond de marque, réservé au hero, les                       Les fonds alternent d'une section à l'autre
+     Une police pour les titres et les textes                                  autres sections ayant un fond uni et quelques effets                   La même largeur de contenu partout
+     Trois tailles de titre et leur interligne                                 propres à la marque                                                    Les cartes d'une rangée ont la même hauteur
+                                                                               Un mot surligné dans les titres
+     Un style de carte (rayon, marge, fond)                                                                                                           Les liens des cartes sont alignés en bas
+                                                                               Des badges logo et mot pour les plateformes citées
+     Deux boutons, principal et secondaire
+                                                                               Des aperçus du produit dessinés, pas des captures
+
+
+
+     Pour l'IA
+
+  Ce que tu fais à cette étape
+     DEMANDE                                                 PRODUIS                                           VÉRIFIE                                            ARRÊTE-TOI POUR
+          Le logo, les couleurs, la typographie                  Le hero d'abord, puis la page section           Chaque pilier est atteint en un clic                Faire valider le hero
+          Les plans et les prix                                  par section                                     depuis l'accueil                                    Faire valider le système graphique
+          Les preuves réelles disponibles                        Le système graphique                            Le hero contient le mot-clé de la                   avant d'aller plus loin
+                                                                 Les blocs qui serviront aux autres              page et une seule action
+                                                                 pages                                           Aucune preuve inventée
+
+
+
+
+    Kaërt        Méthode SaaS · Site et architecture                                                                                                                                                                7 / 18
+  Étape 4 sur 10                                                                                                                                É TA P E 4 · VA L I D E R U N G A B A R I T S U R U N E S E U L E PAG E
+
+
+                                                                                                                                                               LIVRABLE
+                                                       Entrées                              À faire
+     4                                                  Le système graphique                    Faire trois sections de test, puis la page entière
+                                                                                                                                                               Un gabarit par type de page.
+
+                                                        Une fonctionnalité bien                 La relire sous quatre angles : structure SEO,
+   Valider un                                           connue                                  résultats Google, cohérence avec l'accueil, niveau             C' EST VA L I DÉ Q UA N D
+
+
+   gabarit sur une                                                                              de finition                                                    La page tient sans explication, et son
+                                                                                                                                                               plan peut se décrire en une liste de
+                                                                                                Corriger jusqu'à ce qu'elle plaise
+   seule page                                                                                   Vérifier le gabarit en capture au format téléphone
+                                                                                                                                                               sections.
+
+   Régler tous les défauts une fois, pas                                                        avant de décliner : rien ne déborde, boutons
+                                                                                                                                                               L E PI ÈG E
+   dix.                                                                                         atteignables au pouce. Ajout
+                                                                                                                                                               Lancer dix pages en parallèle et corriger
+                                                                                                                                                               dix fois le même défaut.
+
+LE MODÈLE À REPRENDRE
+Les gabarits par type de page
+La liste des sections, dans l'ordre. Tous reprennent le hero et l'appel à l'action de l'accueil.
+
+ Page fonctionnalité                                   Page terrain d'usage                                  Page pour qui                                      Page comparatif
+
+ Hero, avec l'aperçu du bon écran                      Hero, avec le badge de la plateforme                  Hero, avec l'aperçu vu par ce profil               Hero, avec les deux noms
+
+ Comment ça marche, en étapes illustrées               Comment ça marche sur cette plateforme                Trois situations : avant, avec le produit          Le verdict en une carte
+
+ Ce que vous voyez, en trois vues                      Ce que vous voyez                                     La vue d'ensemble de son activité                  Le tableau ligne par ligne, daté et sourcé
+
+ Appel à l'action                                      Pourquoi ça fonctionne ainsi                          Une semaine type                                   Trois raisons de choisir
+
+ Tarifs                                                Appel à l'action                                      Ce que ça coûte, ramené à son unité                Appel à l'action
+
+ Fonctionnalités liées                                 Tarifs                                                Une preuve de ce profil, si elle existe            Tarifs
+
+ Un autre pilier                                       Les autres plateformes                                Tarifs, avec le plan conseillé                     Fonctionnalités
+
+ Pour qui                                              Pour qui                                              Les autres profils                                 FAQ
+
+ FAQ                                                   FAQ                                                   FAQ                                                Les autres comparatifs
+
+ Appel final                                           Appel final                                           Appel final                                        Appel final
+
+LE MODÈLE À REPRENDRE
+
+Les quatre relectures du gabarit
+À faire dans cet ordre, sur la page type, avant de décliner.
+
+           Structure SEO                                        Résultats de recherche                             Cohérence                                                 Finition
+    1                                                    2                                                    3                                                     4
+              Le H1 contient le mot-clé                           Regarder ce que le moteur                           Même largeur de contenu que                              Aucune section réduite à trois
+              principal                                           classe sur le mot-clé                               l'accueil                                                cartes de texte
+              L'étiquette au-dessus porte la                      Guides ou pages produit ?                           Fonds alternés                                           Un aperçu du produit par idée
+              tâche                                               Quel thème revient partout                          Titres, cartes et boutons                                Fonds unis, un effet de marque
+              Les H2 portent les variantes                        Ce qui manque à la page pour y                      identiques                                               par section au plus, pas de
+              Les ancres décrivent la page                        répondre                                            Hauteurs égales par rangée                               motif répété
+              cible                                                                                                                                                            Appels à l'action répartis sur la
+              Le fil d'Ariane est présent                                                                                                                                      page
+              Une phrase définit le sujet
+
+
+
+     Pour l'IA
+
+  Ce que tu fais à cette étape
+     DEMANDE                                            PRODUIS                                             VÉRIFIE                                             ARRÊTE-TOI POUR
+          Quelle page servira de gabarit                     Trois sections de test, puis la page             Les quatre relectures sont passées                   Faire valider le gabarit avant toute
+          Ce qui déplaît dans la première                    entière                                          La page reprend le hero et l'appel à                 déclinaison
+          version, section par section                       La liste des sections du gabarit                 l'action de l'accueil
+                                                             Les corrections demandées,                       Les fonds alternent, la grille est celle
+                                                             appliquées une seule fois                        de l'accueil
+
+
+
+
+    Kaërt        Méthode SaaS · Site et architecture                                                                                                                                                             8 / 18
+  Étape 5 sur 10                                                                                                                                                              É TA P E 5 · D É C L I N E R PA R L E C O N T E N U
+
+
+                                                                                                                                                                         LIVRABLE
+                                                           Entrées                                     À faire
+      5                                                       Le gabarit validé                          Écrire pour chaque page : titre, sous-titre, étapes,
+                                                                                                                                                                         Toutes les pages d'un même type.
+
+                                                              La fiche de chaque page                    aperçus, questions
+   Décliner par le                                                                                       Cloner le gabarit et y injecter le contenu                      C' EST VA L I DÉ Q UA N D
+
+
+   contenu                                                                                               Adapter la mise en page là où le sujet le demande
+                                                                                                                                                                         Deux pages du même type ont le même
+                                                                                                                                                                         plan et des contenus différents.
+                                                                                                         Écrire le titre Google et la description de chaque
+   Changer le contenu, jamais la
+                                                                                                         page avant de la construire, après avoir lu les dix
+   structure.                                                                                            premiers résultats sur le mot-clé. Ajout                        L E PI ÈG E
+                                                                                                                                                                         Recopier le même texte en changeant un
+                                                                                                                                                                         mot.
+
+LE MODÈLE À REPRENDRE
+La fiche de contenu d'une page
+À remplir pour chaque page avant de toucher au gabarit.
+
+ Champ                                    Ce qu'on y met                                                                        Règle
+
+ Nom et adresse                           Le nom de la page et son adresse                                                      Repris de l'arborescence
+
+ Mot-clé principal                        Le mot-clé et son volume                                                              Un seul, attribué à cette page seulement
+
+ Titre Google Ajout                       Le mot-clé, deux-points, la raison de cliquer, la marque                              60 caractères au plus. Le mot-clé au début. Unique sur le site
+
+ Description Ajout                        Le mot-clé une fois, ce qu'on obtient, l'action                                       110 à 155 caractères. Unique sur le site
+
+ Étiquette                                La tâche, dans les mots du visiteur                                                   « Savoir si… », « Trouver ce qui… »
+
+ H1                                       Trois parties : avant, mot surligné, après                                            Le mot-clé y figure en entier
+
+ Sous-titre                               Une à deux phrases                                                                    Reprend le mot-clé et dit ce qu'on obtient
+
+ Aperçu du produit                        L'onglet actif, les colonnes, cinq lignes, un chiffre clé                             Marqué comme exemple
+
+ Comment ça marche                        Quatre étapes : titre, phrase, illustration                                           Chaque étape montre l'interface
+
+ Ce que vous voyez                        Trois vues : titre, phrase, illustration                                              Ce que l'utilisateur a sous les yeux
+
+ Appel à l'action                         Un titre et une phrase                                                                Adaptés au sujet de la page
+
+ Tarifs                                   Un titre et la limite du plan qui compte ici                                          Chiffres repris des plans
+
+ Pages liées                              Trois pages du même pilier                                                            Ancres descriptives
+
+ FAQ                                      Quatre questions et leurs réponses                                                    Réponses courtes, vérifiables
+
+ Suppositions                             Ce qui n'a pas été confirmé                                                           À faire valider
+
+
+  Trois mises en page pour « Comment ça marche »                                Ce qui change d'une page à l'autre                                      Ce qui ne change jamais
+      La grille, quatre étapes illustrées, pour un processus                         Tous les textes                                                        L'ordre des sections
+      Le grand aperçu, un écran et quatre points, pour un                            Les aperçus et les illustrations                                       Le hero et son champ
+      résultat                                                                       Les logos et badges cités                                              Les composants (menu, tarifs, pied de page)
+      Le flux, deux sources vers un résultat, pour une                               Les trois pages liées                                                  Les styles
+      connexion
+
+
+LE MODÈLE À REPRENDRE
+
+Le titre Google par type de page Ajout
+Le titre fait cliquer, le H1 confirme. Les deux portent le même mot-clé, sans être copiés l'un sur l'autre.
+
+ Type de page               Formule du titre                                                                        Exemple                                                                   H1
+
+ Accueil                    Mot-clé : ce qui distingue le produit, marque                                           Logiciel devis et factures bâtiment : installé avec toi, Kōv              Le mot-clé seul
+
+ Fonctionnalité             Mot-clé : le gain, marque                                                               Facture électronique artisan : en règle en 2027, Kōv                      Le mot-clé seul
+
+ Pour qui                   Mot-clé du profil : ses trois besoins, marque                                           Logiciel plombier : devis, factures, impayés, Kōv                         Le mot-clé et le profil
+
+ Comparatif                 Concurrent : ce que les gens tapent (avis, prix), puis la comparaison                   Obat : avis, prix et comparaison avec Kōv                                 Le concurrent et « avis »
+
+ Tarifs                     Tarifs, marque : mot-clé et premier prix                                                Tarifs Kōv : logiciel devis bâtiment dès 29 € HT par mois                 « Tarifs » et le produit
+
+ Guide                      La question ou le sujet : ce qu'on y trouve (modèle, exemple, calcul)                   Situation de travaux : calcul et exemple                                  Le sujet du guide
+
+
+  Les règles Ajout                                                                                                   Le contrôle Ajout
+      Le mot-clé toujours au début                                                                                      Lire les dix premiers titres de Google sur le mot-clé avant d'écrire le sien
+      La marque à la fin, et on la retire plutôt que de couper le gain                                                  Un mois après la mise en ligne, réécrire le titre des pages bien placées mais peu
+      Aucun titre répété sur deux pages                                                                                 cliquées
+      Aucun mot comme « gratuit » si ce n'est pas vrai
+      Pas d'année, sauf pour une règle datée
+
+
+
+      Pour l'IA
+
+  Ce que tu fais à cette étape
+      DEMANDE                                                 PRODUIS                                                VÉRIFIE                                               ARRÊTE-TOI POUR
+          Les faits du produit pour chaque                       Une fiche de contenu par page,                         Deux ou trois pages en capture, en                   Faire relire les suppositions sur le
+          page                                                   avant de cloner                                        disant lesquelles                                    produit
+          Ce qui existe vraiment et ce qui est                   Les pages, par lots de deux ou trois                   Le H1 de chaque page contient son
+          prévu                                                  La liste de ce que tu as supposé                       mot-clé
+                                                                                                                        Aucun texte recopié d'une page à
+                                                                                                                        l'autre
+
+
+
+
+      Kaërt       Méthode SaaS · Site et architecture                                                                                                                                                                      9 / 18
+  Étape 6 sur 10                                                                                                                                            É TA P E 6 · R É P É T E R P O U R C H A Q U E T Y P E D E PAG E
+
+
+                                                                                                                                                                     LIVRABLE
+                                                            Entrées                               À faire
+      6                                                       L'arborescence                        Faire une page type par pilier, la valider, puis la
+                                                                                                                                                                     Le site complet, pilier par pilier.
+
+                                                              Les gabarits                          décliner
+     Répéter pour                                                                                   Ajouter les pages uniques : tarifs, blog, article,               C' EST VA L I DÉ Q UA N D
+
+
+     chaque type de                                                                                 contact, 404                                                     Toutes les adresses de l'arborescence
+                                                                                                                                                                     ont une maquette.
+                                                                                                    Faire les pages piliers en dernier, elles résument
+     page                                                                                           leurs pages filles
+                                                                                                                                                                     L E PI ÈG E
+     Couvrir tous les piliers avec la même
+                                                                                                                                                                     Oublier les pages qui convertissent :
+     discipline.
+                                                                                                                                                                     contact, inscription, 404.
+
+LE MODÈLE À REPRENDRE
+L'ordre des types de page
+On avance du plus répété au plus unique. Les pages piliers viennent en dernier.
+
+ Ordre              Type de page                   Page type à valider d'abord                              Puis                                          Remarque
+
+ 1                  Fonctionnalités                La fonctionnalité la mieux connue                        Toutes les autres                             C'est le gabarit de référence
+
+ 2                  Terrain d'usage                La plateforme la plus recherchée                         Les autres plateformes                        Badge de la plateforme dans les titres
+
+ 3                  Pour qui                       Le profil prioritaire                                    Les autres profils                            Pas de témoignage inventé
+
+ 4                  Comparatif                     Le concurrent le plus recherché                          Les autres, puis le gratuit                   Voir l'étape 7
+
+ 5                  Tarifs                         Page unique                                                                                            Réutilise le bloc de l'accueil
+
+ 6                  Ressources                     La liste, puis un article type                           Les articles                                  Commencer par le plus gros volume
+
+ 7                  Contact et 404                 Pages uniques                                                                                          Destination des boutons « parler à… »
+
+ 8                  Pages piliers                  Une par dossier                                                                                        Résument leurs pages filles
+
+ 9                  Pages légales                  Texte fourni par le client                                                                             À ne pas rédiger sans lui
+
+LE MODÈLE À REPRENDRE
+Le tableau d'avancement
+Une ligne par page de l'arborescence. À tenir à jour à chaque lot.
+ Page                                          Adresse                     Mot-clé et volume                          État                                                      Vérifiée en capture
+
+ [Nom de la page]                              /[adresse]                  [mot-clé] · [volume]                       À faire, gabarit fait ou fait                             Oui ou non
+
+ …
+
+
+
+      Pour l'IA
+
+     Ce que tu fais à cette étape
+       DEMANDE                                                PRODUIS                                           VÉRIFIE                                               ARRÊTE-TOI POUR
+          Les preuves disponibles par profil                     Une page type par pilier, puis ses                Chaque adresse de l'arborescence a                      Faire valider chaque page type avant
+          Les logos des plateformes et                           déclinaisons                                      une maquette ou un statut                               de la décliner
+          concurrents cités                                      Les pages uniques                                 Aucune section de témoignage sans
+                                                                 Un tableau d'avancement tenu à jour               témoignage réel
+                                                                                                                   Les pages piliers reprennent bien
+                                                                                                                   leurs pages filles
+
+
+
+
+      Kaërt       Méthode SaaS · Site et architecture                                                                                                                                                                10 / 18
+  Étape 7 sur 10                                                                                                                                            É TA P E 7 · É T U D I E R L A C O N C U R R E N C E E T S O U R C E R
+
+
+                                                                                                                                                                       LIVRABLE
+                                                          Entrées                                  À faire
+     7                                                       La liste des concurrents                 Relever leurs prix et leurs limites, avec la date
+                                                                                                                                                                       Les comparatifs et la carte des tunnels.
+
+                                                             Leurs pages tarifs et                    Cartographier leur tunnel de vente, étape par
+   Étudier la                                                d'accueil                                étape                                                             C' EST VA L I DÉ Q UA N D
+
+
+   concurrence et                                                                                     Écrire chaque comparatif avec un tableau ligne
+                                                                                                                                                                        Chaque chiffre d'un concurrent a une
+                                                                                                                                                                        source et une date.
+                                                                                                      par ligne
+   sourcer                                                                                            Afficher aussi ce que le concurrent fait mieux
+                                                                                                                                                                       L E PI ÈG E
+   Ne rien affirmer sur un concurrent
+                                                                                                                                                                       Écrire « moins cher » ou « meilleur » sans
+   sans preuve.
+                                                                                                                                                                       l'avoir vérifié.
+
+LE MODÈLE À REPRENDRE
+Le relevé concurrentiel
+À remplir depuis les pages officielles, le jour même. Noter la devise et la date.
+
+ Ligne                                                                                   Le produit                [Concurrent 1]                    [Concurrent 2]                         [Concurrent 3]
+
+ Premier prix payant
+
+ Plan le plus vendu
+
+ Plan supérieur
+
+ Essai : durée, avec ou sans carte
+
+ Offre gratuite
+
+ Ce qui est inclus au premier prix
+
+ Ce qui est en option payante
+
+ Limites : utilisateurs, projets, volumes
+
+ Langue, support, facturation
+
+ Source et date du relevé
+
+LE MODÈLE À REPRENDRE
+
+La carte d'un tunnel de vente
+Une ligne par concurrent, les mêmes colonnes pour tous. La dernière ligne est celle du produit.
+
+ Étape du tunnel                      Ce qu'on note                                                                                          Ce qu'on en tire
+
+ Entrée                               D'où vient le visiteur : recherche, outil gratuit, comparatif, publicité                               Les portes d'entrée à ouvrir
+
+ Promesse                             Le titre et l'action principale de la page d'arrivée                                                   Le niveau d'engagement demandé au premier clic
+
+ Premier résultat                     Ce que le visiteur obtient avant de créer un compte                                                    La valeur à montrer avant l'inscription
+
+ Inscription                          Les champs demandés, la connexion par un compte tiers                                                  Le nombre de champs à ne pas dépasser
+
+ Carte bancaire                       Demandée ou non, à quel moment                                                                         Le modèle d'essai à choisir
+
+ Essai                                Durée, limites, ce qui se passe à la fin                                                               Les conditions à afficher clairement
+
+ Relances                             Les messages reçus pendant l'essai                                                                     Le rythme des relances
+
+ Passage au payant                    Le plan poussé, la remise annuelle                                                                     Le plan à recommander
+
+
+  Structure d'une page comparatif                                                Règles d'honnêteté                                                   Logos et marques
+     Le verdict tout de suite, en une carte                                        Aucun chiffre sans source et sans date                                 Seuls les logos fournis par le client sont placés
+     Le tableau, ligne par ligne, avec la source                                   Comparer des plans équivalents                                         Sinon, un badge avec le nom en texte
+     Trois raisons de choisir le produit                                           Convertir les devises et le dire                                       Le nom du concurrent en badge dans le titre
+     Une phrase honnête : pour qui le concurrent reste le                          Revérifier les prix avant la mise en ligne                             Les petits logos dans le pied de page
+     bon choix
+
+
+LE MODÈLE À REPRENDRE
+
+Le relevé Google par mot-clé Ajout
+À faire avant de valider l'arborescence, pour chaque mot-clé. C'est la première ligne de la carte du tunnel : par où le visiteur entre.
+
+ Ce que Google montre en première page                         Ce que ça veut dire                                       La page à faire
+
+ Des éditeurs de logiciels                                     Le visiteur cherche un outil                              Une page produit : fonctionnalité, métier ou accueil
+
+ Des guides et des sites publics                               Il veut comprendre, pas acheter                           Un guide, avec le produit en fin de page
+
+ Des comparateurs et des sites d'avis                          Il compare avant de choisir                               Y faire figurer le produit. Sa propre page sert à convaincre, pas à attirer
+
+ Des modèles à télécharger                                     Il veut un document tout prêt                             Offrir le modèle, puis montrer ce que le produit fait de plus
+
+ D'autres logiciels que ceux qu'on vise                        Le mot-clé a un autre sens pour Google                    Changer de mot-clé
+
+
+  Ce qu'on note pour chaque mot-clé Ajout                                                                         Les portes d'entrée hors du site Ajout
+     Les sites présents et leur type                                                                                  Les comparateurs, annuaires et pages de partenaires qui reviennent d'un mot-clé à
+     Le titre et le H1 des trois premiers                                                                             l'autre
+     Le format qui gagne (page produit, guide, comparatif, modèle)                                                    Ceux où le produit ne figure pas encore
+     Les questions que Google affiche
+     La présence d'une réponse rédigée par IA
+
+
+
+     Pour l'IA
+
+  Ce que tu fais à cette étape
+     DEMANDE                                                 PRODUIS                                              VÉRIFIE                                               ARRÊTE-TOI POUR
+         La liste des concurrents à couvrir                     Le relevé des prix et des essais, daté,               Chaque chiffre vient de la page                       Faire valider le relevé avant de
+         Leurs logos, en fichier                                avec la source                                        officielle du concurrent                              rédiger
+         Les points où le produit est                           La carte des tunnels de vente                         « moins cher » n'apparaît que là où                   Demander les logos manquants
+         réellement meilleur                                    Une page comparatif par                               c'est vrai                                            plutôt que les redessiner
+                                                                concurrent, plus le gratuit                           Les lignes où le concurrent gagne
+                                                                                                                      sont écrites aussi
+
+
+
+
+    Kaërt        Méthode SaaS · Site et architecture                                                                                                                                                                        11 / 18
+  Étape 8 sur 10                                                                                                                         É TA P E 8 · PA S S E R L E S B L O C S C O M M U N S E N C O M P O S A N T S
+
+
+                                                                                                                                                              LIVRABLE
+                                                       Entrées                                À faire
+     8                                                   Les pages terminées                    Repérer ce qui se répète à l'identique : menu,
+                                                                                                                                                              La bibliothèque de composants.
+
+                                                                                                pied de page, appel final, tarifs
+   Passer les blocs                                                                             En faire des composants                                        C' EST VA L I DÉ Q UA N D
+
+
+   communs en                                                                                   Remplacer chaque copie par une instance
+                                                                                                                                                               Changer le pied de page une fois le
+                                                                                                                                                               change partout.
+   composants
+                                                                                                                                                              L E PI ÈG E
+   Une modification, toutes les pages.
+                                                                                                                                                              Le faire trop tôt, avant que les blocs soient
+                                                                                                                                                              stables.
+
+LE MODÈLE À REPRENDRE
+Les blocs à transformer en composants
+Tout ce qui se répète sur plus de trois pages. On le fait une fois le gabarit stabilisé, pas avant.
+
+ Composant                                              Où il sert                                                                                                Ce qui reste modifiable
+
+ Menu                                                   Toutes les pages                                                                                          Rien
+
+ Pied de page                                           Toutes les pages                                                                                          Rien
+
+ Appel final                                            Toutes les pages                                                                                          Le titre et la phrase
+
+ Plans tarifaires                                       Accueil, tarifs, pages de fonctionnalité, de terrain, de profil                                           Le plan recommandé
+
+ Bascule mensuel ou annuel                              Partout où les plans sont affichés                                                                        Rien
+
+ Offre accompagnée                                      Partout où les plans sont affichés                                                                        Rien
+
+ Champ d'action du hero                                 Tous les heros                                                                                            Le texte du bouton
+
+ Carte de fonctionnalité                                Accueil et pages liées                                                                                    Titre, phrase, lien
+
+ Badge de plateforme                                    Titres et cartes                                                                                          Le logo et le nom
+
+ Question de FAQ                                        Toutes les FAQ                                                                                            La question et la réponse
+
+
+  La méthode                                                               Les règles de nommage                                              Ce qu'on gagne
+     Créer le composant à partir de la meilleure version                    Un préfixe par famille (Page, Tarifs, Carte)                         Changer un prix en un seul endroit
+     existante                                                              Les mêmes noms de calques dans toutes les pages                      Changer un lien du pied de page en un seul endroit
+     Remplacer chaque copie par une instance, à la même                     Les cadres de page nommés par leur adresse                           Des pages qui restent identiques dans le temps
+     place
+     Vérifier une page de chaque type en capture
+     Compter les instances
+
+
+
+     Pour l'IA
+
+  Ce que tu fais à cette étape
+     DEMANDE                                             PRODUIS                                              VÉRIFIE                                          ARRÊTE-TOI POUR
+         Rien, sauf si un bloc doit rester                 Une page « Design System » avec les                   Une modification du composant se                 Signaler les blocs qui diffèrent d'une
+         propre à une page                                 blocs partagés                                        voit partout                                     page à l'autre avant de les unifier
+                                                           Chaque bloc remplacé par une                          Aucune copie détachée ne reste
+                                                           instance sur toutes les pages                         Les textes propres à une page sont
+                                                           Le compte des instances par bloc                      restés
+
+
+
+
+    Kaërt        Méthode SaaS · Site et architecture                                                                                                                                                            12 / 18
+  Étape 9 sur 10                                                                                                                                                É TA P E 9 · D E S S I N E R L E PA R C O U R S D ' I N S C R I P T I O N
+
+
+                                                                                                                                                                           LIVRABLE
+                                                            Entrées                                À faire
+     9                                                       Le modèle d'entrée                        Décider ce que le visiteur voit avant de créer un
+                                                                                                                                                                           Les écrans d'inscription.
+
+                                                             choisi                                    compte
+   Dessiner le                                               Les plans                                 Dessiner chaque écran : résultat, compte, plan,                      C' EST VA L I DÉ Q UA N D
+
+
+   parcours                                                                                            paiement, bienvenue                                                  On peut suivre le parcours du premier
+                                                                                                                                                                            clic à l'écran de bienvenue sans trou.
+                                                                                                       Annoncer tôt ce qui sera demandé, la carte par
+   d'inscription                                                                                       exemple
+                                                                                                                                                                           L E PI ÈG E
+   Transformer le clic principal en                                                                    Écrire ce qui se passe à la fin de l'essai
+                                                                                                                                                                           Laisser le bouton principal mener à une
+   compte, puis en client.
+                                                                                                                                                                           page qui n'existe pas.
+
+LE MODÈLE À REPRENDRE
+Les quatre modèles d'entrée
+À choisir d'après la carte des tunnels de l'étape 7.
+
+ Modèle                  Comment ça marche                                                   Avantage                            Limite                                    Quand le choisir
+
+ Essai avec              Carte demandée à l'inscription, prélèvement à la fin de             Peu de comptes, mais                Moins d'inscriptions                      Produit cher à faire tourner, cible
+ carte                   l'essai                                                             motivés                                                                       professionnelle
+
+ Essai sans              Accès complet quelques jours, puis choix du plan                    Beaucoup d'inscriptions             Beaucoup de comptes                       Valeur visible vite, coût faible par compte
+ carte                                                                                                                           dormants
+
+ Gratuit limité          Un plan gratuit sans durée, avec des limites                        Bouche-à-oreille, volume            Passage au payant plus lent               Usage individuel, marché large
+
+ Démonstration           Prise de rendez-vous avec un commercial                             Vente accompagnée                   Lent, demande une équipe                  Prix élevé, décision à plusieurs
+
+LE MODÈLE À REPRENDRE
+
+Les écrans du parcours
+Dans l'ordre. Interface dédiée : pas de menu, pas de pied de page, une progression visible.
+
+ Écran                                  Ce qu'il contient                                                                                 À ne pas oublier
+
+ 0. Attente                             Ce qui se passe, étape par étape                                                                  Montrer que le produit travaille déjà
+
+ 1. Premier résultat                    Un chiffre clé, puis le détail flouté derrière l'inscription                                      Ce qui est visible doit déjà être utile
+
+ 2. Inscription                         E-mail, mot de passe, ou un compte tiers                                                          Trois champs au plus
+
+ 3. Choix du plan                       Les plans, le recommandé mis en avant                                                             Le même bloc que la page tarifs
+
+ 4. Paiement                            La carte, le récapitulatif, les conditions                                                        Montant, taxes, date de prélèvement, annulation
+
+ 5. Bienvenue                           Le résultat complet et la première action à faire                                                 Un seul bouton
+
+ Contact                                Un formulaire court et ce qui se passe ensuite                                                    Le délai de réponse
+
+
+
+     Pour l'IA
+
+  Ce que tu fais à cette étape
+     DEMANDE                                                 PRODUIS                                               VÉRIFIE                                                   ARRÊTE-TOI POUR
+         Le modèle d'entrée choisi                              Tous les écrans, du clic sur le bouton                Le résultat montré avant l'inscription                    Faire trancher le modèle d'entrée
+         Les conditions exactes de l'essai                      principal jusqu'au produit                            a de la valeur                                            Faire confirmer les conditions de
+         (durée, montant, date de                               La page contact, hors gabarit                         Le prix, la date de prélèvement et                        l'essai, ne jamais les supposer
+         prélèvement)                                           Les mentions sous chaque bouton                       l'annulation sont visibles
+         Ce que le produit peut montrer                                                                               Chaque écran a une seule action
+         avant l'inscription
+
+
+
+
+    Kaërt        Méthode SaaS · Site et architecture                                                                                                                                                                              13 / 18
+  Étape 10 sur 10                                                                                                                             É TA P E 1 0 · F I N I R PA R L E S PA S S E S T R A N SV E R S A L E S
+
+
+                                                                                                                                                          LIVRABLE
+                                                       Entrées                              À faire
+    10                                                  Le site complet                       Harmoniser les prix, les mentions, les libellés des
+                                                                                                                                                          Un site cohérent, prêt à intégrer.
+
+                                                        La liste de contrôle                  boutons
+   Finir par les                                                                              Remplacer les contenus d'exemple                             C' EST VA L I DÉ Q UA N D
+
+
+   passes                                                                                     Passer la liste de contrôle de la partie 6
+                                                                                                                                                           La liste de contrôle est cochée ou
+                                                                                                                                                           chaque exception est assumée.
+   transversales                                                                              Alléger chaque page d'accueil : couper le texte en
+                                                                                              trop sans retirer le mot-clé du titre, du H1 ni des
+                                                                                                                                                          L E PI ÈG E
+   Corriger partout d'un seul geste.                                                          sous-titres. Ajout
+                                                                                                                                                          Mettre en ligne avec des chiffres
+                                                                                              Passer les 82 critères de l'annexe. Ajout
+                                                                                                                                                          d'exemple.
+
+LE MODÈLE À REPRENDRE
+La liste de contrôle avant livraison
+Chaque ligne se vérifie sur toutes les pages, pas sur une seule.
+
+  Prix et mentions                                     Liens et boutons                                   Contenu                                            Maquette
+     Hors taxes ou toutes taxes, écrit                   Le même texte pour l'action                         Un H1 par page, avec son mot-clé                   Les blocs partagés sont des instances
+     partout                                             principale partout                                  Aucun mot-clé sur deux pages                       Les hauteurs sont égales par rangée
+     La période, par mois ou par an                      Chaque bouton a une destination                     Aucune preuve inventée                             Aucun texte coupé
+     Les mêmes prix sur toutes les pages                 Le menu et le pied de page pointent                 Les chiffres d'exemple marqués                     Les cadres nommés par leur adresse
+     Les conditions d'essai identiques                   vers des pages qui existent                         comme exemples                                     Les pages rangées par pilier
+     partout                                             Les ancres décrivent la page cible                  Les suppositions listées et validées
+     Les prix concurrents revérifiés et
+     datés
+
+
+LE MODÈLE À REPRENDRE
+
+Le bilan à remettre
+Trois listes courtes, à la fin du projet.
+
+  Ce qui est fait                                                      Ce qui reste à faire                                                Ce qui a été supposé
+     La liste des pages maquettées, par pilier                            Les pages de l'arborescence sans maquette                          Les fonctionnalités décrites sans confirmation
+     Les composants et où ils servent                                     Les éléments en attente du client (logos, preuves,                 Les chiffres de démonstration
+     Les parcours d'inscription                                           textes légaux)                                                     Les conditions commerciales à confirmer
+                                                                          Les décisions non tranchées
+
+
+
+     Pour l'IA
+
+   Ce que tu fais à cette étape
+     DEMANDE                                            PRODUIS                                           VÉRIFIE                                          ARRÊTE-TOI POUR
+         Les prix sont-ils hors taxes ou toutes           Les corrections transversales, faites              Chaque point de la liste, page par                Remettre le bilan et attendre le feu
+         taxes                                            sur toutes les pages d'un coup                     page                                              vert avant de dire que c'est fini
+         Le texte des pages légales                       Le bilan (fait, reste, supposé)                    Une capture de contrôle par type de
+         La validation des preuves et des                 La liste des pages encore à créer                  page
+         suppositions                                                                                        Aucun texte de remplissage ne reste
+
+
+
+
+    Kaërt        Méthode SaaS · Site et architecture                                                                                                                                                          14 / 18
+  Étape 11 · ajout du 30 déc. 2026                                                                                                                                                   É TA P E 1 1 · M E S U R E R
+
+
+                                                                                                                                                         LIVRABLE
+                                                       Entrées                            À faire
+     11                                                 Le site en ligne                    Forcer le HTTPS, valider Search Console et Bing
+                                                                                                                                                         Un rapport d'une page par mois et par site,
+                                                                                                                                                         et le journal des modifications.
+                                                        L'objectif chiffré validé           Webmaster, envoyer le plan du site, activer
+   Mesurer après la                                     par l'utilisateur                   IndexNow
+
+   mise en ligne                                        Les accès Search                    Fixer un objectif chiffré par site : inscriptions ou
+                                                                                            demandes par mois                                            C' EST VA L I DÉ Q UA N D
+                                                        Console, Bing
+   Savoir si le site vend, et le corriger               Webmaster et mesure                 Relever chaque mois les impressions, les clics et            L'objectif est écrit, et chaque mois on
+   chaque mois.                                         d'audience                          les positions sur Google et Bing, puis les                   sait dire s'il est atteint et quoi changer.
+                                                                                            inscriptions
+                                                                                            Montrer l'accueil à cinq personnes de la cible et
+                                                                                            noter ce qu'elles comprennent en dix secondes
+                                                                                                                                                         L E PI ÈG E
+                                                                                            Corriger d'abord les pages vues mais peu                     Regarder les visites au lieu des
+                                                                                            cliquées, puis les pages cliquées sans inscription           inscriptions.
+                                                                                            Tenir le journal des modifications du site
+
+
+LE MODÈLE À REPRENDRE
+Le rapport mensuel
+Une page par site. Les chiffres viennent des outils, avec leur date.
+ Indicateur                                                                     Ce mois               Mois précédent                          Objectif                 Action décidée
+
+ Impressions et clics Google
+
+ Impressions et clics Bing
+
+ Position sur le mot-clé principal
+
+ Inscriptions ou demandes
+
+ Part des visiteurs qui s'inscrivent
+
+ Pages vues mais peu cliquées
+
+ Modifications du mois
+
+
+
+     Pour l'IA
+
+  Ce que tu fais à cette étape
+     DEMANDE                                            PRODUIS                                         VÉRIFIE                                           ARRÊTE-TOI POUR
+          L'objectif chiffré                              Le rapport mensuel d'une page                    Chaque chiffre vient de l'outil, avec             Faire valider l'objectif
+          Les accès aux outils de mesure                  La liste des corrections, par ordre              sa date                                           Faire valider les corrections avant
+                                                          d'effet                                          Bing figure à côté de Google                      mise en ligne
+                                                          Le journal à jour                                Aucune correction n'abîme un mot-
+                                                                                                           clé en place
+
+
+
+
+    Kaërt        Méthode SaaS · Site et architecture                                                                                                                                                      15 / 18
+  Variante courte · ajout du 30 déc. 2026                                                                                                                           VA R I A N T E · S I T E C L I E N T W E B E N V U E 2 . 0
+
+
+
+Variante courte : site client Webenvue 2.0
+La même méthode pour un artisan ou un commerce local. Ce qui change à chaque étape par rapport à un site SaaS.
+
+ Étape                                  Ce qu'on fait pour un site client
+
+ 0 · ICP                                La cible du client : son métier, sa zone, les chantiers ou clients qu'il veut. Ses 3 gains et ses 3 peurs.
+
+ 1 · Cadrer                             Arborescence courte : accueil, une page par service, villes si utile, réalisations, avis, contact. Un mot-clé « métier + ville » par page, sur volumes mesurés.
+
+ 2 · Mood board                         Une seule direction, tirée de la charte et des photos du client. Pas trois planches.
+
+ 3 · Accueil                            Le gain du client, la réassurance, le bouton d'appel et le formulaire automatique visibles sans faire défiler.
+
+ 4 à 6 · Gabarit et déclinaison         Une page service validée, téléphone compris, puis les autres services et les villes par le contenu.
+
+ 7 · Concurrence                        Remplacée par un relevé daté des 3 concurrents locaux sur Google et sur Maps : fiche, avis, mots-clés visés. Pas de page comparatif.
+
+ 8 · Composants                         Déjà faits : ce sont les blocs de l'usine à sites.
+
+ 9 · Inscription                        Remplacée par le parcours de contact : appel, formulaire, demande de devis, et la fiche Google reliée au site.
+
+ 10 · Finitions                         Les 82 critères, avec la phase 4 « Local et réputation » et la phase 6 à 100 %.
+
+ 11 · Mesurer                           Rapport mensuel : appels, formulaires, positions Google et Bing, vues de la fiche Google.
+
+
+
+
+    Kaërt       Méthode SaaS · Site et architecture                                                                                                                                                                    16 / 18
+  Journal des modifications                                                                                                                                       AJOUTS DU 30 DÉC. 2026
+
+
+
+Ce qui a été ajouté au texte du Figma
+Tout le reste est le texte du fichier Figma, sans changement. Chaque ajout porte la marque « Ajout » à l'endroit où il se trouve.
+
+ Ajout                                                                                                                              Où il se trouve
+
+ L'existant, huitième entrée                                                                                                        Onglet 01, bloc des entrées
+
+ Qui tape le mot-clé, et les adresses à conserver                                                                                   Étape 1, À faire
+
+ Chaque page parle à l'acheteur : dans le H1 à l'accueil, dans la phrase sous le H1 ailleurs                                        Étape 3, À faire
+
+ Les 5 raisons d'hésiter et la réassurance                                                                                          Étape 3, À faire
+
+ Le format téléphone                                                                                                                Étapes 3 et 4, À faire
+
+ La passe « alléger » et les 82 critères                                                                                            Étape 10, À faire
+
+ Le titre Google et la description : formule par type de page                                                                       Étape 5, À faire et modèles
+
+ Le relevé Google par mot-clé et les portes d'entrée hors du site                                                                   Étape 1, À faire, et étape 7, modèle
+
+ Mesurer après la mise en ligne                                                                                                     Étape 11, nouvelle page
+
+ Variante site client Webenvue 2.0                                                                                                  Page « Variante »
+
+ Phase 7 des critères, n° 71 à 82, et critères 68 et 69 réécrits                                                                    Annexe
+
+
+
+
+    Kaërt    Méthode SaaS · Site et architecture                                                                                                                                    17 / 18
+  Annexe · à cocher avant chaque mise en ligne                                                                                                                                ANNEXE · LES 82 CRITÈRES
+
+
+
+Les 82 critères de contrôle
+La liste de contrôle qualité des sites, en six phases. Un site ne part pas en ligne tant que la phase 6 n'est pas à 100 %. Elle complète la liste de contrôle de
+l'étape 10. Les 70 premiers viennent du contrôle qualité d'origine ; la phase 7 (12 critères) et les deux lignes marquées « Réécrit » sont des ajouts du 30
+décembre 2026.
+
+
+    1        Technique et indexation                                                                                                                                                          19 critères
+
+
+
+  Balises                                                                 Indexation                                                         Données structurées
+        1    Un seul H1 par page                                             7    Fichier robots.txt en place                                      16 Entreprise
+        2    Titre unique, 60 caractères au plus                             8    Sitemap à jour                                                   17   FAQ
+        3    Description unique, 155 caractères au plus                      9    Sitemap envoyé à la Search Console                               18 Services
+        4    Ordre des titres respecté : H1, puis H2, puis H3                10 Aucune page importante bloquée                                     19   Test Google sans erreur
+        5    Adresses de page lisibles                                       11   HTTPS partout
+        6    Balise canonical en place                                       12   Une seule version du domaine
+                                                                             13   Redirections 301 en cas de refonte
+                                                                             14   Site de test non indexé
+                                                                             15   Robots des IA autorisés
+
+
+
+    2        Contenu                                                                                                                                                                           9 critères
+
+
+
+  Textes et images                                                                                          Liens
+        20 Un mot-clé par page                                                                                  26 Pages liées entre elles
+        21   Mot-clé dans le titre, le H1, l'adresse et l'introduction                                          27 Aucun lien interne cassé
+        22 Contenu utile                                                                                        28 Liens explicites
+        23 Aucun doublon
+        24 Texte alternatif sur les images
+        25 Noms d'images clairs
+
+
+
+    3        Visibilité dans les IA                                                                                                                                                            13 critères
+
+
+
+  Format                                                                  Crédibilité                                                        Identité
+        29 Résumé en tête de page                                            33 Chiffres sourcés                                                   37 Nom, métier et zone identiques partout
+        30 Questions et réponses                                             34 Date visible                                                       38 Aucune ancienne marque
+        31   Réponse directe                                                 35 Auteur identifiable                                                39 Annuaires fiables
+        32 Phrases courtes                                                   36 FAQ balisée                                                        40 Test dans ChatGPT et Perplexity
+                                                                                                                                                   41   Fichier llms.txt (bonus)
+
+
+
+    4        Local et réputation                                                                                                                                                               5 critères
+
+
+
+  Présence locale
+        42 Nom, adresse et téléphone identiques partout
+        43 Fiche Google reliée au site
+        44 Page contact avec carte
+        45 Pages par ville si utile
+        46 Avis Google affichés
+
+
+
+    5        Performance et mobile                                                                                                                                                             9 critères
+
+
+
+  Vitesse                                                                                                   Mobile
+        47 Core Web Vitals au vert                                                                              51   Lisible sur tous les écrans
+        48 Images compressées                                                                                   52 Boutons faciles à toucher
+        49 Pas de script inutile                                                                                53 Contrastes suffisants
+        50 Chargement en moins de 3 secondes                                                                    54 Favicon
+                                                                                                                55 Aperçu de partage
+
+
+
+    6        Avant mise en ligne               Obligatoire à 100 %                                                                                                                             15 critères
+
+
+
+  Conversion                                                              Conformité et suivi                                                Livraison
+        56 Formulaire testé                                                  59 Mentions légales                                                   67 Mails hors spam (SPF, DKIM)
+        57 Bouton d'appel                                                    60 Page confidentialité                                               68 Sauvegardes : le site est sur un dépôt, une
+        58 Action visible sur chaque page                                    61   Bandeau cookies                                                     remise en ligne a été testée Réécrit
+
+                                                                             62 Search Console branchée                                            69 Sécurité : comptes hébergement, domaine et
+                                                                                                                                                      dépôt protégés par double authentification
+                                                                             63 Mesure d'audience
+                                                                                                                                                        Réécrit
+                                                                             64 Page 404
+                                                                                                                                                   70 Accès remis au client
+                                                                             65 Aucun lien cassé
+                                                                             66 Aucun texte provisoire
+
+
+
+    7        Vente, honnêteté et suivi                 Ajout                                                                                                                                   12 critères
+
+
+
+  Vente                                                              Honnêteté                                   Référencement                                    Formulaire
+        71   Le H1 dit ce que le client gagne                          76 Aucun témoignage ni chiffre                 79 Bing Webmaster validé                        82 Automatique : la demande est
+        72 Bloc de réassurance présent : qui est                          inventé                                     80 IndexNow en place                               enregistrée, la messagerie ne
+           derrière, où, comment joindre quelqu'un                     77 Écrans d'exemple marqués «                                                                     s'ouvre jamais
+                                                                                                                      81   Aucun mot-clé visé par deux
+        73 Réponses aux 5 raisons d'hésiter                               exemple »                                        pages
+        74 Un seul bouton principal, répété en haut,                   78 Aucune fonction pas prête
+           au milieu et en bas                                            présentée comme disponible
+
+        75 Ce qui se passe après le clic est écrit
+
+
+
+
+   Total       …… / 82                                                                                                                                                                Phase 6 : …… / 15
+
+
+
+
+    Kaërt      Méthode SaaS · Site et architecture                                                                                                                                                    18 / 18
+

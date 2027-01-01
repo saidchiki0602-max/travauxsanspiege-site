@@ -29,6 +29,8 @@ jobs:
         run: node scripts/audit.mjs dist
       - name: Contrôle des fichiers (82 critères)
         run: node controle/fichiers.mjs dist
+      - name: Contrôle de la méthode (étapes, piliers, accroches, comparatifs, contrôleur)
+        run: node controle/methode.mjs dist
         env:
           PUBLIC_SUPABASE_ANON: ${{ secrets.PUBLIC_SUPABASE_ANON }}
       - name: Contrôle à l'écran (téléphone, tablette, ordinateur)

@@ -376,9 +376,9 @@
   "nom": "Réception et réserves",
   "etiquette": "Ne rien oublier le jour où tout se joue",
   "resume": "Le tour pièce par pièce, les réserves avec leur photo, le procès-verbal signé à l'écran ou imprimé, et la date de reprise suivie.",
-  "title": "Réception de chantier : ne signez pas sans réserves écrites",
+  "title": "Réception de chantier sur téléphone : vos réserves par écrit",
   "h1": "Réception de chantier sur téléphone",
-  "description": "Un défaut visible qui n'est pas écrit le jour de la réception est en principe accepté. L'appli vous guide pièce par pièce, note les réserves et fait le PV.",
+  "description": "Vous réceptionnez vos travaux ? La réception de chantier sur téléphone vous guide pièce par pièce, note chaque réserve avec sa photo et prépare le PV.",
   "sub": "Vous arrivez à la réception avec la liste, vous repartez avec un procès-verbal signé et des réserves écrites. Le solde ne part qu'une fois les défauts repris.",
   "gain": "Vous ne signez plus <strong>une réception sans réserve par oubli</strong>. L'appli vous guide pièce par pièce, note chaque défaut avec sa photo et prépare le procès-verbal. La date de reprise convenue est suivie, et le solde reste retenu tant que les réserves ne sont pas levées.",
   "apercu": {

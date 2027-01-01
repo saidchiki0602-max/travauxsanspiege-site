@@ -1,0 +1,101 @@
+{
+ "_note": "État de la Méthode SaaS · Site et architecture pour CE site. Lu par controle/methode.mjs, qui bloque la mise en ligne. « accord_client » : la date où Saïd a dit oui.",
+ "site_deja_en_ligne": true,
+ "regles_site_en_ligne": [
+  "On part du site en ligne et de son dépôt, on garde son design et ses composants.",
+  "Aucune adresse existante ne change.",
+  "On ne touche pas aux H1 des pages déjà référencées, sauf si leur mot-clé manque."
+ ],
+ "etapes": {
+  "0": {
+   "etat": "fait",
+   "accord_client": "2027-01-01",
+   "note": "Cible : le particulier qui va construire ou rénover lourdement sans constructeur ni maître d'œuvre, avant de signer ses devis. Hypothèse tirée du compteur de visites et de la Search Console, sans entretien client."
+  },
+  "1": {
+   "etat": "fait",
+   "accord_client": "2027-01-01",
+   "note": "386 recherches mesurées dans Google Ads, 41 pages à ajouter, accord de Saïd (« OK avance »). Détail dans src/data/seo.json."
+  },
+  "2": {
+   "etat": "écarté",
+   "raison": "Site déjà en ligne : on garde son design, pas de nouveau mood board."
+  },
+  "3": {
+   "etat": "écarté",
+   "raison": "Site déjà en ligne : l'accueil et son H1 ne sont pas refaits (règle du site en ligne)."
+  },
+  "4": {
+   "etat": "en cours",
+   "reste": "Gabarits Fonctionnalité, Pour qui et Comparatif montrés à Saïd le 1er janv. 2027, accord pas encore donné. Gabarit « terrain » (une page par corps de métier) à faire valider sur une seule page."
+  },
+  "5": {
+   "etat": "en cours",
+   "reste": "13 pages sur 41 écrites."
+  },
+  "6": {
+   "etat": "en cours",
+   "reste": "Restent 9 comparatifs, 7 guides, 1 modèle Excel, 11 pages terrain."
+  },
+  "7": {
+   "etat": "en cours",
+   "reste": "Un comparatif sur dix écrit. Relevé de VerifierMonDevis et GérerMonChantier fait le 1er janv. 2027 ; accord de Saïd sur l'angle des autres comparatifs à obtenir."
+  },
+  "8": {
+   "etat": "fait",
+   "note": "Menu, pied de page, FAQ et gabarits sont des composants ; le menu se remplit depuis src/data/menu.mjs."
+  },
+  "9": {
+   "etat": "écarté",
+   "raison": "Le parcours d'inscription est dans l'application, il n'est pas touché par ce chantier."
+  },
+  "10": {
+   "etat": "en cours",
+   "reste": "82 critères et bilan à passer une fois toutes les pages écrites."
+  },
+  "11": {
+   "etat": "en cours",
+   "reste": "Après la mise en ligne : plan du site à Google et Bing, indexation, relevé à 3-4 semaines."
+  }
+ },
+ "piliers": {
+  "accueil": {
+   "etat": "fait",
+   "dossier": "."
+  },
+  "fonctionnalites": {
+   "etat": "fait",
+   "dossier": "fonctionnalites"
+  },
+  "terrain": {
+   "etat": "prévu",
+   "raison": "Lot 2 : une page par corps de métier (ce qu'il faut contrôler avant chaque paiement), après validation d'une seule page par Saïd."
+  },
+  "pour-qui": {
+   "etat": "fait",
+   "dossier": "pour"
+  },
+  "comparatif": {
+   "etat": "fait",
+   "dossier": "comparatif"
+  },
+  "tarifs": {
+   "etat": "fait",
+   "dossier": "tarif"
+  },
+  "ressources": {
+   "etat": "fait",
+   "dossier": "guides"
+  },
+  "conversion": {
+   "etat": "écarté",
+   "raison": "Inscription et paiement sont dans l'application ; le site n'a ni formulaire de contact ni page d'inscription à lui."
+  }
+ },
+ "comparatifs": "src/data/comparatifs.json",
+ "controleur": {
+  "passe_le": "",
+  "ecarts_ouverts": 0,
+  "note": "Relecture par un agent séparé, consigne dans controle/CONTROLEUR.md."
+ }
+}

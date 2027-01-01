@@ -355,7 +355,10 @@
    "application travaux maison"
   ],
   "intention": "Un particulier déjà sur le site qui veut voir tout ce que fait l'appli.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Page sommaire : aucun volume mesuré. Elle relie les pages de fonction et sert à convaincre."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Page sommaire : aucun volume mesuré. Elle relie les pages de fonction et sert à convaincre.",
+  "ajout": "2027-01-01",
+  "volume": "aucun",
+  "qui_tape": "déjà sur le site"
  },
  "fonctionnalites/echeancier-paiement-travaux": {
   "requete": "échéancier de paiement des travaux",
@@ -366,7 +369,22 @@
    "échéancier paiement travaux rénovation (suggestion Google)"
   ],
   "intention": "Un particulier à qui un artisan demande un paiement et qui ne sait pas s'il est dû.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Mesure Google Ads du 1er janv. 2027 : la forme exacte n'a pas de volume, les voisines font 10 à 100. La Search Console montre déjà des affichages sur « paiement artisan » et « comment payer un artisan » (au-delà de la 90e place)."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Mesure Google Ads du 1er janv. 2027 : la forme exacte n'a pas de volume, les voisines font 10 à 100. La Search Console montre déjà des affichages sur « paiement artisan » et « comment payer un artisan » (au-delà de la 90e place).",
+  "ajout": "2027-01-01",
+  "volume": "10-100",
+  "qui_tape": "futur client",
+  "google_montre": "guides : un fabricant, des éditeurs de logiciels, des constructeurs",
+  "titres_google": [
+   "L'échéancier : payer vos factures de travaux au bon moment",
+   "Échéancier paiement travaux : paiement par étapes 2026",
+   "Échéancier de paiement des travaux : acompte, situations, solde",
+   "Paiement des travaux : acompte, solde et retenue de garantie",
+   "Échéancier de paiement des travaux : les repères - DeviScan",
+   "Quel est l'échéancier des paiements pendant les travaux ...",
+   "Délais de paiement dans le bâtiment : quelles règles ?",
+   "quand doit-on payer le solde d'une facture de travaux?"
+  ],
+  "releve_google": "2027-01-01"
  },
  "fonctionnalites/journal-de-chantier": {
   "requete": "journal de chantier",
@@ -376,7 +394,22 @@
    "suivi de chantier photo"
   ],
   "intention": "Un particulier qui veut garder la trace de ce qui est fait.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). « journal de chantier » : 10 à 100 recherches/mois, en partie tapées par des professionnels. Page qui convainc d'abord."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). « journal de chantier » : 10 à 100 recherches/mois, en partie tapées par des professionnels. Page qui convainc d'abord.",
+  "ajout": "2027-01-01",
+  "volume": "10-100",
+  "qui_tape": "futur client et autres",
+  "google_montre": "éditeurs de logiciels pour professionnels et modèles à télécharger",
+  "titres_google": [
+   "Journal de chantier",
+   "Guide complet du rapport journalier de chantier",
+   "Journal Chantier : appli BTP gratuite jusqu'à 5 compagnons",
+   "Journaux de chantier",
+   "Modèle de journal de chantier | Mitti (by SafetyCulture)",
+   "Journal de Chantier : Suivi et Observations | PDF",
+   "Journal de chantier numérique pour des rapports efficaces"
+  ],
+  "releve_google": "2027-01-01",
+  "autres_publics": "Surtout des professionnels du bâtiment (chefs de chantier, conducteurs de travaux) : Google ne montre que des outils pour eux. La page sert à convaincre, elle n'attirera presque pas."
  },
  "fonctionnalites/espace-artisan": {
   "requete": "espace artisan",
@@ -385,17 +418,23 @@
    "facture artisan"
   ],
   "intention": "Un particulier qui se demande comment l'artisan entre dans le suivi.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume mesuré : page qui convainc, pas qui attire."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume mesuré : page qui convainc, pas qui attire.",
+  "ajout": "2027-01-01",
+  "volume": "aucun",
+  "qui_tape": "déjà sur le site"
  },
  "fonctionnalites/reception-de-chantier": {
-  "requete": "réception de chantier",
+  "requete": "réception de chantier sur téléphone",
   "variantes": [
    "réception de chantier sur téléphone",
    "PV de réception signé",
    "réserves"
   ],
   "intention": "Un particulier en fin de chantier qui cherche comment faire la réception avec l'appli.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). « réception de chantier » : 100 à 1 000/mois. Le guide « réception des travaux » porte l'explication ; cette page porte l'usage de l'appli, d'où « sur téléphone » dans le titre et le H1. À surveiller : si les deux pages se gênent dans la Search Console, celle-ci cède."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). « réception de chantier » (100 à 1 000/mois) : Google y montre les mêmes guides que sur « réception des travaux ». La recherche reste donc au guide /guides/reception-travaux/ ; cette page ne la vise pas, elle montre l'usage de l'appli à celui qui est déjà sur le site.",
+  "ajout": "2027-01-01",
+  "volume": "aucun",
+  "qui_tape": "déjà sur le site"
  },
  "fonctionnalites/dossier-de-chantier": {
   "requete": "dossier de chantier",
@@ -404,7 +443,10 @@
    "factures travaux"
   ],
   "intention": "Un particulier qui veut retrouver ses papiers de travaux.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume mesuré. « carnet d'information du logement » (1 000 à 10 000/mois) a été écarté : le PDF de l'appli n'est pas le carnet prévu par la loi, et le sujet relève de Conformité Travaux."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume mesuré. « carnet d'information du logement » (1 000 à 10 000/mois) a été écarté : le PDF de l'appli n'est pas le carnet prévu par la loi, et le sujet relève de Conformité Travaux.",
+  "ajout": "2027-01-01",
+  "volume": "aucun",
+  "qui_tape": "déjà sur le site"
  },
  "fonctionnalites/questions-a-fernand": {
   "requete": "questions à Fernand",
@@ -413,7 +455,10 @@
    "défaut chantier photo"
   ],
   "intention": "Un particulier déjà sur le site qui veut savoir à qui demander quand il a un doute.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume : page qui convainc."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume : page qui convainc.",
+  "ajout": "2027-01-01",
+  "volume": "aucun",
+  "qui_tape": "déjà sur le site"
  },
  "pour": {
   "requete": "suivi de chantier pour vos travaux",
@@ -423,7 +468,10 @@
    "construction"
   ],
   "intention": "Page sommaire des trois profils.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume : distribue vers les trois pages."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume : distribue vers les trois pages.",
+  "ajout": "2027-01-01",
+  "volume": "aucun",
+  "qui_tape": "déjà sur le site"
  },
  "pour/renovation-maison": {
   "requete": "suivi de travaux de rénovation",
@@ -432,7 +480,21 @@
    "comment suivre un chantier (10-100)"
   ],
   "intention": "Un particulier qui rénove avec deux à cinq artisans, sans maître d'œuvre.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Google montre des sites publics et des guides : la page sert d'abord à convaincre le visiteur déjà arrivé."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Google montre des sites publics et des guides : la page sert d'abord à convaincre le visiteur déjà arrivé.",
+  "ajout": "2027-01-01",
+  "volume": "10-100",
+  "qui_tape": "futur client",
+  "google_montre": "sites publics et guides",
+  "titres_google": [
+   "Bien suivre vos travaux de rénovation",
+   "Suivi de chantier : 6 conseils pour la construction d'une ...",
+   "Suivi des travaux immobiliers",
+   "Carnet d'information du logement (CIL)",
+   "Dans quel ordre effectuer vos travaux",
+   "Suivi de chantier et accompagnement travaux | My Maison",
+   "Suivi de chantier : guide complet, méthodes et outils"
+  ],
+  "releve_google": "2027-01-01"
  },
  "pour/extension-maison": {
   "requete": "suivi de chantier d'une extension de maison",
@@ -441,7 +503,10 @@
    "extension maison"
   ],
   "intention": "Un particulier qui agrandit ou rénove toute la maison, de 50 000 à 150 000 €.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). « extension maison étapes » n'a pas de volume, « extension maison » (10 000+) est tenu par les prix et les constructeurs. Page qui convainc."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). « extension maison étapes » n'a pas de volume, « extension maison » (10 000+) est tenu par les prix et les constructeurs. Page qui convainc.",
+  "ajout": "2027-01-01",
+  "volume": "aucun",
+  "qui_tape": "déjà sur le site"
  },
  "pour/construction-maison-sans-constructeur": {
   "requete": "suivi de chantier d'une maison sans constructeur",
@@ -450,7 +515,22 @@
    "suivre la construction de sa maison (10-100)"
   ],
   "intention": "Le particulier qui construit en lots séparés : la cible prioritaire retenue le 1er janv. 2027.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Ne vise pas « construire sa maison sans constructeur », déjà porté par le guide (18e place, 3 clics) : le H1 parle du suivi de chantier."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Ne vise pas « construire sa maison sans constructeur », déjà porté par le guide (18e place, 3 clics) : le H1 parle du suivi de chantier.",
+  "ajout": "2027-01-01",
+  "volume": "10-100",
+  "qui_tape": "futur client",
+  "google_montre": "guides de constructeurs et un éditeur de logiciel pour professionnels",
+  "titres_google": [
+   "Suivichantier.com | Logiciel de suivi de chantier pour TPE",
+   "Suivi de chantier : 6 conseils pour la construction d'une ...",
+   "Comment se passe le suivi de la construction de votre ...",
+   "Construction de maison neuve : préparer son projet et ...",
+   "Top 6 : logiciels de suivi de chantier maison individuelle en ...",
+   "Comment bien suivre le chantier de sa maison neuve ?",
+   "Le suivi de chantier de sa maison neuve avec ...",
+   "Bien suivre le chantier de sa maison neuve : 5 conseils ..."
+  ],
+  "releve_google": "2027-01-01"
  },
  "comparatif": {
   "requete": "comparatifs travaux",
@@ -459,7 +539,10 @@
    "courtier ou maître d'œuvre"
   ],
   "intention": "Sommaire des comparatifs.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume : distribue vers les comparatifs."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Aucun volume : distribue vers les comparatifs.",
+  "ajout": "2027-01-01",
+  "volume": "aucun",
+  "qui_tape": "déjà sur le site"
  },
  "comparatif/gerermonchantier-verifiermondevis-avis": {
   "requete": "GérerMonChantier avis",
@@ -469,7 +552,10 @@
    "application suivi budget travaux (10-100/mois)"
   ],
   "intention": "Un particulier qui a vu GérerMonChantier ou VerifierMonDevis et compare avant de choisir.",
-  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Concurrent le plus sérieux, relevé le 1er janv. 2027 : un seul éditeur, deux outils, 199 pages, 1er sur « vérifier devis travaux ». Volume de marque non mesurable ; la page sert à convaincre celui qui compare. Prix relevés dans leurs conditions de vente."
+  "pourquoi": "Ajout du 1er janvier 2027 (Méthode SaaS, étape 1). Concurrent le plus sérieux, relevé le 1er janv. 2027 : un seul éditeur, deux outils, 199 pages, 1er sur « vérifier devis travaux ». Volume de marque non mesurable ; la page sert à convaincre celui qui compare. Prix relevés dans leurs conditions de vente.",
+  "ajout": "2027-01-01",
+  "volume": "aucun",
+  "qui_tape": "futur client"
  },
  "_concurrents": {
   "releve": "2027-01-01",
