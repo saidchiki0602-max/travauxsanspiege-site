@@ -558,6 +558,205 @@
   "qui_tape": "futur client",
   "accord_client": "2027-01-01 : Saïd a dit « OK avance » après l'analyse de VerifierMonDevis, qui proposait ce comparatif."
  },
+ "comparatif/courtier-en-travaux": {
+  "requete": "courtier en travaux",
+  "variantes": [
+   "courtier travaux",
+   "prix courtier en travaux",
+   "courtier en rénovation"
+  ],
+  "intention": "Un particulier qui a des travaux à lancer et cherche quelqu'un pour trouver ses artisans.",
+  "pourquoi": "1 000 à 10 000 recherches par mois (Google Ads, 1er janv. 2027) : la plus grosse recherche du chantier. Le courtier s'arrête aux devis ; la page dit ce qui vient après.",
+  "volume": "1000-10000",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des gens qui veulent devenir courtier en travaux (fiches métier, franchise) : une partie du volume n'est pas pour nous.",
+  "google_montre": "réseaux de courtiers (illiCO travaux, hemea), fiches métier, guides, annuaire",
+  "titres_google": [
+   "Courtier en Travaux pour une Rénovation au Meilleur Prix",
+   "Devenir courtier en travaux : métier, formation, salaire",
+   "Courtier en travaux nouvelle génération",
+   "Courtier et courtage en travaux : rôle, rémunération, statut",
+   "Courtier en travaux en Ille-et-vilaine",
+   "Courtière / courtier travaux : métier, salaire, formation",
+   "Le courtier en travaux : rôle, tarifs et avantages",
+   "Courtiers en travaux : comparatif des principaux courtiers"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "comparatif/constructeur-ou-maitre-d-oeuvre": {
+  "requete": "constructeur ou maître d'œuvre",
+  "variantes": [
+   "maître d'œuvre ou constructeur",
+   "différence constructeur maître d'œuvre"
+  ],
+  "intention": "Quelqu'un qui va faire construire et choisit son contrat, juste avant de signer.",
+  "pourquoi": "10 à 100 recherches par mois, deux variantes (Google Ads, 1er janv. 2027). Tapée avant la signature : c'est le client de la formule à 690 €.",
+  "volume": "10-100",
+  "qui_tape": "futur client",
+  "google_montre": "guides de maîtres d'œuvre et de constructeurs, un forum ; aucun site public",
+  "titres_google": [
+   "Maître d'oeuvre ou constructeur : quelle différence ?",
+   "Différence constructeur maître d'œuvre architecte. Qui choisir",
+   "Maitre d oeuvre ou constructeur",
+   "Maître d'œuvre ou constructeur : quelle différence pour",
+   "Maître d'œuvre ou constructeur, comment faire le bon choix",
+   "Quelles sont les différences entre maître d'œuvre et",
+   "Par qui faire construire sa maison individuelle ?",
+   "Maître d'œuvre ou constructeur"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "comparatif/expert-en-batiment": {
+  "requete": "expert bâtiment indépendant",
+  "variantes": [
+   "expert en bâtiment",
+   "expert bâtiment prix",
+   "expert en bâtiment prix"
+  ],
+  "intention": "Un particulier qui veut un avis professionnel sur des travaux, avant ou après un problème.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Google montre des cabinets qui affichent leurs prix : la page peut les citer.",
+  "volume": "100-1000",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des propriétaires en litige avec leur assureur (fissures, sinistre) et des acheteurs avant un achat immobilier : ils n'ont pas de chantier à suivre.",
+  "google_montre": "cabinets d'experts et fédérations ; premier prix affiché 690 € TTC",
+  "titres_google": [
+   "Expert en bâtiment indépendant : dès 690 € TTC sur place",
+   "CFEIB: Réseau d'experts en bâtiment indépendants certifiés",
+   "Fédération d'expert indépendant en bâtiment",
+   "ARTHEX: Expert bâtiment indépendant",
+   "Trouver un expert en bâtiment autour de moi",
+   "Expert Bâtiment 35 - EXPERTISE - Expert indépendant",
+   "Pourquoi faire appel à un expert bâtiment indépendant ? - ExBa",
+   "Prix d'un expert en bâtiment : tarifs TTC, dès 690 €"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "comparatif/amo-travaux-particulier": {
+  "requete": "amo travaux",
+  "variantes": [
+   "amo travaux particulier",
+   "assistant à maîtrise d'ouvrage particulier",
+   "amo prix"
+  ],
+  "intention": "Un particulier qui veut être assisté pendant son chantier sans payer une maîtrise d'œuvre complète.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Un seul réseau publie son taux : la page le donne.",
+  "volume": "100-1000",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des ménages qui cherchent l'accompagnateur des aides à la rénovation (France Rénov', MaPrimeAdapt'), et des professionnels du bâtiment et des collectivités.",
+  "google_montre": "guides, France Rénov' (autre sens : l'accompagnement des aides), prestataires d'AMO",
+  "titres_google": [
+   "AMO pour un particulier : rôle, coût, différence avec l",
+   "Faire appel à un Assistant à maîtrise d'ouvrage (AMO)",
+   "Assistance à maîtrise d'ouvrage (AMO) pour particuliers",
+   "AMO pour particuliers : à quoi ça sert concrètement ?",
+   "Qu'est-ce que l'AMO pour une rénovation énergétique ?",
+   "Commandez votre AMO et Expert Travaux",
+   "Assistance à Maîtrise d'Ouvrage (AMO) - DIA Expert",
+   "Qu'est ce qu'un AMO"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "comparatif/applications-suivi-travaux-particulier": {
+  "requete": "application travaux particulier",
+  "variantes": [
+   "comparatif applications de travaux",
+   "appli travaux",
+   "application suivi rénovation",
+   "application gratuite suivi travaux"
+  ],
+  "intention": "Un particulier qui a vu plusieurs applis de travaux et veut savoir laquelle répond à son souci.",
+  "pourquoi": "Aucun volume mesuré. La méthode demande une page par concurrent : celle-ci regroupe les applis pour particuliers qui publient leur prix. L'accueil garde la recherche « application de suivi de chantier pour particuliers » ; cette page vise la comparaison.",
+  "volume": "aucun",
+  "qui_tape": "futur client",
+  "ajout": "2027-01-01"
+ },
+ "comparatif/hemea-avis": {
+  "requete": "hemea avis",
+  "variantes": [
+   "hemea prix",
+   "hemea tarif",
+   "hemea rénovation avis"
+  ],
+  "intention": "Un particulier qui a vu hemea et vérifie avant de s'engager.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). hemea publie ses prix (3 % et 6 % HT) : la page d'avis peut être écrite.",
+  "volume": "100-1000",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des artisans et des candidats courtiers qui regardent le réseau, et des candidats à l'embauche (Glassdoor).",
+  "google_montre": "le site de hemea, Trustpilot, Houzz, un article de blog, des avis de salariés",
+  "titres_google": [
+   "Découvrez les avis de nos clients",
+   "Avis de hemea - Architecture & Rénovation",
+   "HEMEA - ARCHITECTURE & RÉNOVATION - Paris, FR 75011",
+   "Avis sur Hemea : l'excellence du tiers de confiance",
+   "pourquoi nous faire confiance",
+   "hemea (ex-Travauxlib) avis",
+   "Avis sur hemea : comment est le travail chez hemea - Glassdoor"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "comparatif/illico-travaux-avis": {
+  "requete": "illico travaux avis",
+  "variantes": [
+   "illico travaux prix",
+   "illico travaux honoraires",
+   "illico travaux tarif"
+  ],
+  "intention": "Un particulier qui a vu illiCO travaux et vérifie avant de s'engager.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Le mode de rémunération est publié (frais de consultation et pourcentage des devis), pas le taux : la page le dit.",
+  "volume": "100-1000",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des artisans partenaires, des candidats à la franchise et des salariés (Indeed).",
+  "google_montre": "Avis Vérifiés, Trustpilot, le site d'illiCO travaux, deux forums, une fiche franchise",
+  "titres_google": [
+   "Tous les avis clients pour illico-travaux.com",
+   "Avis de illiCO travaux",
+   "Découvrez les avis de nos clients | illiCO travaux 2026",
+   "Illico travaux, retour d'expérience",
+   "ILLICO TRAVAUX / MAISON DES TRAVAUX",
+   "Tous les avis clients pour Agence RENNES NORD-EST",
+   "Ouvrir Franchise illiCO travaux",
+   "Avis des employés pour illiCO travaux"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "comparatif/la-maison-des-travaux-avis": {
+  "requete": "la maison des travaux avis",
+  "variantes": [
+   "la maison des travaux prix",
+   "la maison des travaux rémunération",
+   "comment se rémunère la maison des travaux"
+  ],
+  "intention": "Un particulier qui a vu La Maison Des Travaux et vérifie avant de s'engager.",
+  "pourquoi": "100 à 1 000 recherches par mois (Google Ads, 1er janv. 2027). Le mode de rémunération est publié : gratuit pour le client, l'artisan paie. Google affiche la question « Comment se rémunère la maison des travaux ? ».",
+  "volume": "100-1000",
+  "qui_tape": "futur client et autres",
+  "autres_publics": "Des artisans, des candidats à la franchise et des salariés.",
+  "google_montre": "Trustpilot, Avis Vérifiés, Reddit, deux articles de blog, une fiche franchise",
+  "titres_google": [
+   "La Maison Des Travaux Avis",
+   "Tous les avis clients pour lamaisondestravaux.com",
+   "Tous les avis clients pour LA MAISON DES TRAVAUX BRUZ",
+   "Des avis sur la maison des travaux ? : r/immobilier",
+   "La Maison des Travaux Avis : fiable ou pas",
+   "Ouvrir Franchise La Maison Des Travaux",
+   "La Maison des Travaux avis : ce que cachent les notes"
+  ],
+  "ajout": "2027-01-01",
+  "releve_google": "2027-01-01"
+ },
+ "_non_ecrites": {
+  "comparatif/camif-habitat-avis": {
+   "requete": "camif habitat avis",
+   "volume": "100-1000",
+   "raison": "Relevé du 1er janvier 2027 sur camif-habitat.fr (accueil, Nos solutions, Accompagnement au suivi de chantier, Accompagnement clés en main, Foire aux questions) : ni prix ni mode de rémunération publié. La foire aux questions dit seulement « un devis avant toute prestation » et « pas de garantie prix et délais ». Règle de Saïd : pas de page d'avis sans prix ou mode de rémunération publié."
+  }
+ },
  "_concurrents": {
   "releve": "2027-01-01",
   "note": "Relevé complet : PDF « Travaux Sans Piège - Référencement - Étude concurrence ». À refaire tous les trois mois.",

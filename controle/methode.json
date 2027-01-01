@@ -32,15 +32,15 @@
   },
   "5": {
    "etat": "en cours",
-   "reste": "13 pages sur 41 écrites."
+   "reste": "21 pages sur 40 écrites (41 prévues, moins la page d'avis Camif Habitat, non écrite)."
   },
   "6": {
    "etat": "en cours",
-   "reste": "Restent 9 comparatifs, 7 guides, 1 modèle Excel, 11 pages terrain."
+   "reste": "Restent 7 guides, 1 modèle Excel, 11 pages terrain."
   },
   "7": {
    "etat": "en cours",
-   "reste": "Un comparatif sur dix écrit. Relevé de VerifierMonDevis et GérerMonChantier fait le 1er janv. 2027 ; accord de Saïd sur l'angle des autres comparatifs à obtenir."
+   "reste": "9 comparatifs écrits (1 validé le 1er janv. 2027, 8 écrits le même jour). Camif Habitat écartée : ni prix ni mode de rémunération publié. Accord de Saïd sur l'angle des 8 nouveaux comparatifs à obtenir, et sur le passage de 41 à 40 pages."
   },
   "8": {
    "etat": "fait",
@@ -79,7 +79,7 @@
   "comparatif": {
    "etat": "en cours",
    "dossier": "comparatif",
-   "raison": "1 comparatif écrit sur 10."
+   "raison": "9 comparatifs écrits ; angle des 8 nouveaux à valider par Saïd. Camif Habitat écartée (rien de publié sur le prix)."
   },
   "tarifs": {
    "etat": "fait",
@@ -101,15 +101,28 @@
   "ecarts_ouverts": 0,
   "note": "Relecture par un agent séparé, consigne dans controle/CONTROLEUR.md.",
   "dernier_passage": {
-   "pages": 13,
-   "ecarts": 22,
+   "serie": "8 comparatifs et le sommaire",
+   "pages": 9,
+   "ecarts": 18,
    "corriges": 18,
-   "acceptes": [
-    "Titre « Questions à Fernand » : la recherche n'est pas au début du titre, personne ne la tape ; elle est dans la description.",
-    "Titre de la page construction : le mot-clé fait 48 caractères, il ne reste la place que pour le prix.",
-    "Sommaire des comparatifs : écrit « des comparatifs » alors qu'un seul existe ; vrai à la mise en ligne, quand les neuf autres seront écrits.",
-    "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi : à trancher par Saïd, côté appli."
-   ]
-  }
+   "acceptes": []
+  },
+  "passages_precedents": [
+   {
+    "serie": "13 premières pages",
+    "pages": 13,
+    "ecarts": 22,
+    "corriges": 18,
+    "acceptes": [
+     "Titre « Questions à Fernand » : la recherche n'est pas au début du titre, personne ne la tape ; elle est dans la description.",
+     "Titre de la page construction : le mot-clé fait 48 caractères, il ne reste la place que pour le prix.",
+     "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi : à trancher par Saïd, côté appli."
+    ]
+   }
+  ],
+  "a_trancher_par_said": [
+   "L'appli nomme son PDF final « Carnet du logement » alors que le site dit que ce n'est pas le carnet prévu par la loi (côté appli).",
+   "Honoraires d'un maître d'œuvre : le guide écrit « 8 à 12 % », la page Tarif « 6 à 12 % », et la fiche du CAUE 13 citée ne donne aucun chiffre. À sourcer ou à retirer."
+  ]
  }
 }

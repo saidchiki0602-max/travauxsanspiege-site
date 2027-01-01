@@ -1,5 +1,15 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 1er janvier 2027 — référencement : 8 comparatifs ajoutés (non publié)
+- Branche `referencement-pages-2027-01`. Rien n'est en ligne : en attente de l'accord de Saïd.
+- 8 pages dans `/comparatif/` : courtier en travaux, constructeur ou maître d'œuvre, expert en bâtiment, AMO, applis de travaux pour particuliers, et les avis sur hemea, illiCO travaux et La Maison Des Travaux. Même gabarit que le comparatif déjà validé.
+- Prix et modes de rémunération relevés le 1er janvier 2027 sur les sites officiels (hemea, illiCO travaux, La Maison Des Travaux, Global Expertises, Lamy Expertise, Chantiers Facile, DomuTrack, Briquette) et sur Service-Public, Justice.fr et la DGCCRF. Chaque page cite ses sources et dit ce que l'autre fait mieux.
+- Page « Camif Habitat : avis » non écrite : leur site ne publie ni prix ni mode de rémunération (règle : pas de page d'avis sans l'un des deux). Noté dans `src/data/seo.json`, clé `_non_ecrites`.
+- Titres Google relevés le même jour pour les sept recherches qui ont du volume (`titres_google` dans `src/data/seo.json`).
+- Menu : les pages d'avis sur une marque ne sont pas dans le menu déroulant, elles sont sur « Tous les comparatifs ».
+- À savoir : le guide « Prix d'un maître d'œuvre » écrit « souvent 8 à 12 % ». La fiche du CAUE 13 qu'il cite ne donne aucun pourcentage. Chiffre à sourcer ou à retirer ; le nouveau comparatif ne le reprend pas.
+- France Rénov' était en maintenance le 1er janvier : la page AMO ne cite aucun chiffre sur l'accompagnement des aides.
+
 ## 30 décembre 2026 — contrôle qualité commun (82 critères)
 - Comptage des visites plus juste : une visite compte après un geste (doigt, souris, clavier) ou 5 secondes de page affichée, pour écarter une bonne partie des robots. Un appareil peut être exclu : adresse du site suivie de `#ne-pas-compter-partout` (tous les sites, l'un après l'autre), annulation par `#me-compter`. Les chiffres d'avant cette date ne sont pas comparables.
 - Page confidentialité : lien « ne pas compter mes visites », ouvert à tous les visiteurs.

@@ -1,5 +1,709 @@
 [
  {
+  "slug": "courtier-en-travaux",
+  "nom": "Courtier en travaux",
+  "resume": "Il trouve vos artisans, parfois sans rien vous facturer. Qui le paie dans trois réseaux, et qui contrôle le chantier une fois les devis signés.",
+  "title": "Courtier en travaux : qui le paie, et que fait-il après ?",
+  "h1": "Courtier en travaux : son rôle, son prix, ses limites",
+  "description": "Courtier en travaux : gratuit dans un réseau, 3 % des travaux dans un autre. Qui le paie, où sa mission s'arrête, et qui contrôle le chantier ensuite.",
+  "chapo": "Un courtier en travaux vous fait gagner des semaines : il trouve les artisans et vous apporte leurs devis. Voici ce que vous payez dans trois réseaux, où sa mission s'arrête, et comment ne pas vous retrouver seul devant les paiements une fois les devis signés.",
+  "releve": "2027-01-01",
+  "sources": [
+   [
+    "DGCCRF — Travaux à domicile : comparez les documents précontractuels remis (rôle du courtier en travaux)",
+    "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/travaux-domicile-comparez-les-documents-precontractuels-remis"
+   ],
+   [
+    "La Maison Des Travaux — Foire aux questions, « Qui rémunère le courtier ? »",
+    "https://lamaisondestravaux.com/presentation/faq"
+   ],
+   [
+    "illiCO travaux — Foire aux questions, « Quels sont les honoraires qui vous seront facturés ? »",
+    "https://www.illico-travaux.com/foire-aux-questions/"
+   ],
+   [
+    "hemea — Le concept, question « Comment se rémunère hemea ? »",
+    "https://www.hemea.com/fr/offres"
+   ]
+  ],
+  "verdict": "Un courtier et Travaux Sans Piège ne font pas le même travail, et l'un n'empêche pas l'autre. <strong>Le courtier</strong> trouve les entreprises et vous présente leurs devis : nous ne le faisons pas. D'après la DGCCRF, sa mission se termine à la remise des devis. Le suivi du chantier n'est pas compris : il est en option chez illiCO travaux et chez hemea, et La Maison Des Travaux écrit que son courtier n'a pas vocation à l'assurer. <strong>Travaux Sans Piège</strong> commence là : vous savez quoi vérifier avant chaque paiement, jusqu'à la réception, pour 149 à 690 € payés une fois.",
+  "tableH": "Courtier en travaux et Travaux Sans Piège, point par point",
+  "col": "Courtier en travaux",
+  "lignes": [
+   [
+    "Trouver les artisans",
+    "Oui, c'est son métier : il choisit des entreprises de son réseau et vous présente leurs devis",
+    "Non. Vous venez avec vos artisans et vos devis"
+   ],
+   [
+    "Ce que vous payez",
+    "La Maison Des Travaux : rien, l'artisan cède une partie de sa marge. illiCO travaux : des frais de consultation et des honoraires en pourcentage des devis, taux non publié. hemea : 3 % du montant TTC des travaux, TVA en plus sur ces frais",
+    "149, 349 ou 690 € selon le montant des travaux, en une fois"
+   ],
+   [
+    "Exemple sur 40 000 € de travaux",
+    "0 € à La Maison Des Travaux ; 1 200 € hors TVA chez hemea",
+    "149 €"
+   ],
+   [
+    "Quelqu'un vient chez vous",
+    "Oui, le courtier visite et décrit le besoin",
+    "Non, tout se fait sur votre téléphone"
+   ],
+   [
+    "Contrôle des entreprises",
+    "Sélection sur dossier annoncée : assurances, immatriculation, solvabilité (plus de 20 points chez illiCO travaux)",
+    "Attestation décennale lue, activité par activité. Pas de contrôle dans les registres"
+   ],
+   [
+    "Argent mis à l'abri",
+    "Compte séquestre chez illiCO travaux (acomptes, jusqu'au démarrage) et chez hemea (fonds libérés quand vous validez l'avancement)",
+    "Non : l'appli ne détient pas votre argent. Elle compare chaque demande de paiement à ce qui est fait"
+   ],
+   [
+    "Suivi du chantier",
+    "Pas compris. En option chez illiCO travaux (contrat d'assistance) et chez hemea (6 % HT des travaux)",
+    "C'est vous qui suivez : deux ou trois points à vérifier par étape, selon le métier"
+   ],
+   [
+    "Réception des travaux",
+    "Seulement avec l'option de suivi",
+    "Tour pièce par pièce, réserves, procès-verbal, suivi de la reprise"
+   ],
+   [
+    "Qui le paie",
+    "L'artisan retenu, ou vous au pourcentage des devis",
+    "Vous seul, à prix fixe. Aucun lien avec les artisans"
+   ]
+  ],
+  "mieux": {
+   "h": "Ce qu'un courtier en travaux fait mieux",
+   "items": [
+    "Il trouve les artisans à votre place : Travaux Sans Piège ne le fait pas.",
+    "Il peut ne rien vous coûter : à La Maison Des Travaux, le client ne paie jamais le courtier.",
+    "Il se déplace chez vous et connaît les entreprises de votre secteur.",
+    "Certains réseaux ajoutent des protections que nous n'avons pas : compte séquestre, et chez hemea une protection en cas d'abandon de chantier, jusqu'à 25 % du montant des travaux dans la limite de 50 000 €."
+   ]
+  },
+  "pourqui": "Le courtier reste le bon choix si vous n'avez pas encore d'artisans, ou pas le temps de demander des devis. Si vos devis sont déjà là et que votre crainte est de payer trop tôt ou de payer un travail mal fait, ce n'est plus son sujet.",
+  "raisons": {
+   "h": "Ce que Travaux Sans Piège apporte après les devis",
+   "items": [
+    [
+     "Vous savez quoi regarder avant de payer",
+     "Pour chaque métier et chaque étape, deux ou trois points décident du paiement : la pente des évacuations avant le carrelage, l'essai sous pression avant de fermer les cloisons. Le courtier, lui, n'est plus là."
+    ],
+    [
+     "Vous ne payez que ce qui est fait",
+     "Chaque demande de paiement est comparée à ce qui est terminé et vérifié. Un défaut ouvert bloque l'étape."
+    ],
+    [
+     "Personne n'est payé par vos artisans",
+     "Vous payez 149 à 690 € une fois, selon le montant des travaux. 14 jours pour changer d'avis, remboursement intégral."
+    ]
+   ]
+  },
+  "corps": [
+   [
+    "Qui paie le courtier en travaux ?",
+    "Cela dépend du réseau, et c'est écrit sur leurs sites. <strong>La Maison Des Travaux</strong> : « le client ne rémunère jamais le courtier », c'est l'artisan qui cède une partie de sa marge. <strong>illiCO travaux</strong> : le client paie des frais de consultation et des honoraires calculés en pourcentage des devis ; le taux n'est pas publié, demandez-le avant de signer. <strong>hemea</strong> : 3 % du montant des travaux TTC pour ses services. La DGCCRF rappelle que le courtier est en général rémunéré par l'entreprise et non par le client. Dans tous les cas, demandez par écrit qui paie quoi avant le premier rendez-vous."
+   ],
+   [
+    "Courtier puis suivi : les deux ensemble",
+    "Rien n'empêche de passer par un courtier pour trouver vos artisans, puis d'ouvrir votre suivi le jour où vous signez le premier devis. Vous pouvez d'abord <a href=\"/verifier-un-devis/\">faire vérifier gratuitement un devis</a> : acompte, détail des lignes, assurance décennale."
+   ]
+  ],
+  "appel": [
+   "Vos devis sont signés ?",
+   "Ouvrez votre suivi : vous saurez quoi vérifier avant le premier paiement.",
+   "Commencer mon suivi",
+   "https://app.travauxsanspiege.fr/"
+  ],
+  "faqTitre": "Questions sur le courtier en travaux",
+  "faq": [
+   [
+    "C'est quoi un courtier en travaux ?",
+    "C'est un intermédiaire : il étudie votre besoin, choisit des entreprises de son réseau et vous présente leurs devis. D'après la DGCCRF, sa mission se termine à la remise de ces devis. Il ne réalise pas les travaux."
+   ],
+   [
+    "Quel est le prix d'un courtier en travaux ?",
+    "Il varie selon le réseau. Relevé le 1er janvier 2027 : gratuit pour le client à La Maison Des Travaux, 3 % du montant des travaux TTC chez hemea, des frais de consultation et un pourcentage des devis non publié chez illiCO travaux."
+   ],
+   [
+    "Quelle est la différence entre un courtier en travaux et un maître d'œuvre ?",
+    "Le courtier met en relation et s'arrête aux devis. Le maître d'œuvre conçoit le projet et dirige le chantier, contre des honoraires. Certains réseaux de courtage proposent aussi cette mission, en option."
+   ],
+   [
+    "Le courtier en travaux suit-il le chantier ?",
+    "Pas dans sa mission de base. illiCO travaux et hemea le proposent en option payante. La Maison Des Travaux écrit que son courtier n'a pas vocation à suivre les travaux, mais peut vous proposer un maître d'œuvre."
+   ],
+   [
+    "Peut-on utiliser un courtier et Travaux Sans Piège ?",
+    "Oui. Le courtier vous amène les artisans ; Travaux Sans Piège vous fait contrôler le travail avant chaque paiement, jusqu'à la réception."
+   ],
+   [
+    "Travaux Sans Piège trouve-t-il des artisans ?",
+    "Non. L'application ne recommande aucune entreprise et ne touche rien de leur part."
+   ]
+  ]
+ },
+ {
+  "slug": "constructeur-ou-maitre-d-oeuvre",
+  "nom": "Constructeur ou maître d'œuvre",
+  "resume": "Prix ferme et garantie de livraison d'un côté, honoraires libres et artisans choisis de l'autre. Et ce qui reste à votre charge sans l'un ni l'autre.",
+  "title": "Constructeur ou maître d'œuvre : qui garantit le prix ?",
+  "h1": "Constructeur ou maître d'œuvre : lequel choisir pour votre maison",
+  "description": "Constructeur ou maître d'œuvre ? L'un garantit prix et délai, l'autre non. Paiements plafonnés par étape, garanties, et ce qui reste à votre charge.",
+  "chapo": "Avant de signer, sachez ce que chaque contrat vous garantit vraiment : le prix, le délai, la fin du chantier. Cette page compare le constructeur et le maître d'œuvre à partir des textes officiels, puis vous dit ce qui reste à votre charge si vous faites construire sans l'un ni l'autre.",
+  "releve": "2027-01-01",
+  "sources": [
+   [
+    "Service-Public — Construire sa maison : quel contrat passer avec un professionnel ? (vérifié le 10 juillet 2026)",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F34554"
+   ],
+   [
+    "Justice.fr — Quel contrat passer avec un professionnel pour construire sa maison ?",
+    "https://www.justice.fr/fiche/contrat-passer-professionnel-construire-maison"
+   ],
+   [
+    "CAUE des Bouches-du-Rhône — Fiche pratique : le contrat de maîtrise d'œuvre",
+    "https://www.caue13.fr/sites/default/files/2021-09/04_FICHE-PRATIQUE_CONTRAT_Le%20contrat%20de%20MAO.pdf"
+   ]
+  ],
+  "verdict": "<strong>Le constructeur</strong> signe un contrat de construction de maison individuelle : prix forfaitaire et définitif, garantie de livraison, paiements plafonnés par la loi. C'est le cadre le plus protecteur. <strong>Le maître d'œuvre</strong> conçoit et coordonne, mais vous signez avec chaque artisan : d'après Service-Public, il ne s'engage pas sur les délais. Travaux Sans Piège ne remplace ni l'un ni l'autre : l'appli ne conçoit rien et ne garantit rien. Elle sert à celui qui signe directement avec ses artisans, avec ou sans maître d'œuvre, pour vérifier le travail avant chaque paiement.",
+  "tableH": "Constructeur, maître d'œuvre et Travaux Sans Piège, point par point",
+  "col": "Constructeur ou maître d'œuvre",
+  "lignes": [
+   [
+    "Qui signe avec les artisans",
+    "Constructeur : lui seul, vous n'avez qu'un contrat. Maître d'œuvre : vous, un contrat par entreprise",
+    "Vous, un contrat par entreprise"
+   ],
+   [
+    "Prix",
+    "Constructeur : forfaitaire et définitif, garantie de livraison comprise. Maître d'œuvre : honoraires libres, au forfait ou au pourcentage des travaux, sans barème officiel ; le contrat fixe un montant maximum de l'opération",
+    "149, 349 ou 690 € en une fois (690 € pour une construction). L'appli ne fixe pas le prix de vos travaux"
+   ],
+   [
+    "Garantie de finir la maison",
+    "Constructeur : oui, garantie de livraison obligatoire. Maître d'œuvre : non",
+    "Non"
+   ],
+   [
+    "Délai",
+    "Constructeur : date au contrat, pénalité d'au moins 1/3 000 du prix par jour de retard. Maître d'œuvre : un planning, sans engagement sur les délais",
+    "Non. L'appli ne fait pas de planning"
+   ],
+   [
+    "Paiements",
+    "Constructeur : plafonnés par la loi, en cumulé sur le prix total : 15 % à l'ouverture, 25 % une fois les fondations finies, 40 % aux murs, 60 % hors d'eau, 75 % cloisons et hors d'air, 95 % équipements, puis le solde de 5 %. Maître d'œuvre : selon chaque devis",
+    "Selon chaque devis. L'appli compare chaque demande de paiement à ce qui est fait et vérifié"
+   ],
+   [
+    "Plans et permis",
+    "Constructeur : oui, si le contrat prévoit la fourniture du plan. Maître d'œuvre : oui jusqu'à 150 m² de surface de plancher ; au-delà, le permis passe par un architecte",
+    "Non"
+   ],
+   [
+    "Contrôle du travail sur place",
+    "Constructeur : par lui, c'est son chantier. Maître d'œuvre : visites et comptes rendus prévus au contrat",
+    "Par vous : deux ou trois points à vérifier par étape, selon le métier, avec photo datée"
+   ],
+   [
+    "Réception",
+    "Vous la prononcez, avec le constructeur ou assisté du maître d'œuvre",
+    "Tour pièce par pièce, réserves, procès-verbal, suivi de la reprise"
+   ],
+   [
+    "Rétractation",
+    "Constructeur : 10 jours. Maître d'œuvre : 14 jours, seulement si le contrat est signé à distance ou après démarchage",
+    "14 jours pour changer d'avis, remboursement intégral"
+   ]
+  ],
+  "mieux": {
+   "h": "Ce qu'un constructeur ou un maître d'œuvre fait mieux",
+   "items": [
+    "Le constructeur vous garantit le prix et la livraison de la maison : aucune application ne le fait.",
+    "Ses paiements sont plafonnés par la loi, étape par étape.",
+    "Le maître d'œuvre dessine le projet, prépare le permis (avec un architecte au-delà de 150 m²) et consulte les entreprises.",
+    "Un professionnel vient sur le chantier, et engage sa responsabilité et son assurance."
+   ]
+  },
+  "pourqui": "Le constructeur reste le bon choix si vous voulez un seul contrat, un prix ferme et une garantie de livraison. Le maître d'œuvre, si vous voulez une maison sur mesure, choisir vos artisans et garder un professionnel sur le chantier. Sans l'un ni l'autre, tout leur travail de contrôle devient le vôtre.",
+  "raisons": {
+   "h": "Ce que Travaux Sans Piège apporte si vous signez avec vos artisans",
+   "items": [
+    [
+     "Un calendrier de paiement qui suit l'avancement",
+     "Sans constructeur, aucun texte ne plafonne vos paiements. L'appli rattache chaque versement à une étape finie et vérifiée, lot par lot."
+    ],
+    [
+     "Les points à contrôler, métier par métier",
+     "Ferraillage sur cales avant de couler, essai sous pression avant de fermer les cloisons : deux ou trois points par étape, ceux que regarde un professionnel."
+    ],
+    [
+     "Les assurances et les preuves au même endroit",
+     "Attestations décennales lues activité par activité, photos datées, notes qui ne s'effacent pas, procès-verbal de réception."
+    ]
+   ]
+  },
+  "corps": [
+   [
+    "Et si vous ne prenez ni l'un ni l'autre ?",
+    "C'est permis : aucun texte n'oblige à passer par un constructeur ou par un maître d'œuvre. Vous signez alors un contrat avec chaque entreprise. Service-Public recommande un écrit, des pénalités de retard et une retenue de 5 % à la réception. Le détail est dans <a href=\"/guides/construire-maison-lots-separes/\">construire sa maison sans constructeur</a> et dans <a href=\"/pour/construction-maison-sans-constructeur/\">le suivi d'une maison sans constructeur</a>."
+   ],
+   [
+    "Combien coûte un maître d'œuvre ?",
+    "Ses honoraires sont libres : au forfait ou au pourcentage du montant des travaux, et calculés selon la mission confiée. Il n'existe pas de barème officiel. Demandez deux ou trois propositions détaillées. Nos repères sont dans <a href=\"/guides/prix-maitre-d-oeuvre-particulier/\">le prix d'un maître d'œuvre pour un particulier</a>."
+   ]
+  ],
+  "appel": [
+   "Vous signez avec vos artisans ?",
+   "Ouvrez votre suivi : vous saurez quoi vérifier avant chaque versement, lot par lot.",
+   "Commencer mon suivi",
+   "https://app.travauxsanspiege.fr/"
+  ],
+  "faqTitre": "Questions sur le constructeur et le maître d'œuvre",
+  "faq": [
+   [
+    "Quelle est la différence entre un maître d'œuvre et un constructeur ?",
+    "Le constructeur s'engage seul sur toute la maison, avec un prix ferme et une garantie de livraison. Le maître d'œuvre conçoit et coordonne, mais c'est vous qui signez avec chaque entreprise."
+   ],
+   [
+    "Qui est le moins cher, constructeur ou maître d'œuvre ?",
+    "Aucun texte ni barème ne permet de le dire : le prix du constructeur est un forfait qui comprend sa marge et la garantie de livraison, les honoraires du maître d'œuvre sont libres. Comparez des offres écrites pour le même projet."
+   ],
+   [
+    "Le maître d'œuvre garantit-il le délai ?",
+    "Non. D'après Service-Public, il établit un planning mais ne s'engage pas sur les délais de construction, qui dépendent des entreprises."
+   ],
+   [
+    "Quels paiements un constructeur peut-il demander ?",
+    "Des plafonds cumulés sur le prix total : 15 % à l'ouverture du chantier, 25 % une fois les fondations finies, 40 % aux murs, 60 % à la mise hors d'eau, 75 % aux cloisons et à la mise hors d'air, 95 % aux équipements. Restent 5 % pour le solde."
+   ],
+   [
+    "Travaux Sans Piège remplace-t-il un maître d'œuvre ?",
+    "Non. L'appli ne dessine pas, ne vient pas sur le chantier et n'engage pas sa responsabilité. Elle vous donne la méthode de contrôle ; les visites, c'est vous."
+   ],
+   [
+    "Peut-on utiliser l'appli avec un maître d'œuvre ?",
+    "Oui. Vous gardez ses comptes rendus, vos photos et vos paiements au même endroit, et vous savez quoi lui demander à chaque étape."
+   ]
+  ]
+ },
+ {
+  "slug": "expert-en-batiment",
+  "nom": "Expert en bâtiment",
+  "resume": "À partir de 690 € la visite dans un cabinet, 900 € le contrôle de chantier en trois visites. Quand il est indispensable, et quand l'éviter en vérifiant avant de payer.",
+  "title": "Expert bâtiment indépendant : prix relevés, quand l'appeler",
+  "h1": "Expert en bâtiment indépendant : prix, rôle et bon moment",
+  "description": "Expert bâtiment indépendant : dès 690 € la visite, 900 € le contrôle de chantier (3 visites). Quand il est indispensable, et comment l'éviter.",
+  "chapo": "Un expert en bâtiment vient quand quelque chose ne va pas, ou quand vous voulez un avis qui pèse. Voici les prix publiés par deux cabinets, ce que lui seul peut faire, et les vérifications que vous pouvez mener vous-même avant chaque paiement pour ne pas avoir à l'appeler.",
+  "releve": "2027-01-01",
+  "sources": [
+   [
+    "Global Expertises — Prix d'un expert en bâtiment : tarifs TTC",
+    "https://global-expertises.fr/tarifs"
+   ],
+   [
+    "Lamy Expertise — Tarif d'un expert bâtiment",
+    "https://www.lamy-expertise.fr/expertise-batiment/comment-choisir-expert-en-batiment/cout-expert-en-batiment"
+   ]
+  ],
+  "verdict": "<strong>L'expert en bâtiment</strong> se déplace, cherche la cause d'un défaut et signe un rapport : c'est un avis professionnel, utile face à un artisan ou à un assureur. Travaux Sans Piège ne le remplace pas. Les deux cabinets relevés affichent la visite entre 690 et 1 450 € TTC. <strong>Travaux Sans Piège</strong> agit avant : vous contrôlez chaque étape avant de la payer, pour 149 à 690 € sur tout le chantier. Si un doute sérieux apparaît, sur la structure ou sur une malfaçon contestée, appelez un expert.",
+  "tableH": "Expert en bâtiment et Travaux Sans Piège, point par point",
+  "col": "Expert en bâtiment",
+  "lignes": [
+   [
+    "Ce qu'il fait",
+    "Il vient sur place, mesure, cherche la cause et rédige un rapport signé",
+    "L'appli vous dit quoi vérifier à chaque étape, et garde vos photos datées"
+   ],
+   [
+    "Prix d'une visite",
+    "Global Expertises : à partir de 690 € TTC, déplacement compris. Lamy Expertise : 800 à 1 250 € TTC pour une visite simple, 1 000 à 1 450 € avec rapport détaillé",
+    "Pas de visite : 149, 349 ou 690 € pour tout le chantier, en une fois"
+   ],
+   [
+    "Contrôle pendant le chantier",
+    "Global Expertises : à partir de 300 € TTC par visite, trois visites au moins, soit au moins 900 €",
+    "Compris : deux ou trois points à contrôler par étape, selon le métier, autant de fois qu'il y a d'étapes"
+   ],
+   [
+    "Avis sur documents, sans visite",
+    "Global Expertises : dès 190 € TTC. Lamy Expertise : 300 à 450 € TTC",
+    "Vérification gratuite d'un devis : acompte, détail des lignes, décennale, mentions"
+   ],
+   [
+    "Valeur face à un artisan ou un assureur",
+    "Forte : rapport d'un professionnel, expertise en présence de l'artisan possible",
+    "Vos preuves : photos datées, notes, réserves. Ce n'est pas un avis d'expert"
+   ],
+   [
+    "Trouver la cause d'un défaut",
+    "Oui, c'est son métier",
+    "Non"
+   ],
+   [
+    "Quand",
+    "Le plus souvent après un problème, ou à la réception",
+    "Dès le premier devis, puis avant chaque paiement, jusqu'à la réception"
+   ],
+   [
+    "Responsabilité",
+    "Il engage la sienne sur son rapport",
+    "L'appli n'engage pas la sienne sur vos travaux"
+   ]
+  ],
+  "mieux": {
+   "h": "Ce qu'un expert en bâtiment fait mieux",
+   "items": [
+    "Il voit le chantier de ses yeux, avec ses instruments : Travaux Sans Piège ne se déplace pas.",
+    "Il trouve la cause d'une fissure, d'une fuite ou d'une malfaçon.",
+    "Son rapport signé pèse face à un artisan, à un assureur ou devant un juge.",
+    "Pour une seule question précise, une étude sur pièces à 190 € peut coûter moins que notre formule à 349 ou 690 €."
+   ]
+  },
+  "pourqui": "L'expert reste le bon choix si un défaut est déjà là, si un artisan conteste une malfaçon, si votre assureur refuse un dossier, ou si vous voulez un professionnel à vos côtés le jour de la réception d'une maison.",
+  "raisons": {
+   "h": "Ce que Travaux Sans Piège apporte avant d'en arriver là",
+   "items": [
+    [
+     "Vous contrôlez avant que ce soit recouvert",
+     "Une fois la chape coulée ou la cloison fermée, il faut casser pour vérifier. L'appli vous fait regarder au bon moment, étape par étape."
+    ],
+    [
+     "Vous gardez la preuve dès le premier jour",
+     "Photos datées et notes qui ne s'effacent pas : si un expert doit venir, son travail part d'un dossier complet."
+    ],
+    [
+     "Un prix pour tout le chantier",
+     "149 à 690 € payés une fois, quel que soit le nombre d'étapes. 14 jours pour changer d'avis."
+    ]
+   ]
+  },
+  "corps": [
+   [
+    "Et si le problème est déjà là ?",
+    "Commencez par l'écrit : constat daté, photos, courrier à l'artisan. Nos guides expliquent <a href=\"/guides/malfacon-travaux-que-faire/\">quoi faire en cas de malfaçon</a> et donnent un <a href=\"/modele-mise-en-demeure-artisan/\">modèle de mise en demeure</a>. Si l'artisan conteste, c'est le moment de l'expert."
+   ]
+  ],
+  "appel": [
+   "Votre chantier n'a pas commencé ?",
+   "Ouvrez votre suivi : vous saurez quoi vérifier avant chaque paiement.",
+   "Commencer mon suivi",
+   "https://app.travauxsanspiege.fr/"
+  ],
+  "faqTitre": "Questions sur l'expert en bâtiment",
+  "faq": [
+   [
+    "Quel est le tarif d'un expert en bâtiment ?",
+    "Relevé le 1er janvier 2027 sur deux sites de cabinets : une expertise sur place à partir de 690 € TTC chez Global Expertises, 800 à 1 450 € TTC chez Lamy Expertise selon le rapport. Un avis sur documents, sans visite, de 190 à 450 € TTC."
+   ],
+   [
+    "Quand faire intervenir un expert en bâtiment ?",
+    "Quand un défaut apparaît et que sa cause n'est pas claire, quand un artisan ou un assureur conteste, ou pour être assisté à la réception d'une maison."
+   ],
+   [
+    "Un expert peut-il suivre mon chantier ?",
+    "Certains cabinets le proposent. Chez Global Expertises, le contrôle en cours de chantier est affiché à partir de 300 € TTC par visite, avec trois visites au moins."
+   ],
+   [
+    "Travaux Sans Piège remplace-t-il un expert ?",
+    "Non. L'appli ne se déplace pas et ne signe pas de rapport. Elle vous fait vérifier chaque étape avant de la payer, pour éviter d'en avoir besoin."
+   ],
+   [
+    "Les photos de l'appli valent-elles une expertise ?",
+    "Non. Ce sont vos preuves, datées, utiles pour discuter avec l'artisan et pour préparer le travail d'un expert. Elles n'ont pas la valeur d'un rapport signé."
+   ]
+  ]
+ },
+ {
+  "slug": "amo-travaux-particulier",
+  "nom": "AMO, assistant à maîtrise d'ouvrage",
+  "resume": "Il suit le chantier à vos côtés, contre un pourcentage des travaux : 6 % HT chez hemea, le seul des trois réseaux relevés qui publie son taux.",
+  "title": "AMO travaux : combien coûte un assistant pour votre chantier",
+  "h1": "AMO travaux pour un particulier : rôle, prix et alternative",
+  "description": "AMO travaux : 6 % HT des travaux chez hemea, taux non publié dans deux autres réseaux. Ce que fait un assistant à maîtrise d'ouvrage, et son coût.",
+  "chapo": "Vous ne voulez pas rester seul face aux artisans, sans payer une maîtrise d'œuvre complète ? L'assistant à maîtrise d'ouvrage suit le chantier à vos côtés. Voici ce que trois réseaux proposent, le seul taux publié, et ce que vous pouvez tenir vous-même avec une méthode.",
+  "releve": "2027-01-01",
+  "sources": [
+   [
+    "hemea — Le concept, question « Comment se rémunère hemea ? »",
+    "https://www.hemea.com/fr/offres"
+   ],
+   [
+    "hemea — Les offres d'accompagnement",
+    "https://www.hemea.com/fr/offres/accompagnement"
+   ],
+   [
+    "illiCO travaux — Foire aux questions, « Quels sont les honoraires qui vous seront facturés ? »",
+    "https://www.illico-travaux.com/foire-aux-questions/"
+   ],
+   [
+    "illiCO travaux — Assistance à maîtrise d'ouvrage et suivi de chantier",
+    "https://www.illico-travaux.com/nos-solutions-travaux/assistance-a-maitrise-douvrage-suivi-de-chantier/"
+   ],
+   [
+    "Camif Habitat — Accompagnement au suivi de chantier",
+    "https://www.camif-habitat.fr/accompagnement-au-suivi-de-chantier/"
+   ]
+  ],
+  "verdict": "<strong>L'assistant à maîtrise d'ouvrage (AMO)</strong> vous assiste sans vous remplacer : vous restez celui qui signe et qui paie, lui passe sur le chantier et vous conseille. Un seul des trois réseaux relevés publie son taux : hemea, 6 % HT du montant des travaux pour son offre avec visites, en plus de 3 % de services. <strong>Travaux Sans Piège</strong> ne vient pas sur place : l'appli vous donne la méthode de contrôle pour 149 à 690 € payés une fois. Si vous ne pouvez pas aller sur le chantier, prenez un AMO.",
+  "tableH": "AMO et Travaux Sans Piège, point par point",
+  "col": "AMO (assistant à maîtrise d'ouvrage)",
+  "lignes": [
+   [
+    "Ce qu'il fait",
+    "Il vous assiste : choix des artisans, devis, démarches, suivi du chantier, réception",
+    "L'appli vous dit quoi vérifier avant chaque paiement, jusqu'à la réception"
+   ],
+   [
+    "Quelqu'un vient sur le chantier",
+    "Oui. Chez hemea, jusqu'à une visite par semaine avec compte rendu et photos",
+    "Non, c'est vous qui y allez"
+   ],
+   [
+    "Prix",
+    "hemea : 6 % HT du montant des travaux pour l'offre Travaux Planner, en plus de 3 % de services. illiCO travaux : un pourcentage des devis acceptés, taux non publié. Camif Habitat : prix non publié, devis avant toute prestation",
+    "149, 349 ou 690 € selon le montant des travaux, en une fois"
+   ],
+   [
+    "Exemple sur 80 000 € de travaux",
+    "hemea : 4 800 € HT pour le suivi, plus 2 400 € hors TVA de services",
+    "349 €"
+   ],
+   [
+    "Trouver les artisans",
+    "Oui dans les trois réseaux",
+    "Non"
+   ],
+   [
+    "Aides et démarches administratives",
+    "Oui chez illiCO travaux et Camif Habitat : permis, déclaration de travaux, recherche de subventions",
+    "Non"
+   ],
+   [
+    "Relation avec l'artisan",
+    "L'assistant peut la gérer pour vous",
+    "Un lien par artisan pour signaler une étape finie et déposer une facture"
+   ],
+   [
+    "Réception des travaux",
+    "Assistance sur place",
+    "Tour pièce par pièce, réserves, procès-verbal, suivi de la reprise"
+   ],
+   [
+    "Qui décide et qui paie les artisans",
+    "Vous",
+    "Vous"
+   ]
+  ],
+  "mieux": {
+   "h": "Ce qu'un AMO fait mieux",
+   "items": [
+    "Il va sur le chantier à votre place : Travaux Sans Piège ne se déplace pas.",
+    "Il a l'œil d'un professionnel et parle aux artisans d'égal à égal.",
+    "Il s'occupe des démarches : permis, déclaration de travaux, dossiers d'aides.",
+    "Il vous fait gagner du temps, chaque semaine, pendant tout le chantier."
+   ]
+  },
+  "pourqui": "L'AMO reste le bon choix si vous habitez loin, si vous n'avez pas une heure par semaine pour passer sur le chantier, ou si vos travaux touchent à la structure et que vous ne voulez pas décider seul.",
+  "raisons": {
+   "h": "Ce que Travaux Sans Piège apporte si vous suivez vous-même",
+   "items": [
+    [
+     "La méthode d'un professionnel, sans le pourcentage",
+     "Sur 80 000 € de travaux, 349 € au lieu de plusieurs milliers d'euros. En échange, les visites sont pour vous : l'appli vous dit quoi regarder, pas plus."
+    ],
+    [
+     "Le bon contrôle au bon moment",
+     "Deux ou trois points par étape, selon le métier, avant chaque paiement. Un défaut ouvert bloque l'étape."
+    ],
+    [
+     "Un dossier qui reste à vous",
+     "Devis, attestations, photos datées, procès-verbal : tout est rangé, et le reste après la réception."
+    ]
+   ]
+  },
+  "corps": [
+   [
+    "AMO : attention, le mot a deux sens",
+    "Pour les aides à la rénovation énergétique ou à l'adaptation du logement, « AMO » désigne l'accompagnateur qui monte votre dossier d'aides. Ce n'est pas le sujet de cette page : ici, l'AMO est le professionnel qui vous assiste pendant le chantier."
+   ]
+  ],
+  "appel": [
+   "Vous suivez votre chantier vous-même ?",
+   "Ouvrez votre suivi : vous saurez quoi vérifier avant chaque paiement. 14 jours pour changer d'avis, remboursement intégral.",
+   "Commencer mon suivi",
+   "https://app.travauxsanspiege.fr/"
+  ],
+  "faqTitre": "Questions sur l'AMO pour un particulier",
+  "faq": [
+   [
+    "Quelle est la mission d'un AMO travaux ?",
+    "Il assiste le client, qu'on appelle le maître d'ouvrage : choix des entreprises, devis, démarches, suivi du chantier, réception. Il conseille ; c'est vous qui signez et qui payez."
+   ],
+   [
+    "Comment est rémunéré un AMO ?",
+    "Le plus souvent au pourcentage des travaux. Relevé le 1er janvier 2027 : 6 % HT chez hemea pour l'offre avec visites ; un pourcentage des devis acceptés chez illiCO travaux, sans taux publié ; pas de prix publié chez Camif Habitat."
+   ],
+   [
+    "Quelle différence entre un AMO et un maître d'œuvre ?",
+    "Le maître d'œuvre conçoit le projet et dirige le chantier. L'AMO vous assiste dans votre rôle de client, sans concevoir. Dans les réseaux relevés, les deux missions existent, par contrats distincts."
+   ],
+   [
+    "Un AMO est-il obligatoire ?",
+    "Non, pas pour suivre des travaux. Vous pouvez suivre votre chantier vous-même."
+   ],
+   [
+    "Travaux Sans Piège est-il un AMO ?",
+    "Non. Personne ne vient sur votre chantier et l'appli ne parle pas aux artisans à votre place. Elle vous donne la méthode et garde les preuves."
+   ]
+  ]
+ },
+ {
+  "slug": "applications-suivi-travaux-particulier",
+  "nom": "Applis de travaux pour particuliers",
+  "resume": "Quatre applis relevées, de gratuit à 12 € par mois : budget, tâches, planning. Ce que chacune fait, et ce qu'aucune ne contrôle.",
+  "title": "Application travaux particulier : laquelle choisir, et prix",
+  "h1": "Application de travaux pour particulier : le comparatif de 5 applis",
+  "description": "Application de travaux pour particulier : budget, tâches ou contrôle avant paiement ? 5 applis comparées, de gratuit à 690 €, prix relevés à la source.",
+  "chapo": "Toutes les applis de travaux ne servent pas à la même chose : certaines tiennent votre budget, d'autres vos tâches, une seule vous dit quoi contrôler avant de payer. Voici ce que fait chacune et ce qu'elle coûte, pour choisir celle qui répond à votre souci.",
+  "releve": "2027-01-01",
+  "sources": [
+   [
+    "Chantiers Facile — Tarifs",
+    "https://chantiers-facile.fr/tarifs"
+   ],
+   [
+    "DomuTrack",
+    "https://domutrack.fr/"
+   ],
+   [
+    "Briquette",
+    "https://www.briquette.fr/"
+   ],
+   [
+    "GérerMonChantier et VerifierMonDevis — Conditions générales de vente",
+    "https://www.verifiermondevis.fr/cgv"
+   ]
+  ],
+  "verdict": "Ces applis répondent à trois soucis différents. <strong>Tenir le budget</strong> : DomuTrack et Briquette le font, gratuitement. <strong>Organiser les tâches et le planning</strong> : Chantiers Facile et GérerMonChantier. <strong>Savoir si le travail est bon avant de le payer</strong> : c'est le seul sujet de Travaux Sans Piège, et c'est aussi la plus chère, 149 à 690 € payés une fois. Si vous faites les travaux vous-même ou si vous cherchez surtout un budget, prenez une appli gratuite.",
+  "tableH": "Quatre applis de travaux et Travaux Sans Piège, point par point",
+  "col": "Les autres applis",
+  "lignes": [
+   [
+    "Prix",
+    "DomuTrack : gratuit. Briquette : gratuit pour 1 projet, 5 pièces. Chantiers Facile : gratuit jusqu'à 3 chantiers, puis 4,99 € par mois. GérerMonChantier : 12 € TTC par mois ou 120 € par an",
+    "149, 349 ou 690 € selon le montant des travaux, en une fois"
+   ],
+   [
+    "Budget et dépenses",
+    "Oui : DomuTrack (devis et factures par lot), Briquette (dépenses par pièce), GérerMonChantier",
+    "Paiements suivis étape par étape. Pas de budget prévisionnel"
+   ],
+   [
+    "Tâches et planning",
+    "Oui : Chantiers Facile (tâches, listes de courses), GérerMonChantier (planning des artisans)",
+    "Non"
+   ],
+   [
+    "Quoi vérifier avant de payer",
+    "Non mis en avant",
+    "Oui : deux ou trois points par étape, selon le métier"
+   ],
+   [
+    "Assurance décennale de l'artisan",
+    "Non mis en avant. VerifierMonDevis, du même éditeur que GérerMonChantier, vérifie l'entreprise dans les registres",
+    "Attestation lue, activité par activité"
+   ],
+   [
+    "Photos",
+    "Briquette : 3 photos par pièce en gratuit. Les autres rangent des documents, sans photo datée par étape",
+    "Photos datées et notes qui ne s'effacent pas"
+   ],
+   [
+    "Réception et réserves",
+    "Non mis en avant",
+    "Tour pièce par pièce, réserves, procès-verbal, suivi de la reprise"
+   ],
+   [
+    "Compte à créer",
+    "DomuTrack : aucun, données gardées sur le téléphone",
+    "Oui, avec votre e-mail"
+   ],
+   [
+    "Pour qui",
+    "Ceux qui font eux-mêmes ou veulent surtout organiser",
+    "Ceux qui font faire par des artisans et paient par étapes"
+   ]
+  ],
+  "mieux": {
+   "h": "Ce que ces applis font mieux",
+   "items": [
+    "Elles sont gratuites ou bien moins chères : DomuTrack ne coûte rien, Chantiers Facile 4,99 € par mois.",
+    "DomuTrack et Briquette tiennent un vrai budget, par lot ou par pièce : Travaux Sans Piège ne le fait pas.",
+    "Chantiers Facile prépare les tâches et les listes de matériaux, utile si vous faites les travaux vous-même.",
+    "GérerMonChantier propose un planning des artisans et un mois d'essai sans carte bancaire.",
+    "DomuTrack fonctionne sans compte, avec les données sur votre téléphone."
+   ]
+  },
+  "pourqui": "Une appli gratuite reste le bon choix si vous réalisez vous-même vos travaux, si votre chantier tient en une pièce, ou si votre seul besoin est de savoir où en est le budget.",
+  "raisons": {
+   "h": "Ce que Travaux Sans Piège apporte de différent",
+   "items": [
+    [
+     "Elle regarde le travail, pas seulement les chiffres",
+     "Un budget vous dit combien vous avez payé. Il ne vous dit pas si l'étanchéité est faite sous le carrelage. L'appli vous le fait vérifier avant."
+    ],
+    [
+     "Elle relie chaque paiement à une étape vérifiée",
+     "Une demande de paiement arrive : vous voyez ce qui doit être fini, ce qu'il faut regarder, et si un défaut est encore ouvert."
+    ],
+    [
+     "Elle va jusqu'à la réception",
+     "Réserves, procès-verbal, reprise : le moment où l'on signe trop vite est préparé pièce par pièce."
+    ]
+   ]
+  },
+  "corps": [
+   [
+    "Comment cette liste a été faite",
+    "Nous avons retenu les applis qui s'adressent d'abord aux particuliers et qui publient leur prix. Advease, annoncée pour les particuliers, n'affiche pas de prix : elle n'est pas comparée. Les logiciels de suivi de chantier pour professionnels ne sont pas dans la liste. Le détail de GérerMonChantier est dans <a href=\"/comparatif/gerermonchantier-verifiermondevis-avis/\">notre comparatif dédié</a>."
+   ]
+  ],
+  "appel": [
+   "Vous payez vos artisans par étapes ?",
+   "Ouvrez votre suivi : vous saurez quoi vérifier avant le prochain versement. 14 jours pour changer d'avis, remboursement intégral.",
+   "Commencer mon suivi",
+   "https://app.travauxsanspiege.fr/"
+  ],
+  "faqTitre": "Questions sur les applis de travaux",
+  "faq": [
+   [
+    "Quelle application puis-je utiliser pour des travaux à domicile ?",
+    "Pour un budget : DomuTrack ou Briquette, gratuites. Pour les tâches et le planning : Chantiers Facile ou GérerMonChantier. Pour contrôler le travail des artisans avant de payer : Travaux Sans Piège."
+   ],
+   [
+    "Existe-t-il une application gratuite pour suivre ses travaux ?",
+    "Oui. DomuTrack est gratuite, Briquette l'est pour un projet de 5 pièces, Chantiers Facile jusqu'à 3 chantiers. Relevé du 1er janvier 2027."
+   ],
+   [
+    "Pourquoi Travaux Sans Piège est-elle plus chère ?",
+    "Parce qu'elle ne fait pas le même travail : elle contient les points à contrôler par métier et par étape, et suit chaque paiement jusqu'à la réception. Ce n'est pas l'option la moins chère."
+   ],
+   [
+    "Peut-on utiliser deux applis ?",
+    "Oui. Rien n'empêche de tenir votre budget dans une appli gratuite et de suivre vos paiements et votre réception avec Travaux Sans Piège."
+   ],
+   [
+    "Ces applis conviennent-elles à une construction de maison ?",
+    "DomuTrack s'adresse aussi aux projets de construction. Travaux Sans Piège a une formule à 690 € pour la construction d'une maison."
+   ]
+  ]
+ },
+ {
   "slug": "gerermonchantier-verifiermondevis-avis",
   "nom": "GérerMonChantier et VerifierMonDevis",
   "resume": "Deux outils du même éditeur : l'un analyse le prix d'un devis, l'autre organise le chantier. Prix relevés, et ce qu'ils font mieux.",
@@ -141,6 +845,415 @@
    [
     "Lequel est le moins cher ?",
     "GérerMonChantier, dans la plupart des cas : 72 € pour six mois, 120 € pour un an. Au mois, notre formule à 149 € devient moins chère à partir du 13e mois, celle à 349 € à partir du 30e, celle à 690 € à partir du 58e. Pour une construction, leur abonnement coûte donc moins que notre paiement unique."
+   ]
+  ]
+ },
+ {
+  "slug": "hemea-avis",
+  "nom": "hemea : avis et prix",
+  "resume": "3 % du montant des travaux pour les services, 6 % HT en plus pour le suivi sur place. Ce que hemea fait mieux, et à qui il convient.",
+  "title": "hemea : avis, prix (3 % des travaux) et ce que ça couvre",
+  "h1": "hemea : avis et prix du courtier en rénovation",
+  "description": "hemea, avis et prix relevés le 1er janvier 2027 : 3 % des travaux pour les services, 6 % HT pour le suivi sur place. Ce que ça couvre, et l'alternative.",
+  "chapo": "Avant de confier votre rénovation à hemea, sachez ce que vous paierez et ce qui est compris. Cette page reprend les prix publiés sur leur site, dit ce qu'ils font mieux que nous, et à qui chaque solution convient.",
+  "releve": "2027-01-01",
+  "sources": [
+   [
+    "hemea — Le concept, question « Comment se rémunère hemea ? »",
+    "https://www.hemea.com/fr/offres"
+   ],
+   [
+    "hemea — La protection hemea",
+    "https://www.hemea.com/fr/offres/protection-hemea"
+   ],
+   [
+    "hemea — Les offres d'accompagnement",
+    "https://www.hemea.com/fr/offres/accompagnement"
+   ]
+  ],
+  "verdict": "<strong>hemea</strong> est un courtier en rénovation : il vous présente des entreprises de son réseau et encadre le chantier avec un compte séquestre et une protection en cas d'abandon. Prix publiés : 3 % du montant des travaux TTC pour ces services, et 6 % HT en plus si vous voulez quelqu'un sur place. <strong>Travaux Sans Piège</strong> ne trouve pas d'artisans et ne détient pas votre argent : l'appli vous dit quoi vérifier avant chaque paiement, pour 149 à 690 € payés une fois. Si vous n'avez pas d'artisans, hemea répond à votre besoin ; si vous avez les vôtres, c'est nous.",
+  "tableH": "hemea et Travaux Sans Piège, point par point",
+  "col": "hemea",
+  "lignes": [
+   [
+    "Trouver les artisans",
+    "Oui : deux à trois entreprises de son réseau, choisies pour votre projet",
+    "Non. Vous venez avec vos artisans"
+   ],
+   [
+    "Prix",
+    "Services hemea, dus sur tous les projets : 3 % du montant TTC des travaux, TVA en plus sur ces frais. Suivi sur place (Travaux Planner) : 6 % HT des travaux. Conception par un architecte d'intérieur : selon le projet",
+    "149, 349 ou 690 € selon le montant des travaux, en une fois"
+   ],
+   [
+    "Exemple sur 60 000 € de travaux",
+    "1 800 € de services ; 5 400 € avec le suivi sur place, hors TVA",
+    "349 €"
+   ],
+   [
+    "Vos paiements",
+    "Compte séquestre : les fonds sont libérés quand vous validez l'avancement dans votre espace client",
+    "L'appli ne détient pas votre argent. Elle compare chaque demande de paiement à ce qui est fait"
+   ],
+   [
+    "Si l'entreprise abandonne",
+    "Protection hemea : jusqu'à 25 % du montant des travaux, dans la limite de 50 000 €, sous conditions",
+    "Rien de tel. L'appli vous évite de payer en avance, elle n'assure pas le chantier"
+   ],
+   [
+    "Quoi vérifier avant de valider une étape",
+    "Avec le suivi sur place, un professionnel passe jusqu'à une fois par semaine. Sans lui, conseil à distance",
+    "Deux ou trois points par étape, selon le métier, avec photo datée"
+   ],
+   [
+    "Retard",
+    "Pénalités de retard prévues en votre faveur",
+    "Non. L'appli ne fait pas de planning"
+   ],
+   [
+    "Réception",
+    "Réunion de fin de chantier ; avec le suivi sur place, le professionnel y assiste",
+    "Tour pièce par pièce, réserves, procès-verbal, suivi de la reprise"
+   ],
+   [
+    "Avis clients",
+    "Plus de 1 100 avis clients annoncés sur leur site",
+    "Aucun avis publié : l'appli est récente"
+   ]
+  ],
+  "mieux": {
+   "h": "Ce que hemea fait mieux",
+   "items": [
+    "hemea trouve les entreprises : Travaux Sans Piège ne le fait pas.",
+    "Votre argent passe par un compte séquestre, et une protection couvre l'abandon de chantier.",
+    "Avec l'offre Travaux Planner, un professionnel passe sur le chantier, jusqu'à une fois par semaine.",
+    "Des pénalités de retard sont prévues, et un architecte d'intérieur peut concevoir le projet.",
+    "hemea a dix ans d'existence et plus de 1 100 avis clients annoncés ; nous n'en avons pas encore."
+   ]
+  },
+  "pourqui": "hemea reste le bon choix si vous n'avez pas d'artisans, si vous voulez une seule entreprise pour tous les corps de métier, ou si vous tenez au compte séquestre et à la protection contre l'abandon.",
+  "raisons": {
+   "h": "Ce que Travaux Sans Piège apporte de différent",
+   "items": [
+    [
+     "Vous gardez vos artisans",
+     "Ceux de votre famille, de votre village, ou ceux dont vous avez déjà le devis. L'appli ne vous en impose aucun et ne touche rien de leur part."
+    ],
+    [
+     "Vous savez quoi regarder",
+     "Valider un avancement, c'est bien ; savoir quoi contrôler avant de le valider, c'est ce que l'appli vous donne, métier par métier."
+    ],
+    [
+     "Un prix fixe, connu avant de commencer",
+     "149, 349 ou 690 € selon le montant des travaux, payés une fois. 14 jours pour changer d'avis."
+    ]
+   ]
+  },
+  "corps": [
+   [
+    "Notre avis sur hemea, et où lire ceux des clients",
+    "Nous n'avons pas été clients de hemea et nous ne reprenons pas d'avis de clients. Notre avis porte sur ce que leur site publie : une offre claire, avec des prix écrits, ce qui est rare dans le courtage, et des protections sérieuses pour qui n'a pas d'artisans. Pour les retours de clients, lisez les plus récents et les moins bons : ce sont eux qui disent comment un litige est traité."
+   ]
+  ],
+  "appel": [
+   "Vous avez déjà vos artisans ?",
+   "Ouvrez votre suivi : vous saurez quoi vérifier avant le premier paiement.",
+   "Commencer mon suivi",
+   "https://app.travauxsanspiege.fr/"
+  ],
+  "faqTitre": "Questions sur hemea",
+  "faq": [
+   [
+    "Combien coûte hemea ?",
+    "D'après leur site, relevé le 1er janvier 2027 : 3 % du montant TTC des travaux pour les services hemea, dus sur tous les projets, TVA en plus sur ces frais, et 6 % HT du montant des travaux pour l'offre de suivi sur place Travaux Planner. La conception par un architecte d'intérieur est chiffrée selon le projet."
+   ],
+   [
+    "Qu'est-ce que hemea ?",
+    "Un courtier en architecture et en rénovation : il présente des entreprises de son réseau, puis encadre le chantier avec un compte séquestre, une protection et une plateforme en ligne."
+   ],
+   [
+    "Que couvre la protection hemea ?",
+    "L'abandon du chantier par l'entreprise, jusqu'à 25 % du montant des travaux dans la limite de 50 000 €, sous conditions, après passage d'un expert de leur équipe."
+   ],
+   [
+    "hemea suit-il le chantier sur place ?",
+    "Seulement avec l'offre Travaux Planner, à 6 % HT des travaux. Sans elle, l'assistance se fait à distance et c'est vous qui passez sur le chantier chaque semaine."
+   ],
+   [
+    "Quelle différence avec Travaux Sans Piège ?",
+    "hemea trouve les entreprises et sécurise l'argent. Travaux Sans Piège ne fait ni l'un ni l'autre : l'appli vous dit quoi contrôler avant chaque paiement, avec vos propres artisans."
+   ]
+  ]
+ },
+ {
+  "slug": "illico-travaux-avis",
+  "nom": "illiCO travaux : avis et prix",
+  "resume": "Le client paie des frais de consultation et un pourcentage des devis, dont le taux n'est pas publié. Ce que le réseau fait mieux que nous.",
+  "title": "illiCO travaux : avis, honoraires et ce qu'il faut demander",
+  "h1": "illiCO travaux : avis et prix du réseau de courtage",
+  "description": "illiCO travaux, avis et prix : vous payez des frais de consultation et un pourcentage des devis, taux non publié. Les questions à poser avant de signer.",
+  "chapo": "Avant de signer avec illiCO travaux, sachez comment le réseau est payé et ce qui est en option. Cette page reprend ce que leur site publie, liste les questions à poser à l'agence, et dit ce qu'ils font mieux que nous.",
+  "releve": "2027-01-01",
+  "sources": [
+   [
+    "illiCO travaux — Foire aux questions, « Quels sont les honoraires qui vous seront facturés ? »",
+    "https://www.illico-travaux.com/foire-aux-questions/"
+   ],
+   [
+    "illiCO travaux — Courtier en travaux",
+    "https://www.illico-travaux.com/nos-solutions-travaux/courtage-en-travaux/"
+   ],
+   [
+    "illiCO travaux — Assistance à maîtrise d'ouvrage et suivi de chantier",
+    "https://www.illico-travaux.com/nos-solutions-travaux/assistance-a-maitrise-douvrage-suivi-de-chantier/"
+   ]
+  ],
+  "verdict": "<strong>illiCO travaux</strong> est un réseau d'agences de courtage : l'agence choisit des artisans, négocie leurs devis, et peut suivre le chantier si vous prenez un contrat d'assistance. Leur site écrit que le client paie des frais de consultation et des honoraires en pourcentage des devis ; le taux n'est pas publié, il se demande à l'agence. <strong>Travaux Sans Piège</strong> ne trouve pas d'artisans et ne vient pas sur place : l'appli vous dit quoi vérifier avant chaque paiement, à prix fixe, 149 à 690 €.",
+  "tableH": "illiCO travaux et Travaux Sans Piège, point par point",
+  "col": "illiCO travaux",
+  "lignes": [
+   [
+    "Trouver les artisans",
+    "Oui : artisans du réseau, devis négociés par l'agence",
+    "Non. Vous venez avec vos artisans"
+   ],
+   [
+    "Prix",
+    "Courtage : frais de consultation et honoraires en pourcentage des devis. Assistance ou maîtrise d'œuvre : pourcentage des devis acceptés. Taux non publiés",
+    "149, 349 ou 690 € selon le montant des travaux, en une fois. Prix publié"
+   ],
+   [
+    "Quelqu'un vient chez vous",
+    "Oui, une agence locale, plus de 200 en France",
+    "Non, tout se fait sur votre téléphone"
+   ],
+   [
+    "Contrôle des entreprises",
+    "Plus de 20 points annoncés : assurances, immatriculation, solvabilité",
+    "Attestation décennale lue, activité par activité. Pas de contrôle dans les registres"
+   ],
+   [
+    "Vos acomptes",
+    "Déposés sur un compte séquestre jusqu'au démarrage du chantier",
+    "L'appli ne détient pas votre argent. Elle compare chaque demande de paiement à ce qui est fait"
+   ],
+   [
+    "Suivi du chantier",
+    "En option, par contrat : coordination, comptes rendus, réception",
+    "C'est vous qui suivez : deux ou trois points à vérifier par étape, selon le métier"
+   ],
+   [
+    "Démarches et aides",
+    "Avec l'option : documents administratifs, recherche de subventions",
+    "Non"
+   ],
+   [
+    "Réception",
+    "Avec l'option, l'agence y assiste",
+    "Tour pièce par pièce, réserves, procès-verbal, suivi de la reprise"
+   ],
+   [
+    "Avis clients",
+    "Notes de 9,7 et 9,6 sur 10 affichées sur leur site, plusieurs milliers d'avis",
+    "Aucun avis publié : l'appli est récente"
+   ]
+  ],
+  "mieux": {
+   "h": "Ce que illiCO travaux fait mieux",
+   "items": [
+    "Le réseau trouve les artisans et négocie les devis : Travaux Sans Piège ne le fait pas.",
+    "Une personne de votre secteur se déplace, dans plus de 200 agences.",
+    "Vos acomptes sont gardés sur un compte séquestre jusqu'au démarrage.",
+    "Avec le contrat d'assistance, quelqu'un coordonne le chantier et s'occupe des démarches.",
+    "Le réseau affiche des milliers d'avis clients ; nous n'en avons pas encore."
+   ]
+  },
+  "pourqui": "illiCO travaux reste le bon choix si vous n'avez pas d'artisans, si vous voulez un interlocuteur près de chez vous, ou si vous préférez déléguer la coordination du chantier.",
+  "raisons": {
+   "h": "Ce que Travaux Sans Piège apporte de différent",
+   "items": [
+    [
+     "Un prix que vous connaissez avant",
+     "149, 349 ou 690 € selon le montant des travaux, écrit sur le site. Pas de pourcentage, pas de frais à demander. 14 jours pour changer d'avis, remboursement intégral."
+    ],
+    [
+     "Vous gardez vos artisans",
+     "L'appli ne recommande personne et n'est payée par aucune entreprise."
+    ],
+    [
+     "Vous savez quoi contrôler à chaque étape",
+     "Sans contrat d'assistance, vous êtes seul devant les demandes de paiement. L'appli vous dit quoi regarder avant de payer, jusqu'à la réception."
+    ]
+   ]
+  },
+  "corps": [
+   [
+    "Les questions à poser à l'agence avant de signer",
+    "Quel est le montant des frais de consultation ? Quel pourcentage des devis, et sur le hors taxes ou le toutes taxes ? Le suivi de chantier est-il compris ou en option, et à quel taux ? Qui assiste à la réception ? Demandez les réponses par écrit : le site ne donne pas ces chiffres."
+   ],
+   [
+    "Notre avis sur illiCO travaux, et où lire ceux des clients",
+    "Nous n'avons pas été clients d'illiCO travaux et nous ne reprenons pas d'avis de clients. Notre avis porte sur ce que leur site publie : un réseau très présent, un vrai service de suivi en option, mais des taux qu'il faut aller demander. Pour les retours de clients, regardez ceux de l'agence de votre secteur plutôt que la note du réseau."
+   ]
+  ],
+  "appel": [
+   "Vous avez déjà vos devis ?",
+   "Ouvrez votre suivi : vous saurez quoi vérifier avant le premier paiement.",
+   "Commencer mon suivi",
+   "https://app.travauxsanspiege.fr/"
+  ],
+  "faqTitre": "Questions sur illiCO travaux",
+  "faq": [
+   [
+    "Comment fonctionne illiCO travaux ?",
+    "Une agence locale étudie votre projet, choisit des artisans de son réseau et vous présente leurs devis. En option, elle assiste le suivi du chantier jusqu'à la réception."
+   ],
+   [
+    "illiCO travaux est-il gratuit ?",
+    "Non, d'après leur site relevé le 1er janvier 2027 : pour le courtage, le client paie des frais de consultation et des honoraires en pourcentage du montant des devis. Les taux ne sont pas publiés."
+   ],
+   [
+    "illiCO travaux suit-il le chantier ?",
+    "Seulement si vous prenez le contrat d'assistance à maîtrise d'ouvrage ou de maîtrise d'œuvre, rémunéré en pourcentage des devis acceptés."
+   ],
+   [
+    "Les acomptes sont-ils protégés ?",
+    "Leur site indique qu'ils sont déposés sur un compte séquestre jusqu'au démarrage du chantier."
+   ],
+   [
+    "Quelle différence avec Travaux Sans Piège ?",
+    "illiCO travaux trouve les artisans et peut coordonner le chantier, au pourcentage. Travaux Sans Piège ne trouve pas d'artisans : l'appli vous fait contrôler le travail avant chaque paiement, à prix fixe."
+   ]
+  ]
+ },
+ {
+  "slug": "la-maison-des-travaux-avis",
+  "nom": "La Maison Des Travaux : avis et prix",
+  "resume": "Gratuit pour le client : c'est l'artisan qui paie le courtier. Et le suivi des travaux n'est pas dans sa mission. Ce que cela change pour vous.",
+  "title": "La Maison Des Travaux : avis, gratuit pour vous, et après ?",
+  "h1": "La Maison Des Travaux : avis et prix du courtier en travaux",
+  "description": "La Maison Des Travaux, avis et prix : 0 € pour le client, l'artisan paie le courtier. Le suivi du chantier n'est pas compris : ce qui reste à votre charge.",
+  "chapo": "La Maison Des Travaux ne vous facture rien : c'est l'artisan qui paie le courtier. Cette page reprend ce que leur site publie, dit ce qu'ils font mieux que nous, et vous prépare à ce qui reste à votre charge une fois le devis signé.",
+  "releve": "2027-01-01",
+  "sources": [
+   [
+    "La Maison Des Travaux — Foire aux questions, « Qui rémunère le courtier ? »",
+    "https://lamaisondestravaux.com/presentation/faq"
+   ],
+   [
+    "DGCCRF — Travaux à domicile : comparez les documents précontractuels remis (rôle du courtier en travaux)",
+    "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/travaux-domicile-comparez-les-documents-precontractuels-remis"
+   ]
+  ],
+  "verdict": "<strong>La Maison Des Travaux</strong> est un réseau de courtiers : le courtier étudie votre projet chez vous et vous présente les devis d'artisans de son réseau. Leur site écrit que le client ne paie jamais le courtier ; l'artisan lui cède une partie de sa marge. Il écrit aussi que le courtier n'a pas vocation à suivre les travaux. <strong>Travaux Sans Piège</strong> fait l'inverse : l'appli ne trouve pas d'artisans, elle vous accompagne après la signature, avant chaque paiement, pour 149 à 690 €. Sur le prix, ils sont imbattables : c'est gratuit.",
+  "tableH": "La Maison Des Travaux et Travaux Sans Piège, point par point",
+  "col": "La Maison Des Travaux",
+  "lignes": [
+   [
+    "Trouver les artisans",
+    "Oui : artisans du réseau, signataires de leur charte qualité",
+    "Non. Vous venez avec vos artisans"
+   ],
+   [
+    "Prix pour vous",
+    "0 €, quelle que soit la suite donnée aux devis",
+    "149, 349 ou 690 € selon le montant des travaux, en une fois"
+   ],
+   [
+    "Qui paie",
+    "L'artisan retenu, qui cède une partie de sa marge au courtier",
+    "Vous seul. L'appli n'est payée par aucune entreprise"
+   ],
+   [
+    "Quelqu'un vient chez vous",
+    "Oui, un courtier local, 283 agences annoncées",
+    "Non, tout se fait sur votre téléphone"
+   ],
+   [
+    "Devis",
+    "Présentés gratuitement et sans engagement",
+    "Vérification gratuite d'un devis : acompte, détail des lignes, décennale, mentions"
+   ],
+   [
+    "Suivi du chantier",
+    "Non : le courtier n'a pas vocation à l'assurer. Il peut vous proposer un maître d'œuvre",
+    "C'est vous qui suivez : deux ou trois points à vérifier par étape, selon le métier"
+   ],
+   [
+    "Contrôle avant paiement",
+    "Non mentionné sur leur site",
+    "Chaque demande de paiement comparée à ce qui est fait et vérifié"
+   ],
+   [
+    "Réception",
+    "Non mentionnée sur leur site",
+    "Tour pièce par pièce, réserves, procès-verbal, suivi de la reprise"
+   ]
+  ],
+  "mieux": {
+   "h": "Ce que La Maison Des Travaux fait mieux",
+   "items": [
+    "Le service ne vous coûte rien : Travaux Sans Piège est payant.",
+    "Le courtier trouve les artisans et vous apporte leurs devis : nous ne le faisons pas.",
+    "Il se déplace chez vous, dans un réseau de 283 agences annoncées.",
+    "Vous n'êtes engagé à rien tant que vous ne signez pas un devis."
+   ]
+  },
+  "pourqui": "La Maison Des Travaux reste le bon choix si vous cherchez des artisans sans payer d'intermédiaire. Sachez seulement que, d'après leur site, le suivi des travaux n'est pas dans la mission : une fois le devis signé, le contrôle est pour vous, ou pour un maître d'œuvre.",
+  "raisons": {
+   "h": "Ce que Travaux Sans Piège apporte après la signature",
+   "items": [
+    [
+     "Un outil payé par vous seul",
+     "L'appli ne touche rien des artisans : elle n'a aucun intérêt à vous faire payer plus tôt."
+    ],
+    [
+     "Les points à vérifier avant chaque paiement",
+     "Deux ou trois par étape, selon le métier, ceux que regarderait un maître d'œuvre. Un défaut ouvert bloque l'étape. 14 jours pour changer d'avis, remboursement intégral."
+    ],
+    [
+     "La réception préparée",
+     "Le tour pièce par pièce, les réserves, le procès-verbal : c'est là que se jouent vos garanties, et le courtier n'y est plus."
+    ]
+   ]
+  },
+  "corps": [
+   [
+    "Courtier gratuit, puis suivi payant : le calcul",
+    "Passer par La Maison Des Travaux pour trouver vos artisans, puis ouvrir un suivi Travaux Sans Piège, vous coûte 149 à 690 € en tout. Un maître d'œuvre pour suivre le chantier se paie en honoraires, libres, souvent au pourcentage des travaux. Voyez <a href=\"/comparatif/constructeur-ou-maitre-d-oeuvre/\">constructeur ou maître d'œuvre</a>."
+   ],
+   [
+    "Notre avis sur La Maison Des Travaux, et où lire ceux des clients",
+    "Nous n'avons pas été clients de La Maison Des Travaux et nous ne reprenons pas d'avis de clients. Notre avis porte sur ce que leur site publie : une règle simple et écrite, le client ne paie pas, et une limite dite franchement, pas de suivi des travaux. La DGCCRF rappelle que la mission d'un courtier se termine à la remise des devis. Pour les retours de clients, regardez ceux de l'agence de votre secteur."
+   ]
+  ],
+  "appel": [
+   "Votre devis est signé ?",
+   "Ouvrez votre suivi : vous saurez quoi vérifier avant le premier paiement.",
+   "Commencer mon suivi",
+   "https://app.travauxsanspiege.fr/"
+  ],
+  "faqTitre": "Questions sur La Maison Des Travaux",
+  "faq": [
+   [
+    "Comment se rémunère La Maison Des Travaux ?",
+    "D'après leur site, relevé le 1er janvier 2027 : le client ne rémunère jamais le courtier. C'est l'artisan retenu qui lui cède une partie de sa marge."
+   ],
+   [
+    "Comment fonctionne La Maison Des Travaux ?",
+    "Un courtier étudie votre projet chez vous, puis vous présente gratuitement et sans engagement les devis d'artisans qu'il a choisis dans son réseau."
+   ],
+   [
+    "Le courtier suit-il les travaux ?",
+    "Non. Leur site écrit que le courtier, n'étant pas maître d'œuvre, n'a pas vocation à assurer le suivi des travaux. Il peut vous proposer les services d'un maître d'œuvre."
+   ],
+   [
+    "Si le courtier est payé par l'artisan, est-ce que je paie plus cher ?",
+    "Leur site répond que l'artisan cède une partie de sa marge et que le courtier fait jouer la concurrence. Le seul moyen de le vérifier est de comparer avec un devis demandé en direct pour les mêmes travaux."
+   ],
+   [
+    "Quelle différence avec Travaux Sans Piège ?",
+    "Eux vous amènent les artisans, gratuitement, et s'arrêtent aux devis. Nous commençons après : quoi vérifier avant chaque paiement, jusqu'à la réception."
    ]
   ]
  }

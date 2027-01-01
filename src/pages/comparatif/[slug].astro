@@ -12,6 +12,8 @@ const path = `/comparatif/${c.slug}/`;
 const autres = comparatifs.filter((x) => x.slug !== c.slug);
 const dateFr = new Date(c.releve + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/^1 /, '1er ');
 const lien = (h: string) => (h.startsWith('http') ? h : L(h, here));
+// Les liens internes écrits dans les textes passent par L(), pour rester justes dans l'aperçu.
+const liens = (x: string) => x.replace(/href="(\/[^"]*)"/g, (_: string, h: string) => `href="${L(h, here)}"`);
 const article = { "@context": "https://schema.org", "@type": "Article", headline: c.h1, description: c.description, inLanguage: "fr-FR", datePublished: c.releve, dateModified: c.releve, mainEntityOfPage: site + path,
   citation: c.sources.map((s: string[]) => ({ "@type": "WebPage", name: s[0], url: s[1] })),
   author: { "@type": "Organization", name: "Travaux Sans Piège", url: site }, publisher: { "@type": "Organization", name: "Kaërt Groupe", url: "https://kaertgroupe.com" } };
@@ -37,12 +39,13 @@ const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", it
     <table class="cmp"><thead><tr><th scope="col">Point comparé</th><th scope="col">{c.col}</th><th scope="col">Travaux Sans Piège</th></tr></thead>
       <tbody>{c.lignes.map(([a, b, d]: string[]) => <tr><th scope="row">{a}</th><td data-label={c.col}>{b}</td><td data-label="Travaux Sans Piège">{d}</td></tr>)}</tbody></table>
     <p class="src">Sources : {c.sources.map((s: string[], i: number) => <>{i > 0 && ' ; '}<a href={s[1]} rel="noopener nofollow" target="_blank">{s[0]}</a></>)}, relevé du {dateFr}. Une offre peut changer : vérifiez à la source.</p>
+    <p style="margin:26px 0 8px"><a class="btn p" data-mesure="vers-appli" href="https://app.travauxsanspiege.fr/">Commencer mon suivi</a></p>
     <h2>{c.mieux.h}</h2>
     <ul>{c.mieux.items.map((i: string) => <li>{i}</li>)}</ul>
     <p>{c.pourqui}</p>
     <h2>{c.raisons.h}</h2>
     {c.raisons.items.map(([t, x]: string[]) => <><h3>{t}</h3><p>{x}</p></>)}
-    {c.corps && c.corps.map(([t, x]: string[]) => <><h2>{t}</h2><p set:html={x} /></>)}
+    {c.corps && c.corps.map(([t, x]: string[]) => <><h2>{t}</h2><p set:html={liens(x)} /></>)}
     <div class="cta-g"><div><div class="t3">{c.appel[0]}</div><p>{c.appel[1]}</p></div><a class="btn w" data-mesure="vers-appli" href={lien(c.appel[3])}>{c.appel[2]}</a></div>
     <p class="disc">Comparaison établie à partir des informations publiées par chaque service à la date indiquée. Les marques citées appartiennent à leurs propriétaires. Une erreur ? Écrivez à contact@travauxsanspiege.fr, nous corrigeons.</p>
   </div></article>
