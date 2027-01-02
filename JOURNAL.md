@@ -1,5 +1,10 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 2 janvier 2027 — grand titre de la page « Pour qui » (accord de Saïd)
+- `/pour/` : le H1 « Suivi de chantier pour vos travaux : lequel choisir ? » devient « Suivi de chantier par type de travaux ». L'ancien avait été tordu pour faire passer un contrôle ; la méthode demande un H1 court qui porte le mot-clé seul.
+- Description et phrase sous le titre accordées. Titre Google inchangé. Adresse inchangée.
+- Indexation : 22 des 27 pages du 1er janvier déjà indexées par Google ; demande faite pour les 5 autres (toiture, planning de rénovation, sommaire Pour qui, constructeur ou maître d'œuvre, comparatif des applications). Plan du site renvoyé à Bing.
+
 ## 1er janvier 2027 — mise en ligne du chantier référencement (accord de Saïd)
 - Les 27 pages nouvelles sont en ligne : 7 fonctionnalités, 4 « pour qui », 7 comparatifs (sommaire compris), 7 guides, le modèle Excel, la page toiture. Le site compte 58 pages.
 - Partent en même temps les corrections des pages existantes notées plus bas comme « non publié » : menu dépliant, boutons des guides, phrases sur le planning, honoraires marqués comme repères de métier, liens vers les nouvelles pages.
