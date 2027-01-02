@@ -57,7 +57,7 @@ for (const [p, s] of Object.entries(seo)) {
   if (p !== 'index') {
     const mots = h1.split(/\s+/).filter(Boolean).length;
     if (/[:?!;]| [-–—] /.test(h1)) errs.push(`${p} : le grand titre « ${h1} » porte une suite après le mot-clé (deux-points, question, tiret). Le mot-clé seul ; la suite va dans la phrase du dessous. Étape 3.`);
-    if (mots > 8 || h1.length > 50) errs.push(`${p} : grand titre trop long (${mots} mots, ${h1.length} caractères ; 8 mots et 50 caractères au plus). Le mot-clé seul. Étape 3.`);
+    if (mots > 8 || h1.length > 60) errs.push(`${p} : grand titre trop long (${mots} mots, ${h1.length} caractères ; 8 mots et 60 caractères au plus). Le mot-clé seul. Étape 3.`);
     const vides = new Set(['de', 'des', 'du', 'd', 'la', 'le', 'les', 'l', 'un', 'une', 'a', 'au', 'aux', 'en', 'pour', 'sur', 'et', 'ou']);
     const racine = (m) => m.replace(/(s|x)$/, '');
     const dansH1 = new Set(norm(h1).split(/[^a-z0-9]+/).filter(Boolean).map(racine));

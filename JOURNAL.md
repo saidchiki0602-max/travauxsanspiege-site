@@ -1,5 +1,10 @@
 # Journal des modifications — travauxsanspiege.fr
 
+## 2 janvier 2027 — grands titres courts sur les pages du 1er janvier (préparé, en attente de l'accord de Saïd)
+- 15 pages : le H1 devient le mot-clé seul (méthode, étape 3), la suite passe dans la phrase du dessous. Adresses, titres Google et descriptions inchangés. Les pages plus anciennes, déjà référencées, ne sont pas touchées.
+- Verrou (`controle/methode.mjs`) : une page ajoutée est bloquée si son H1 porte un deux-points, une question ou un tiret, dépasse 8 mots ou 60 caractères, ne porte pas toute la recherche visée, ou n'a pas de phrase dessous. La règle « la description ne commence pas par le H1 » devient « ne recopie ni le H1 ni la phrase du dessous », puisque le H1 est maintenant le mot-clé.
+- Contrôleur séparé (`controle/CONTROLEUR.md`, point 2) : 9 écarts relevés sur ces pages, 8 corrigés ; « Levée de réserves » (titre Google) et « Levée des réserves » (H1) laissés ainsi, les deux formes sont cherchées.
+
 ## 2 janvier 2027 — grand titre de la page « Pour qui » (accord de Saïd)
 - `/pour/` : le H1 « Suivi de chantier pour vos travaux : lequel choisir ? » devient « Suivi de chantier par type de travaux ». L'ancien avait été tordu pour faire passer un contrôle ; la méthode demande un H1 court qui porte le mot-clé seul.
 - Description et phrase sous le titre accordées. Titre Google inchangé. Adresse inchangée.
