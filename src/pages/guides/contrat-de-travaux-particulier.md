@@ -3,8 +3,8 @@ layout: ../../layouts/Guide.astro
 slug: contrat-de-travaux-particulier
 title: "Contrat de travaux : les 9 points à faire écrire"
 description: "Contrat de travaux entre particulier et artisan : devis signé ou contrat, dates, prix, paiements, pénalités, 5 % à la réception. Ce qu'il faut écrire."
-h1: "Contrat de travaux avec un artisan : ce qu'il doit contenir"
-lead: "Vous allez signer, et vous vous demandez si un devis suffit ou s'il faut un vrai contrat. Pour la loi, un devis signé est déjà un contrat. La question utile est ailleurs : ce qui n'est pas écrit dedans ne pourra pas être réclamé ensuite."
+h1: "Contrat de travaux avec un artisan"
+lead: "Vous allez signer, et vous vous demandez si un devis suffit ou s'il faut un vrai contrat. Pour la loi, un devis signé est déjà un contrat. La question utile est ailleurs : ce qui n'est pas écrit dedans ne pourra pas être réclamé ensuite. Voici les neuf points à faire écrire avant de signer."
 tldr: "Un <strong>devis signé par les deux parties</strong> est un contrat. Pour un chantier important, un écrit n'est pas toujours obligatoire mais il est <strong>fortement conseillé</strong> : c'est votre preuve. Faites-y figurer <strong>neuf points</strong> : l'entreprise et son assurance, le détail des travaux, le prix global, le calendrier de paiement, les dates de début et de fin, les pénalités de retard, les conditions de révision du prix, le traitement des déchets et la <strong>retenue de 5 %</strong> à la réception. Chacun garde un exemplaire daté et signé."
 minutes: 6
 updated: "2027-01-01"

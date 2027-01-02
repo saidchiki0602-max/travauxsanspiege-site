@@ -3,8 +3,8 @@ layout: ../../layouts/Guide.astro
 slug: declaration-ouverture-de-chantier
 title: "Déclaration d'ouverture de chantier : obligatoire ou non ?"
 description: "Déclaration d'ouverture de chantier : obligatoire avec un permis de construire, pas avec une déclaration préalable. Cerfa 13407 et permis valable 3 ans."
-h1: "Déclaration d'ouverture de chantier (DOC) : qui, quand, comment"
-lead: "Le permis est accordé et les artisans sont prêts. Avant de commencer, une formalité reste à faire à la mairie : déclarer que le chantier ouvre. Elle tient sur un formulaire."
+h1: "Déclaration d'ouverture de chantier (DOC)"
+lead: "Le permis est accordé et les artisans sont prêts. Avant de commencer, une formalité reste à faire à la mairie : déclarer que le chantier ouvre. Elle tient sur un formulaire. Voici qui la dépose, quand, et les cas où elle n'est pas obligatoire."
 tldr: "La déclaration d'ouverture de chantier (DOC) est <strong>obligatoire si vous avez un permis de construire ou un permis d'aménager</strong>. Elle ne l'est <strong>pas</strong> pour une déclaration préalable ni pour un permis de démolir. Elle se dépose <strong>à la mairie, dès le début des travaux</strong>, avec le formulaire <strong>cerfa n° 13407</strong> ou en ligne. Le permis est valable <strong>3 ans</strong> : ce sont les travaux réellement commencés qui comptent, gardez-en des photos datées. C'est aussi le moment de vérifier que l'<strong>assurance dommages-ouvrage</strong> est souscrite : elle doit l'être avant l'ouverture."
 minutes: 5
 updated: "2027-01-01"

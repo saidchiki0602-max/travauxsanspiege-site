@@ -3,8 +3,8 @@ layout: ../../layouts/Guide.astro
 slug: renover-maison-ancienne
 title: "Rénovation maison ancienne : 4 vérifications avant devis"
 description: "Rénovation maison ancienne : ce qu'il faut vérifier avant les devis. Amiante avant 1997, plomb avant 1949, mairie, ordre des travaux. En 6 étapes."
-h1: "Rénovation d'une maison ancienne : par où commencer"
-lead: "Vous avez une maison ancienne et une liste de travaux qui s'allonge à chaque visite. Le risque n'est pas de mal choisir le carrelage. C'est de signer des devis avant de savoir ce que la maison cache, et de découvrir le reste une fois les murs ouverts."
+h1: "Rénovation d'une maison ancienne"
+lead: "Vous avez une maison ancienne et une liste de travaux qui s'allonge à chaque visite. Le risque n'est pas de mal choisir le carrelage. C'est de signer des devis avant de savoir ce que la maison cache, et de découvrir le reste une fois les murs ouverts. Voici par où commencer : quatre vérifications à faire avant de demander un devis."
 tldr: "Dans une maison ancienne, on commence par <strong>ce qui ne se voit pas</strong>, avant de demander le moindre devis. Si la maison date d'<strong>avant 1997</strong>, un <strong>repérage de l'amiante avant travaux</strong> est obligatoire dès qu'un professionnel intervient. Avant <strong>1949</strong>, les peintures peuvent contenir du <strong>plomb</strong>. Tout ce qui change l'extérieur passe par la <strong>mairie</strong> : 1 mois de délai, 2 en général en secteur protégé. Ensuite seulement viennent les devis, dans l'ordre : structure, toit, réseaux, isolation, finitions."
 minutes: 7
 updated: "2027-01-01"

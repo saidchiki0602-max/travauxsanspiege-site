@@ -3,8 +3,8 @@ layout: ../../layouts/Guide.astro
 slug: levee-des-reserves
 title: "Levée de réserves : délai, procès-verbal et paiement"
 description: "Levée de réserves : 1 an pour obtenir la réparation, délai fixé avec l'artisan, mise en demeure, procès-verbal. Et le moment où payer le solde."
-h1: "Levée des réserves après des travaux : comment ça se passe"
-lead: "La réception est signée, avec une liste de défauts. Maintenant, il faut que l'artisan revienne. La levée des réserves est ce moment : chaque défaut noté est repris, vous le constatez, et vous l'écrivez. Tant que ce n'est pas écrit, la réserve reste ouverte."
+h1: "Levée des réserves"
+lead: "La réception est signée, avec une liste de défauts. Maintenant, il faut que l'artisan revienne. La levée des réserves est ce moment : chaque défaut noté est repris, vous le constatez, et vous l'écrivez. Tant que ce n'est pas écrit, la réserve reste ouverte. Voici le délai, le procès-verbal à signer, et le moment où payer le solde."
 tldr: "Lever une réserve, c'est <strong>constater par écrit</strong> qu'un défaut noté à la réception a été repris. L'artisan y est tenu par la <strong>garantie de parfait achèvement</strong>, pendant <strong>1 an</strong> après la réception. Le délai de reprise se fixe <strong>d'un commun accord</strong> : faites-le écrire dans le procès-verbal. S'il n'est pas tenu, une <strong>mise en demeure</strong> restée sans effet vous permet de faire exécuter les travaux <strong>aux frais de l'artisan</strong>. Ne signez la levée qu'après avoir vu la reprise, réserve par réserve."
 minutes: 6
 updated: "2027-01-01"

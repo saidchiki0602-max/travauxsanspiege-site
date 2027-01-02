@@ -3,8 +3,8 @@ layout: ../../layouts/Guide.astro
 slug: devis-trop-cher
 title: "Devis trop élevé : que faire avant de signer ou refuser"
 description: "Devis trop élevé ? Les prix sont libres, mais rien ne vous oblige à signer. 5 choses à faire : comparer, faire détailler, réduire, négocier, refuser."
-h1: "Devis trop élevé : comment réagir face à un devis de travaux trop cher"
-lead: "Le devis est arrivé, et le total vous a coupé le souffle. Avant de le refuser ou de le signer à contrecœur, une question : trop cher par rapport à quoi ? Tant qu'un devis n'est pas signé, vous ne devez rien, et vous avez cinq façons de le faire bouger."
+h1: "Devis trop élevé"
+lead: "Le devis de l'artisan est arrivé, et le total vous a coupé le souffle. Avant de le refuser ou de le signer à contrecœur, une question : trop cher par rapport à quoi ? Tant qu'un devis n'est pas signé, vous ne devez rien, et vous avez cinq façons de le faire bouger."
 tldr: "Un artisan <strong>fixe librement ses prix</strong> : il n'existe pas de prix maximum. Mais un devis <strong>ne vous engage pas tant que vous ne l'avez pas signé</strong>. Avant de décider : <strong>comparez</strong> avec deux autres devis sur les mêmes travaux, faites <strong>détailler</strong> les lignes, <strong>réduisez</strong> ce qui peut l'être, <strong>négociez</strong> les conditions autant que le prix, et <strong>refusez</strong> par écrit si rien ne bouge. Un devis n'est pas trop cher parce que le total est haut : il l'est quand vous ne savez pas ce que vous payez."
 minutes: 6
 updated: "2027-01-01"

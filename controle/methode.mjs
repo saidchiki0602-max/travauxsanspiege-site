@@ -53,8 +53,22 @@ for (const [p, s] of Object.entries(seo)) {
     if (!Array.isArray(s.titres_google) || s.titres_google.length < 5 || !/^\d{4}-\d{2}-\d{2}$/.test(s.releve_google || '')) errs.push(`${p} : la recherche a du volume (${s.volume}) : noter les premiers titres de Google (« titres_google », 5 au moins) et la date (« releve_google ») avant d’écrire le sien. Étape 5.`);
     if (!s.google_montre) errs.push(`${p} : « google_montre » manquant (éditeurs, guides, comparateurs, modèles, autre sens). Étape 7.`);
   }
+  // Grand titre : le mot-clé seul, la suite dans la phrase du dessous (méthode, étape 3 : « Pages intérieures : le H1 est le mot-clé seul »).
+  if (p !== 'index') {
+    const mots = h1.split(/\s+/).filter(Boolean).length;
+    if (/[:?!;]| [-–—] /.test(h1)) errs.push(`${p} : le grand titre « ${h1} » porte une suite après le mot-clé (deux-points, question, tiret). Le mot-clé seul ; la suite va dans la phrase du dessous. Étape 3.`);
+    if (mots > 8 || h1.length > 50) errs.push(`${p} : grand titre trop long (${mots} mots, ${h1.length} caractères ; 8 mots et 50 caractères au plus). Le mot-clé seul. Étape 3.`);
+    const vides = new Set(['de', 'des', 'du', 'd', 'la', 'le', 'les', 'l', 'un', 'une', 'a', 'au', 'aux', 'en', 'pour', 'sur', 'et', 'ou']);
+    const racine = (m) => m.replace(/(s|x)$/, '');
+    const dansH1 = new Set(norm(h1).split(/[^a-z0-9]+/).filter(Boolean).map(racine));
+    const manque = norm(s.requete || '').split(/[^a-z0-9]+/).filter((m) => m && !vides.has(m) && !dansH1.has(racine(m)));
+    if (manque.length) errs.push(`${p} : le grand titre ne porte pas toute la recherche visée « ${s.requete} » (manque : ${manque.join(', ')}). Si la recherche ne fait pas un titre naturel, changer la recherche, pas tordre le titre.`);
+    const dessous = txt((h.match(/<\/h1>\s*<p\b[^>]*>([\s\S]*?)<\/p>/) || [])[1] || '');
+    if (dessous.length < 60) errs.push(`${p} : pas de phrase sous le grand titre (60 caractères au moins) pour dire ce que le client obtient. Étape 3.`);
+  }
   if (norm(titre) === norm(h1)) errs.push(`${p} : le titre Google recopie le grand titre. L’accroche, règle 7.`);
-  if (h1 && norm(desc).startsWith(norm(h1))) errs.push(`${p} : la description commence par le grand titre au lieu de la situation du client. L’accroche, règle 2.`);
+  // La description peut commencer par le mot-clé (accroche, règle 1), mais ne recopie ni le grand titre ni la phrase du dessous.
+  { const sous = norm(txt((h.match(/<\/h1>\s*<p\b[^>]*>([\s\S]*?)<\/p>/) || [])[1] || '')); if (norm(desc) === norm(h1) || (sous.length > 40 && norm(desc).startsWith(sous.slice(0, 60)))) errs.push(`${p} : la description recopie le grand titre ou la phrase du dessous au lieu de dire la situation du client. L’accroche, règle 2.`); }
   if ((s.titres_google || []).some((t) => norm(t) === norm(titre))) errs.push(`${p} : le titre Google est identique à un titre déjà en première page`);
 }
 // 5. Comparatifs : une source, une date, une ligne où l'autre est meilleur ; des prix relevés depuis moins de trois mois.

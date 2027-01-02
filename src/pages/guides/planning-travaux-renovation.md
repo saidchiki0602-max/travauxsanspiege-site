@@ -3,7 +3,7 @@ layout: ../../layouts/Guide.astro
 slug: planning-travaux-renovation
 title: "Planning de travaux : l'ordre des étapes en rénovation"
 description: "Planning travaux de rénovation : l'ordre des 9 étapes, les délais de mairie (1 à 2 mois) et les dates à faire écrire dans chaque devis."
-h1: "Planning de travaux de rénovation : l'ordre et les délais à prévoir"
+h1: "Planning de travaux de rénovation"
 lead: "Vous avez plusieurs artisans et personne pour dire qui passe avant qui. Un planning de rénovation tient en deux choses : un ordre qui ne se discute pas, parce qu'on ne pose pas un carrelage avant la plomberie, et des délais que vous ne maîtrisez pas, ceux de la mairie."
 tldr: "Un planning de rénovation suit toujours le même ordre : <strong>démolition, structure, toiture et fenêtres, réseaux, isolation et cloisons, sols, finitions, équipements, réception</strong>. Avant le premier coup de marteau, comptez le délai de la mairie : <strong>1 mois</strong> pour une déclaration préalable, <strong>2 mois</strong> en général en secteur protégé. L'autorisation est ensuite valable <strong>3 ans</strong>. Les durées de chantier, elles, dépendent de vos artisans : faites écrire une <strong>date de début et une date de fin</strong> dans chaque devis, et accordez-les entre elles."
 minutes: 7

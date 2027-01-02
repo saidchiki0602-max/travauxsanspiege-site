@@ -13,7 +13,9 @@ Même fichier sur tous les sites du groupe. Avant de montrer des pages à Saïd,
 ## Ce qu'il vérifie, page par page
 1. **Le titre Google et la description parlent au prospect** : la situation du client ou sa question, puis la réponse promise ; un chiffre ou un délai
    quand la page en donne un ; rien de promis que la page ne tient pas ; pas de titre qui décrit seulement la fonction ; pas de titre recopié du grand titre.
-2. **Le grand titre (H1)** porte la recherche visée ; la phrase du dessous dit ce que le client y gagne (« et alors, qu'est-ce que j'y gagne ? »).
+2. **Le grand titre (H1)** est la recherche visée seule, sans suite après deux-points, sans question, en 8 mots au plus. Il se lit comme un nom
+   de page qu'on dirait à voix haute : un titre tordu pour faire passer un contrôle est un écart, même si le contrôle passe. La phrase du dessous
+   dit ce que le client y gagne (« et alors, qu'est-ce que j'y gagne ? »). Les grands titres des pages déjà référencées ne se touchent pas.
 3. **Chaque page parle à la cible** décidée à l'étape 0 : son cas vient avant les cas généraux, les exemples et les montants sont les siens.
 4. **Honnêteté** : aucune fonction présentée qui n'existe pas, aucun chiffre ni témoignage inventé, écrans d'exemple marqués « exemple »,
    chaque prix d'un concurrent avec sa source et sa date, au moins une ligne où le concurrent est meilleur, aucun « moins cher » faux.

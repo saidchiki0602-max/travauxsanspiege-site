@@ -3,7 +3,7 @@ layout: ../../layouts/Guide.astro
 slug: choisir-un-artisan
 title: "Choisir un artisan : 6 vérifications avant de signer"
 description: "Choisir un artisan sans se tromper : immatriculation, assurance décennale, références, devis. 6 vérifications à faire avant de signer."
-h1: "Choisir un artisan pour ses travaux : les vérifications à faire"
+h1: "Choisir un artisan"
 lead: "Vous avez deux ou trois noms, des devis qui arrivent, et aucune idée de qui est sérieux. Un bon contact ne suffit pas : six vérifications vous disent si l'entreprise existe, si elle est assurée pour vos travaux et si elle tient ce qu'elle écrit."
 tldr: "Avant de signer, vérifiez que l'entreprise est <strong>immatriculée</strong>, qu'elle est <strong>assurée pour l'activité exacte</strong> de votre chantier, et demandez à <strong>voir un chantier terminé</strong>. Contactez <strong>plusieurs entreprises, par exemple trois</strong>, et comparez ce que chaque devis comprend, pas seulement le total. Pour des aides à la rénovation, la mention <strong>RGE</strong> doit couvrir les travaux prévus. Un artisan qui refuse de donner son attestation d'assurance n'est pas un bon choix, quel que soit son prix."
 minutes: 6
